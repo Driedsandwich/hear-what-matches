@@ -165,3 +165,59 @@ test('a full table shifted past a misread category cannot match through its othe
   assert.deepEqual(shifted.rows.map(r => r.status), ['label-differs', 'label-differs', 'label-differs']);
   assert.deepEqual(shifted.rows.map(r => r.measuredLabel), ['Alpha', 'Beta', 'G']);
 });
+
+function frameless(outline: boolean, grid: boolean) {
+  const width = 440;
+  const height = 300;
+  const raster: Raster = { width, height, data: new Uint8ClampedArray(width * height * 4).fill(255) };
+  const words: Word[] = [
+    ...[[35, '90'], [95, '60'], [155, '30'], [215, '0']].map(([y, text]) => ({
+      x0: 20, x1: 40, y0: Number(y) - 5, y1: Number(y) + 5, text: String(text), conf: 96,
+    })),
+  ];
+  const rows = [15, 45, 72].map((value, i) => ({ label: String(2021 + i), value }));
+  if (grid) for (const y of [35, 95, 155, 215]) for (let x = 52; x <= 392; x++) {
+    raster.data.set([229, 230, 232], (y * width + x) * 4);
+  }
+  for (const [i, row] of rows.entries()) {
+    const x = 110 + i * 112;
+    const top = 215 - row.value * 2;
+    words.push({ x0: x - 18, x1: x + 18, y0: 232, y1: 245, text: row.label, conf: 96 });
+    for (let y = top; y < 215; y++) for (let dx = -19; dx <= 19; dx++) {
+      if (!outline || y === top || y === 214 || Math.abs(dx) === 19) {
+        raster.data.set([212, 229, 248], (y * width + x + dx) * 4);
+      }
+    }
+  }
+  return { raster, words, claim: { rows } };
+}
+
+test('calibrates light bars from text with no frame and treats year labels as categories', () => {
+  const { raster, words, claim } = frameless(false, false);
+  const axes = readAxes(raster, words);
+  assert.equal(axes.status, 'ok');
+  assert.equal(axes.kind, 'vbar');
+  assert.deepEqual(axes.value.ticks.map(tick => tick.value), [90, 60, 30, 0]);
+  assert.ok(axes.value.uncertainty! > 0);
+  const marks = measureMarks(raster, structuredClone(axes));
+  assert.equal(marks.length, 3);
+  assert.ok(marks.every(mark => mark.point));
+  assert.deepEqual(check(raster, words, claim).rows.map(row => row.status), ['match', 'match', 'match']);
+});
+
+test('measures outlined bars and ignores an OCR value annotation near the mark', () => {
+  const { raster, words, claim } = frameless(true, true);
+  words.push({ x0: 212, x1: 232, y0: 105, y1: 115, text: '51', conf: 99 });
+  const forged = { rows: claim.rows.map((r, i) => i === 1 ? { ...r, value: 51 } : r) };
+  assert.deepEqual(check(raster, words, claim).rows.map(row => row.status), ['match', 'match', 'match']);
+  assert.deepEqual(check(raster, words, forged).rows.map(row => row.status), ['match', 'differs', 'match']);
+});
+
+test('records a low-confidence outlying value label and refuses a confident contradiction', () => {
+  const { raster, words, claim } = frameless(false, false);
+  const bad: Word = { x0: 20, x1: 40, y0: 60, y1: 70, text: '70', conf: 26 };
+  const axes = readAxes(raster, [...words, bad]);
+  assert.equal(axes.status, 'ok');
+  assert.deepEqual(axes.value.excludedTicks, [{ text: '70', value: 70, pixel: 65, reason: 'low-confidence-ocr' }]);
+  assert.equal(check(raster, [...words, { ...bad, conf: 98 }], claim).reason, 'nonlinear-value-axis');
+});

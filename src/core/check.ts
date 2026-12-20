@@ -1,14 +1,10 @@
-import { analyzeAxes } from './axes.js';
-import { plotInk } from './ink.js';
+import { analyzeRaster } from './axes.js';
+import { MATCH_FRACTION } from './budget.js';
 import { measureInk } from './measure.js';
-import { findFrame } from './raster.js';
 import { labelKey } from './text.js';
 import type { Axes, CheckedRow, CheckResult, Claim, ClaimRow, Mark, Raster, RefusalReason, Word } from './types.js';
 
-// A pixel budget scales with the drawn value axis, including for cropped axes and
-// high-DPI exports. Keep it small enough to prefer a missed match over a false one
-// while allowing for stroke thickness, raster rounding and axis registration.
-export const MATCH_FRACTION = 0.008;
+export { MATCH_FRACTION } from './budget.js';
 
 function emptyRow(row: ClaimRow, index: number, reason: CheckedRow['reason']): CheckedRow {
   return {
@@ -37,12 +33,13 @@ function position(row: CheckedRow, mark: Mark, axes: Axes): void {
 
 /** Analyze an image once when several proposed tables need to be checked. */
 export function prepareCheck(raster: Raster, words: Word[]): (claim: Claim) => CheckResult {
-  const frame = findFrame(raster);
-  if (!frame) return claim => refused(claim, 'no-plot-frame');
-  const ink = plotInk(raster, frame);
-  const axes = analyzeAxes(raster, words, frame, ink);
-  if (axes.status === 'refused') return claim => refused(claim, axes.reason);
+  const analysis = analyzeRaster(raster, words);
+  if (!('axes' in analysis)) return claim => refused(claim, analysis.reason);
+  const { axes, ink } = analysis;
   const marks = measureInk(axes, ink);
+  if (marks.length && marks.every(mark => mark.reason === 'uncertain-mark')) {
+    return claim => refused(claim, 'uncertain-marks');
+  }
   return claim => {
     const ax = structuredClone(axes);
     const ms = structuredClone(marks);

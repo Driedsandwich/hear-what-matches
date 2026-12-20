@@ -73,14 +73,19 @@ function runs(width: number, height: number, ink: Uint8Array, horizontal: boolea
   return found;
 }
 
-export function findFrame(raster: Raster): Frame | null {
-  if (!validRaster(raster)) return null;
+export function backgroundColor(raster: Raster): Color {
   const { width, height } = raster;
   const corners = [colorAt(raster, 0, 0), colorAt(raster, width - 1, 0),
     colorAt(raster, 0, height - 1), colorAt(raster, width - 1, height - 1)];
-  const background: Color = [
+  return [
     median(corners.map(c => c[0])), median(corners.map(c => c[1])), median(corners.map(c => c[2])),
   ];
+}
+
+export function findFrame(raster: Raster): Frame | null {
+  if (!validRaster(raster)) return null;
+  const { width, height } = raster;
+  const background = backgroundColor(raster);
   const bg = luminance(background);
   const light = bg >= 128;
   const ink = new Uint8Array(width * height);

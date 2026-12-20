@@ -2,6 +2,10 @@ import { barFringe, plotInk, rectangular, substantial } from './ink.js';
 import type { Component, PlotInk } from './ink.js';
 import { findFrame, median } from './raster.js';
 import type { Frame, Side } from './raster.js';
+import { inferLayout } from './layout.js';
+import { regression, validWords } from './calibration.js';
+import { MATCH_FRACTION } from './budget.js';
+import { validRaster } from './raster.js';
 import { parseTick } from './text.js';
 import type { Axes, Category, Raster, Refusal, RefusalReason, Word } from './types.js';
 
@@ -98,21 +102,16 @@ function fit(labels: PositionedLabel[], span: number, registered: boolean): Axes
   if (ticks.length < 3) return refuse('insufficient-value-ticks');
   if (parsed.some(t => t === null) || new Set(parsed.map(t => t?.percent)).size !== 1 ||
       new Set(ticks.map(t => t.value)).size !== ticks.length) return refuse('nonlinear-value-axis');
-  const n = ticks.length;
-  const px = ticks.reduce((sum, t) => sum + t.pixel, 0) / n;
-  const val = ticks.reduce((sum, t) => sum + t.value, 0) / n;
-  const sumXX = ticks.reduce((sum, t) => sum + (t.pixel - px) ** 2, 0);
-  const sumXY = ticks.reduce((sum, t) => sum + (t.pixel - px) * (t.value - val), 0);
-  const a = sumXY / sumXX;
-  if (!Number.isFinite(a) || a === 0 || ticks[n - 1].pixel - ticks[0].pixel < span * 0.24) {
+  const { a, b } = regression(ticks);
+  if (!Number.isFinite(a) || a === 0 || ticks.at(-1)!.pixel - ticks[0].pixel < span * 0.24) {
     return refuse('nonlinear-value-axis');
   }
-  const b = val - a * px;
+  const residual = Math.max(...ticks.map(t => Math.abs((t.value - b) / a - t.pixel)));
   const limit = registered ? Math.max(0.85, span * 0.0018) : Math.max(1.6, span * 0.004);
-  if (ticks.some(t => Math.abs((t.value - val) / a + px - t.pixel) > limit)) {
-    return refuse('nonlinear-value-axis');
-  }
-  return { a, b, ticks };
+  if (residual > limit) return refuse('nonlinear-value-axis');
+  const uncertainty = residual + (registered ? 0.45 : 0.95);
+  if (uncertainty > span * MATCH_FRACTION) return refuse('uncertain-calibration');
+  return { a, b, ticks, uncertainty };
 }
 
 function barBaseline(rectangles: Component[], frame: Frame, horizontal: boolean): number | null {
@@ -153,8 +152,33 @@ function refuse(reason: RefusalReason): Refusal {
 }
 
 export function readAxes(raster: Raster, words: Word[]): Axes | Refusal {
+  const result = analyzeRaster(raster, words);
+  return 'axes' in result ? result.axes : result;
+}
+
+export function analyzeRaster(raster: Raster, words: Word[]): { axes: Axes; ink: PlotInk } | Refusal {
+  if (!validRaster(raster)) return refuse('no-plot-frame');
+  const valid = validWords(raster, words);
+  if (!valid.length) return refuse('no-readable-text');
+  if (valid.some(w => /\b(?:log(?:arithmic)?[ -]+(?:scale|axis))\b/i.test(w.text))) return refuse('logarithmic-axis');
   const frame = findFrame(raster);
-  return frame ? analyzeAxes(raster, words, frame, plotInk(raster, frame)) : refuse('no-plot-frame');
+  let registered: Refusal | undefined;
+  if (frame && frame.ticks.left.length >= 2 && frame.ticks.bottom.length >= 2) {
+    const ink = plotInk(raster, frame);
+    const refined = valid.some(w => w.registered) ? valid.filter(w => w.registered) : valid;
+    const axes = analyzeAxes(raster, refined, frame, ink);
+    if (axes.status === 'ok' && axes.categories.every(c => c.label !== null)) return { axes, ink };
+    if (axes.status === 'refused') {
+      if (axes.reason === 'multiple-value-axes') return axes;
+      registered = axes;
+    }
+  }
+  const layout = inferLayout(raster, valid, frame);
+  if ('axes' in layout) return layout;
+  if (registered && (layout.reason === 'unsupported-mark-layout' || layout.reason === 'stacked-or-multiple-series')) {
+    return registered;
+  }
+  return layout;
 }
 
 export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: PlotInk): Axes | Refusal {

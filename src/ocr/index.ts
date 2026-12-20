@@ -5,6 +5,7 @@ import type { Frame, Side } from '../core/raster.js';
 import { parseTick } from '../core/text.js';
 import type { Box, Raster, Word } from '../core/types.js';
 import { bitmap, imageInput } from './bitmap.js';
+import { clean, readRegions } from './regions-read.js';
 
 export interface ChartOcr {
   read(raster: Raster): Promise<Word[]>;
@@ -33,8 +34,8 @@ function textCell(raster: Raster, frame: Frame, side: Side, i: number): Box | nu
   const bg = luminance(frame.background);
   const unit = Math.min(raster.width, raster.height);
   const begin = Math.max(3, Math.ceil(unit * 0.015));
-  const depthLimit = horizontal ? Math.round(raster.height * 0.088) : Math.round(raster.width * 0.16);
-  const gap = Math.max(3, Math.round(unit * 0.009));
+  const depthLimit = horizontal ? Math.round(raster.height * 0.088) : Math.round(raster.width * 0.24);
+  const gap = Math.max(3, Math.round(unit * (horizontal ? 0.009 : 0.016)));
   let box: Box | null = null;
   let last = -Infinity;
   for (let step = begin; step <= depthLimit; step++) {
@@ -58,10 +59,6 @@ function textCell(raster: Raster, frame: Frame, side: Side, i: number): Box | nu
     if (box && step - last >= gap) break;
   }
   return box && box.x1 - box.x0 >= 2 && box.y1 - box.y0 >= 3 ? box : null;
-}
-
-function clean(text: string): string {
-  return text.replace(/[−–﹣]/g, '-').trim().replace(/\s+/g, ' ');
 }
 
 async function readCompactCodes(worker: Worker, raster: Raster, frame: Frame, words: Word[]): Promise<Word[]> {
@@ -187,6 +184,7 @@ export async function createChartOcr(options: ChartOcrOptions = {}, languages = 
 
   async function read(raster: Raster): Promise<Word[]> {
     if (!validRaster(raster)) return [];
+    const whole = await readRegions(worker, raster);
     const frame = findFrame(raster);
     const words: Word[] = [];
     if (frame && frame.ticks.left.length && frame.ticks.bottom.length) {
@@ -214,25 +212,10 @@ export async function createChartOcr(options: ChartOcrOptions = {}, languages = 
         }
         words.push(...codes);
       }
-      return words;
+      return [...words.map(w => ({ ...w, registered: true })), ...whole.filter(w => !words.some(t =>
+        w.x0 < t.x1 && w.x1 > t.x0 && w.y0 < t.y1 && w.y1 > t.y0))];
     }
-    await worker.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.SPARSE_TEXT });
-    const scale = raster.height < 700 ? 2 : 1;
-    const box = { x0: 0, y0: 0, x1: raster.width, y1: raster.height };
-    const { data } = await worker.recognize(imageInput(bitmap(raster, box, scale, frame?.light ?? true)), {}, { blocks: true });
-    for (const block of data.blocks ?? []) for (const paragraph of block.paragraphs) {
-      for (const line of paragraph.lines) for (const word of line.words) {
-        const text = clean(word.text);
-        if (!text) continue;
-        // The bitmap has a twelve-pixel OCR border independent of the scale.
-        const x0 = (word.bbox.x0 - 12) / scale;
-        const x1 = (word.bbox.x1 - 12) / scale;
-        const y0 = (word.bbox.y0 - 12) / scale;
-        const y1 = (word.bbox.y1 - 12) / scale;
-        words.push({ text, x0, x1, y0, y1, conf: word.confidence });
-      }
-    }
-    return words;
+    return whole;
   }
 
   return {

@@ -14,6 +14,11 @@ export interface Box {
 export interface Word extends Box {
   text: string;
   conf: number;
+  /** Reading refined in an independently located tick cell. */
+  registered?: boolean;
+  /** A second OCR reading constrained to numeric glyphs. */
+  numericText?: string;
+  numericConfidence?: number;
 }
 
 export interface ClaimRow {
@@ -42,27 +47,42 @@ export interface Tick {
 export interface Category {
   pixel: number;
   label: string | null;
+  /** Half-width of the category position estimate in pixels. */
+  uncertainty?: number;
 }
 
 export interface Axes {
   status: 'ok';
   plot: Box;
   kind: ChartKind;
-  value: { a: number; b: number; ticks: Tick[] };
+  value: {
+    a: number;
+    b: number;
+    ticks: Tick[];
+    /** Half-width of the value-axis calibration estimate, in pixels. */
+    uncertainty?: number;
+    excludedTicks?: (Tick & { reason: 'off-axis' | 'low-confidence-ocr' })[];
+  };
   categories: Category[];
   /** Shared origin of the bars, in the value-axis pixel coordinate. */
   baseline: number | null;
+  /** Text exclusion boxes for an axis inferred without a registered frame. */
+  textMasks?: Box[];
 }
 
 export type RefusalReason =
   | 'no-plot-frame'
+  | 'no-readable-text'
   | 'logarithmic-axis'
   | 'multiple-value-axes'
   | 'nonlinear-value-axis'
   | 'insufficient-value-ticks'
   | 'stacked-or-multiple-series'
   | 'unsupported-mark-layout'
-  | 'no-category-ticks';
+  | 'no-category-ticks'
+  | 'uncertain-calibration'
+  | 'uncertain-marks'
+  | 'category-count-mismatch';
 
 export interface Refusal {
   status: 'refused';
@@ -73,7 +93,8 @@ export interface Mark {
   category: Category;
   point: Point | null;
   value: number | null;
-  reason?: 'ambiguous-mark' | 'mark-not-visible';
+  reason?: 'ambiguous-mark' | 'mark-not-visible' | 'uncertain-mark';
+  uncertainty?: number;
 }
 
 export interface CheckedRow {
@@ -88,6 +109,7 @@ export interface CheckedRow {
     | 'invalid-value'
     | 'ambiguous-mark'
     | 'mark-not-visible'
+    | 'uncertain-mark'
     | 'value-outside-tolerance';
   measuredLabel: string | null;
   measuredValue: number | null;
