@@ -1,0 +1,946 @@
+[
+  {
+    "id": "v01",
+    "raw": "TITLE | Books borrowed per month <0x0A>  | Books <0x0A> Jan | 42.4 <0x0A> Feb | 55.1 <0x0A> Mar | 61.2 <0x0A> Apr | 38.1 <0x0A> May | 70.2 <0x0A> Jun | 84.0",
+    "title": "Books borrowed per month",
+    "rows": [
+      {
+        "label": "Jan",
+        "value": 42.4
+      },
+      {
+        "label": "Feb",
+        "value": 55.1
+      },
+      {
+        "label": "Mar",
+        "value": 61.2
+      },
+      {
+        "label": "Apr",
+        "value": 38.1
+      },
+      {
+        "label": "May",
+        "value": 70.2
+      },
+      {
+        "label": "Jun",
+        "value": 84.0
+      }
+    ],
+    "seconds": 18.11555288600357
+  },
+  {
+    "id": "v02",
+    "raw": "TITLE | Average test score by class <0x0A>  | Score <0x0A> Class A | 71.7 <0x0A> Class B | 64.2 <0x0A> Class C | 82.7 <0x0A> Class D | 77.0",
+    "title": "Average test score by class",
+    "rows": [
+      {
+        "label": "Class A",
+        "value": 71.7
+      },
+      {
+        "label": "Class B",
+        "value": 64.2
+      },
+      {
+        "label": "Class C",
+        "value": 82.7
+      },
+      {
+        "label": "Class D",
+        "value": 77.0
+      }
+    ],
+    "seconds": 17.67781137899874
+  },
+  {
+    "id": "v03",
+    "raw": "TITLE | Visitors per year <0x0A>  | Visitors <0x0A> 2019 | 12403.4 <0x0A> 2020 | 3168.0 <0x0A> 2021 | 5270.9 <0x0A> 2022 | 9826.9 <0x0A> 2023 | 14317.7",
+    "title": "Visitors per year",
+    "rows": [
+      {
+        "label": "2019",
+        "value": 12403.4
+      },
+      {
+        "label": "2020",
+        "value": 3168.0
+      },
+      {
+        "label": "2021",
+        "value": 5270.9
+      },
+      {
+        "label": "2022",
+        "value": 9826.9
+      },
+      {
+        "label": "2023",
+        "value": 14317.7
+      }
+    ],
+    "seconds": 19.030077208000876
+  },
+  {
+    "id": "v04",
+    "raw": "TITLE | Share of trips by mode <0x0A>  | Share of trips <0x0A> Walk | 0.21 <0x0A> Cycle | 0.19 <0x0A> Bus | 0.17 <0x0A> Train | 0.24 <0x0A> Car | 0.29",
+    "title": "Share of trips by mode",
+    "rows": [
+      {
+        "label": "Walk",
+        "value": 0.21
+      },
+      {
+        "label": "Cycle",
+        "value": 0.19
+      },
+      {
+        "label": "Bus",
+        "value": 0.17
+      },
+      {
+        "label": "Train",
+        "value": 0.24
+      },
+      {
+        "label": "Car",
+        "value": 0.29
+      }
+    ],
+    "seconds": 17.96610357100144
+  },
+  {
+    "id": "v05",
+    "raw": "TITLE | Change in water level <0x0A>  | Change (cm) <0x0A> Jan | 4 <0x0A> Feb | 7 <0x0A> Mar | 0 <0x0A> Apr | 0 <0x0A> May | 0 <0x0A> Jun | 2 <0x0A> Jul | 6 <0x0A> Aug | 9",
+    "title": "Change in water level",
+    "rows": [
+      {
+        "label": "Jan",
+        "value": 4.0
+      },
+      {
+        "label": "Feb",
+        "value": 7.0
+      },
+      {
+        "label": "Mar",
+        "value": 0.0
+      },
+      {
+        "label": "Apr",
+        "value": 0.0
+      },
+      {
+        "label": "May",
+        "value": 0.0
+      },
+      {
+        "label": "Jun",
+        "value": 2.0
+      },
+      {
+        "label": "Jul",
+        "value": 6.0
+      },
+      {
+        "label": "Aug",
+        "value": 9.0
+      }
+    ],
+    "seconds": 18.111618720999104
+  },
+  {
+    "id": "v06",
+    "raw": "TITLE | Seedlings that survived <0x0A>  | Seedlings <0x0A> Clay | 18 <0x0A> Sand | 9 <0x0A> Loam | 27 <0x0A> Peat | 22",
+    "title": "Seedlings that survived",
+    "rows": [
+      {
+        "label": "Clay",
+        "value": 18.0
+      },
+      {
+        "label": "Sand",
+        "value": 9.0
+      },
+      {
+        "label": "Loam",
+        "value": 27.0
+      },
+      {
+        "label": "Peat",
+        "value": 22.0
+      }
+    ],
+    "seconds": 16.586222269004793
+  },
+  {
+    "id": "v07",
+    "raw": "TITLE | Response time by server <0x0A>  | Milliseconds <0x0A> s1 | 212 <0x0A> s2 | 198 <0x0A> s3 | 240 <0x0A> s4 | 205 <0x0A> s5 | 221 <0x0A> s6 | 190 <0x0A> s7 | 233",
+    "title": "Response time by server",
+    "rows": [
+      {
+        "label": "s1",
+        "value": 212.0
+      },
+      {
+        "label": "s2",
+        "value": 198.0
+      },
+      {
+        "label": "s3",
+        "value": 240.0
+      },
+      {
+        "label": "s4",
+        "value": 205.0
+      },
+      {
+        "label": "s5",
+        "value": 221.0
+      },
+      {
+        "label": "s6",
+        "value": 190.0
+      },
+      {
+        "label": "s7",
+        "value": 233.0
+      }
+    ],
+    "seconds": 18.567566054000054
+  },
+  {
+    "id": "v08",
+    "raw": "TITLE | Energy use by floor <0x0A>  | kWh <0x0A> 1F | 532 <0x0A> 2F | 610 <0x0A> 3F | 479 <0x0A> 4F | 720 <0x0A> 5F | 658",
+    "title": "Energy use by floor",
+    "rows": [
+      {
+        "label": "1F",
+        "value": 532.0
+      },
+      {
+        "label": "2F",
+        "value": 610.0
+      },
+      {
+        "label": "3F",
+        "value": 479.0
+      },
+      {
+        "label": "4F",
+        "value": 720.0
+      },
+      {
+        "label": "5F",
+        "value": 658.0
+      }
+    ],
+    "seconds": 17.727298988000257
+  },
+  {
+    "id": "h01",
+    "raw": "TITLE | Hours of sleep by age group <0x0A>  | Hours <0x0A> Senior | 7.5 <0x0A> Adult | 7 <0x0A> Teen | 8.5 <0x0A> Child | 10.5",
+    "title": "Hours of sleep by age group",
+    "rows": [
+      {
+        "label": "Senior",
+        "value": 7.5
+      },
+      {
+        "label": "Adult",
+        "value": 7.0
+      },
+      {
+        "label": "Teen",
+        "value": 8.5
+      },
+      {
+        "label": "Child",
+        "value": 10.5
+      }
+    ],
+    "seconds": 16.979952298999706
+  },
+  {
+    "id": "h02",
+    "raw": "TITLE | Plastic found on the beach <0x0A>  | Pieces <0x0A> Cups | 177 <0x0A> Nets | 95 <0x0A> Straws | 150 <0x0A> Caps | 415 <0x0A> Bags | 210 <0x0A> Bottles | 319",
+    "title": "Plastic found on the beach",
+    "rows": [
+      {
+        "label": "Cups",
+        "value": 177.0
+      },
+      {
+        "label": "Nets",
+        "value": 95.0
+      },
+      {
+        "label": "Straws",
+        "value": 150.0
+      },
+      {
+        "label": "Caps",
+        "value": 415.0
+      },
+      {
+        "label": "Bags",
+        "value": 210.0
+      },
+      {
+        "label": "Bottles",
+        "value": 319.0
+      }
+    ],
+    "seconds": 18.387653056997806
+  },
+  {
+    "id": "h03",
+    "raw": "TITLE | Letters received by office <0x0A>  | Letters <0x0A> West | 2733 <0x0A> East | 1890 <0x0A> South | 2309 <0x0A> North | 1459",
+    "title": "Letters received by office",
+    "rows": [
+      {
+        "label": "West",
+        "value": 2733.0
+      },
+      {
+        "label": "East",
+        "value": 1890.0
+      },
+      {
+        "label": "South",
+        "value": 2309.0
+      },
+      {
+        "label": "North",
+        "value": 1459.0
+      }
+    ],
+    "seconds": 18.27847332300007
+  },
+  {
+    "id": "h04",
+    "raw": "TITLE | Time spent on homework <0x0A>  | Minutes <0x0A> Art | 15 <0x0A> History | 26 <0x0A> Science | 41 <0x0A> Reading | 35 <0x0A> Math | 48",
+    "title": "Time spent on homework",
+    "rows": [
+      {
+        "label": "Art",
+        "value": 15.0
+      },
+      {
+        "label": "History",
+        "value": 26.0
+      },
+      {
+        "label": "Science",
+        "value": 41.0
+      },
+      {
+        "label": "Reading",
+        "value": 35.0
+      },
+      {
+        "label": "Math",
+        "value": 48.0
+      }
+    ],
+    "seconds": 16.983241917994746
+  },
+  {
+    "id": "m01",
+    "raw": "TITLE | Temperature through the day <0x0A> Hour | Degrees C <0x0A> 0 | 11 <0x0A> 3 | 9 <0x0A> 6 | 10 <0x0A> 9 | 15 <0x0A> 12 | 21 <0x0A> 15 | 23 <0x0A> 18 | 18 <0x0A> 21 | 14",
+    "title": "Temperature through the day",
+    "rows": [
+      {
+        "label": "0",
+        "value": 11.0
+      },
+      {
+        "label": "3",
+        "value": 9.0
+      },
+      {
+        "label": "6",
+        "value": 10.0
+      },
+      {
+        "label": "9",
+        "value": 15.0
+      },
+      {
+        "label": "12",
+        "value": 21.0
+      },
+      {
+        "label": "15",
+        "value": 23.0
+      },
+      {
+        "label": "18",
+        "value": 18.0
+      },
+      {
+        "label": "21",
+        "value": 14.0
+      }
+    ],
+    "seconds": 18.467652463994455
+  },
+  {
+    "id": "m02",
+    "raw": "TITLE | Plant height by week <0x0A> Week | Height (cm) <0x0A> 1 | 2.12 <0x0A> 2 | 3.54 <0x0A> 3 | 6.01 <0x0A> 4 | 9.53 <0x0A> 5 | 14.01 <0x0A> 6 | 17.54 <0x0A> 7 | 19.44 <0x0A> 8 | 20.51",
+    "title": "Plant height by week",
+    "rows": [
+      {
+        "label": "1",
+        "value": 2.12
+      },
+      {
+        "label": "2",
+        "value": 3.54
+      },
+      {
+        "label": "3",
+        "value": 6.01
+      },
+      {
+        "label": "4",
+        "value": 9.53
+      },
+      {
+        "label": "5",
+        "value": 14.01
+      },
+      {
+        "label": "6",
+        "value": 17.54
+      },
+      {
+        "label": "7",
+        "value": 19.44
+      },
+      {
+        "label": "8",
+        "value": 20.51
+      }
+    ],
+    "seconds": 19.217337334004696
+  },
+  {
+    "id": "m03",
+    "raw": "TITLE | Online orders per month <0x0A>  | Orders <0x0A> Jan | 817 <0x0A> Feb | 789 <0x0A> Mar | 910 <0x0A> Apr | 981 <0x0A> May | 1043 <0x0A> Jun | 1010 <0x0A> Jul | 1177 <0x0A> Aug | 1240 <0x0A> Sep | 1130 <0x0A> Oct | 1290 <0x0A> Nov | 1520 <0x0A> Dec | 1707",
+    "title": "Online orders per month",
+    "rows": [
+      {
+        "label": "Jan",
+        "value": 817.0
+      },
+      {
+        "label": "Feb",
+        "value": 789.0
+      },
+      {
+        "label": "Mar",
+        "value": 910.0
+      },
+      {
+        "label": "Apr",
+        "value": 981.0
+      },
+      {
+        "label": "May",
+        "value": 1043.0
+      },
+      {
+        "label": "Jun",
+        "value": 1010.0
+      },
+      {
+        "label": "Jul",
+        "value": 1177.0
+      },
+      {
+        "label": "Aug",
+        "value": 1240.0
+      },
+      {
+        "label": "Sep",
+        "value": 1130.0
+      },
+      {
+        "label": "Oct",
+        "value": 1290.0
+      },
+      {
+        "label": "Nov",
+        "value": 1520.0
+      },
+      {
+        "label": "Dec",
+        "value": 1707.0
+      }
+    ],
+    "seconds": 20.442536014001234
+  },
+  {
+    "id": "m04",
+    "raw": "TITLE | Reservoir level <0x0A>  | Percent full <0x0A> 2016 | 87.95 <0x0A> 2017 | 81.08 <0x0A> 2018 | 76.09 <0x0A> 2019 | 68.94 <0x0A> 2020 | 73.92 <0x0A> 2021 | 51.96 <0x0A> 2022 | 47.04",
+    "title": "Reservoir level",
+    "rows": [
+      {
+        "label": "2016",
+        "value": 87.95
+      },
+      {
+        "label": "2017",
+        "value": 81.08
+      },
+      {
+        "label": "2018",
+        "value": 76.09
+      },
+      {
+        "label": "2019",
+        "value": 68.94
+      },
+      {
+        "label": "2020",
+        "value": 73.92
+      },
+      {
+        "label": "2021",
+        "value": 51.96
+      },
+      {
+        "label": "2022",
+        "value": 47.04
+      }
+    ],
+    "seconds": 19.862805853997997
+  },
+  {
+    "id": "m05",
+    "raw": "TITLE | Profit and loss by quarter <0x0A>  | Million <0x0A> Q1 | 1.2 <0x0A> Q2 | 0.4 <0x0A> Q3 | 1.2 <0x0A> Q4 | -1.4 <0x0A> Q5 | 0.3 <0x0A> Q6 | 2.1",
+    "title": "Profit and loss by quarter",
+    "rows": [
+      {
+        "label": "Q1",
+        "value": 1.2
+      },
+      {
+        "label": "Q2",
+        "value": 0.4
+      },
+      {
+        "label": "Q3",
+        "value": 1.2
+      },
+      {
+        "label": "Q4",
+        "value": -1.4
+      },
+      {
+        "label": "Q5",
+        "value": 0.3
+      },
+      {
+        "label": "Q6",
+        "value": 2.1
+      }
+    ],
+    "seconds": 17.676895251999667
+  },
+  {
+    "id": "m06",
+    "raw": "TITLE | Heart rate during a run <0x0A> Minute | Beats per minute <0x0A> 0 | 72 <0x0A> 5 | 118 <0x0A> 10 | 141 <0x0A> 15 | 152 <0x0A> 20 | 158 <0x0A> 25 | 161 <0x0A> 30 | 126",
+    "title": "Heart rate during a run",
+    "rows": [
+      {
+        "label": "0",
+        "value": 72.0
+      },
+      {
+        "label": "5",
+        "value": 118.0
+      },
+      {
+        "label": "10",
+        "value": 141.0
+      },
+      {
+        "label": "15",
+        "value": 152.0
+      },
+      {
+        "label": "20",
+        "value": 158.0
+      },
+      {
+        "label": "25",
+        "value": 161.0
+      },
+      {
+        "label": "30",
+        "value": 126.0
+      }
+    ],
+    "seconds": 18.481029493996175
+  },
+  {
+    "id": "l01",
+    "raw": "TITLE | Air pressure in the week <0x0A>  | hPa <0x0A> Mon | 1012 <0x0A> Tue | 1009 <0x0A> Wed | 1001 <0x0A> Thu | 996 <0x0A> Fri | 1004 <0x0A> Sat | 1015 <0x0A> Sun | 1018",
+    "title": "Air pressure in the week",
+    "rows": [
+      {
+        "label": "Mon",
+        "value": 1012.0
+      },
+      {
+        "label": "Tue",
+        "value": 1009.0
+      },
+      {
+        "label": "Wed",
+        "value": 1001.0
+      },
+      {
+        "label": "Thu",
+        "value": 996.0
+      },
+      {
+        "label": "Fri",
+        "value": 1004.0
+      },
+      {
+        "label": "Sat",
+        "value": 1015.0
+      },
+      {
+        "label": "Sun",
+        "value": 1018.0
+      }
+    ],
+    "seconds": 17.975171783000405
+  },
+  {
+    "id": "l02",
+    "raw": "TITLE | Bike rentals per month <0x0A>  | Rentals <0x0A> Jan | 140 <0x0A> Feb | 163 <0x0A> Mar | 292 <0x0A> Apr | 410 <0x0A> May | 562 <0x0A> Jun | 642 <0x0A> Jul | 701 <0x0A> Aug | 691 <0x0A> Sep | 519 <0x0A> Oct | 382 <0x0A> Nov | 210 <0x0A> Dec | 135",
+    "title": "Bike rentals per month",
+    "rows": [
+      {
+        "label": "Jan",
+        "value": 140.0
+      },
+      {
+        "label": "Feb",
+        "value": 163.0
+      },
+      {
+        "label": "Mar",
+        "value": 292.0
+      },
+      {
+        "label": "Apr",
+        "value": 410.0
+      },
+      {
+        "label": "May",
+        "value": 562.0
+      },
+      {
+        "label": "Jun",
+        "value": 642.0
+      },
+      {
+        "label": "Jul",
+        "value": 701.0
+      },
+      {
+        "label": "Aug",
+        "value": 691.0
+      },
+      {
+        "label": "Sep",
+        "value": 519.0
+      },
+      {
+        "label": "Oct",
+        "value": 382.0
+      },
+      {
+        "label": "Nov",
+        "value": 210.0
+      },
+      {
+        "label": "Dec",
+        "value": 135.0
+      }
+    ],
+    "seconds": 20.12089104300685
+  },
+  {
+    "id": "l03",
+    "raw": "TITLE | Battery charge while idle<0x0A>Hour | Percent<0x0A>i <0x0A> 0 | 100.00<0x0A>2 | 92.75<0x0A>4 | 86.96<0x0A>5 | 77.92<0x0A>6 | 66.02<0x0A>7 | 51.08<0x0A>8 | 42.04<0x0A>9 | 50.74",
+    "title": "Battery charge while idle",
+    "rows": [
+      {
+        "label": "0",
+        "value": 100.0
+      },
+      {
+        "label": "2",
+        "value": 92.75
+      },
+      {
+        "label": "4",
+        "value": 86.96
+      },
+      {
+        "label": "5",
+        "value": 77.92
+      },
+      {
+        "label": "6",
+        "value": 66.02
+      },
+      {
+        "label": "7",
+        "value": 51.08
+      },
+      {
+        "label": "8",
+        "value": 42.04
+      },
+      {
+        "label": "9",
+        "value": 50.74
+      }
+    ],
+    "seconds": 18.821666010000627
+  },
+  {
+    "id": "l04",
+    "raw": "TITLE | Sea ice in the bay <0x0A>  | Thousand km2 <0x0A> 2000 | 64 <0x0A> 2004 | 59 <0x0A> 2008 | 47 <0x0A> 2012 | 31 <0x0A> 2016 | 38 <0x0A> 2020 | 29",
+    "title": "Sea ice in the bay",
+    "rows": [
+      {
+        "label": "2000",
+        "value": 64.0
+      },
+      {
+        "label": "2004",
+        "value": 59.0
+      },
+      {
+        "label": "2008",
+        "value": 47.0
+      },
+      {
+        "label": "2012",
+        "value": 31.0
+      },
+      {
+        "label": "2016",
+        "value": 38.0
+      },
+      {
+        "label": "2020",
+        "value": 29.0
+      }
+    ],
+    "seconds": 18.135381471001892
+  },
+  {
+    "id": "l05",
+    "raw": "TITLE | Noise near the station <0x0A> Hour | Decibels <0x0A> 6 | 48 <0x0A> 9 | 71 <0x0A> 12 | 66 <0x0A> 15 | 63 <0x0A> 18 | 74 <0x0A> 21 | 55",
+    "title": "Noise near the station",
+    "rows": [
+      {
+        "label": "6",
+        "value": 48.0
+      },
+      {
+        "label": "9",
+        "value": 71.0
+      },
+      {
+        "label": "12",
+        "value": 66.0
+      },
+      {
+        "label": "15",
+        "value": 63.0
+      },
+      {
+        "label": "18",
+        "value": 74.0
+      },
+      {
+        "label": "21",
+        "value": 55.0
+      }
+    ],
+    "seconds": 17.60570347600151
+  },
+  {
+    "id": "l06",
+    "raw": "TITLE | Reading speed by grade <0x0A>  | Words per minute <0x0A> G1 | 53 <0x0A> G2 | 89 <0x0A> G3 | 107 <0x0A> G4 | 123 <0x0A> G5 | 139 <0x0A> G6 | 150",
+    "title": "Reading speed by grade",
+    "rows": [
+      {
+        "label": "G1",
+        "value": 53.0
+      },
+      {
+        "label": "G2",
+        "value": 89.0
+      },
+      {
+        "label": "G3",
+        "value": 107.0
+      },
+      {
+        "label": "G4",
+        "value": 123.0
+      },
+      {
+        "label": "G5",
+        "value": 139.0
+      },
+      {
+        "label": "G6",
+        "value": 150.0
+      }
+    ],
+    "seconds": 18.71417892399768
+  },
+  {
+    "id": "x01",
+    "raw": "TITLE | Cost per unit (log scale) <0x0A>  |  <0x0A> 2000 | 10 <0x0A> 2005 | 10.1 <0x0A> 2010 | 9.9 <0x0A> 2015 | 10.3 <0x0A> 2020 | 10.4",
+    "title": "Cost per unit (log scale)",
+    "rows": [
+      {
+        "label": "2000",
+        "value": 10.0
+      },
+      {
+        "label": "2005",
+        "value": 10.1
+      },
+      {
+        "label": "2010",
+        "value": 9.9
+      },
+      {
+        "label": "2015",
+        "value": 10.3
+      },
+      {
+        "label": "2020",
+        "value": 10.4
+      }
+    ],
+    "seconds": 18.079132498001854
+  },
+  {
+    "id": "x02",
+    "raw": "TITLE | Recycled waste (tonnes) <0x0A>  | Paper | Glass <0x0A> Q1 | 12 | 18 <0x0A> Q2 | 18 | 13 <0x0A> Q3 | 25 | 15 <0x0A> Q4 | 30 | 9",
+    "title": "Recycled waste (tonnes)",
+    "rows": [
+      {
+        "label": "Q1",
+        "value": 12.0
+      },
+      {
+        "label": "Q2",
+        "value": 18.0
+      },
+      {
+        "label": "Q3",
+        "value": 25.0
+      },
+      {
+        "label": "Q4",
+        "value": 30.0
+      }
+    ],
+    "seconds": 17.715709551994223
+  },
+  {
+    "id": "x03",
+    "raw": "TITLE | Sales and return rate <0x0A>  | Sales <0x0A> Mon | 30 <0x0A> Tue | 42 <0x0A> Wed | 22 <0x0A> Thu | 61 <0x0A> Fri | 51",
+    "title": "Sales and return rate",
+    "rows": [
+      {
+        "label": "Mon",
+        "value": 30.0
+      },
+      {
+        "label": "Tue",
+        "value": 42.0
+      },
+      {
+        "label": "Wed",
+        "value": 22.0
+      },
+      {
+        "label": "Thu",
+        "value": 61.0
+      },
+      {
+        "label": "Fri",
+        "value": 51.0
+      }
+    ],
+    "seconds": 16.39587322800071
+  },
+  {
+    "id": "x04",
+    "raw": "TITLE | Would you move house? <0x0A> No | 24% <0x0A> Maybe | 29% <0x0A> Don't know | 9% <0x0A> Yes | 38%",
+    "title": "Would you move house?",
+    "rows": [
+      {
+        "label": "No",
+        "value": 24.0
+      },
+      {
+        "label": "Maybe",
+        "value": 29.0
+      },
+      {
+        "label": "Don't know",
+        "value": 9.0
+      },
+      {
+        "label": "Yes",
+        "value": 38.0
+      }
+    ],
+    "seconds": 16.488721569003246
+  },
+  {
+    "id": "x05",
+    "raw": "TITLE | Axis whose labels do not match its spacing <0x0A> A | 1 <0x0A> B | 2.5 <0x0A> C | 1.5 <0x0A> D | 90",
+    "title": "Axis whose labels do not match its spacing",
+    "rows": [
+      {
+        "label": "A",
+        "value": 1.0
+      },
+      {
+        "label": "B",
+        "value": 2.5
+      },
+      {
+        "label": "C",
+        "value": 1.5
+      },
+      {
+        "label": "D",
+        "value": 90.0
+      }
+    ],
+    "seconds": 16.114332376004313
+  }
+]

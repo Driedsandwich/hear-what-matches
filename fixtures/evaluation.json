@@ -1,0 +1,7312 @@
+{
+  "node": "v22.22.3",
+  "platform": "darwin",
+  "architecture": "arm64",
+  "ocrModel": "@tesseract.js-data/eng@1.0.0/4.0.0_best_int",
+  "ocrCore": "tesseract.js-core@6.1.2 (vendored BMP/LSTM build)",
+  "matchFraction": 0.008,
+  "workerStartupMs": 100.77049999999998,
+  "charts": [
+    {
+      "id": "v01",
+      "file": "v01.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 296.59175000000005,
+      "checkMs": 31.32579199999998,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Jan",
+            "value": 42
+          },
+          "status": "match",
+          "measuredLabel": "Jan",
+          "measuredValue": 42.17948717948717,
+          "claimedPoint": {
+            "x": 116,
+            "y": 217.19999999999996
+          },
+          "measuredPoint": {
+            "x": 116,
+            "y": 216.5
+          },
+          "truePoint": {
+            "x": 115.73,
+            "y": 217.49
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Feb",
+            "value": 55
+          },
+          "status": "match",
+          "measuredLabel": "Feb",
+          "measuredValue": 54.99999999999999,
+          "claimedPoint": {
+            "x": 207,
+            "y": 166.49999999999997
+          },
+          "measuredPoint": {
+            "x": 207,
+            "y": 166.5
+          },
+          "truePoint": {
+            "x": 206.82,
+            "y": 166.8
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Mar",
+            "value": 61
+          },
+          "status": "match",
+          "measuredLabel": "Mar",
+          "measuredValue": 61.153846153846146,
+          "claimedPoint": {
+            "x": 298,
+            "y": 143.09999999999997
+          },
+          "measuredPoint": {
+            "x": 298,
+            "y": 142.5
+          },
+          "truePoint": {
+            "x": 297.91,
+            "y": 143.4
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Apr",
+            "value": 38
+          },
+          "status": "match",
+          "measuredLabel": "Apr",
+          "measuredValue": 38.076923076923066,
+          "claimedPoint": {
+            "x": 389,
+            "y": 232.79999999999998
+          },
+          "measuredPoint": {
+            "x": 389,
+            "y": 232.5
+          },
+          "truePoint": {
+            "x": 388.99,
+            "y": 233.09
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "May",
+            "value": 70
+          },
+          "status": "match",
+          "measuredLabel": "May",
+          "measuredValue": 70.12820512820511,
+          "claimedPoint": {
+            "x": 480,
+            "y": 107.99999999999996
+          },
+          "measuredPoint": {
+            "x": 480,
+            "y": 107.5
+          },
+          "truePoint": {
+            "x": 480.08,
+            "y": 108.31
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Jun",
+            "value": 84
+          },
+          "status": "match",
+          "measuredLabel": "Jun",
+          "measuredValue": 83.97435897435896,
+          "claimedPoint": {
+            "x": 571,
+            "y": 53.399999999999956
+          },
+          "measuredPoint": {
+            "x": 571,
+            "y": 53.5
+          },
+          "truePoint": {
+            "x": 571.17,
+            "y": 53.71
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 38
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v02",
+      "file": "v02.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 292.279083,
+      "checkMs": 7.82816600000001,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Class A",
+            "value": 71.5
+          },
+          "status": "match",
+          "measuredLabel": "Class A",
+          "measuredValue": 71.72376559166065,
+          "claimedPoint": {
+            "x": 131,
+            "y": 97.38835712286597
+          },
+          "measuredPoint": {
+            "x": 131,
+            "y": 96.5
+          },
+          "truePoint": {
+            "x": 131.34,
+            "y": 97.39
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Class B",
+            "value": 64
+          },
+          "status": "match",
+          "measuredLabel": "Class B",
+          "measuredValue": 64.16715623149446,
+          "claimedPoint": {
+            "x": 273,
+            "y": 127.16361600895608
+          },
+          "measuredPoint": {
+            "x": 273,
+            "y": 126.5
+          },
+          "truePoint": {
+            "x": 272.75,
+            "y": 127.17
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Class C",
+            "value": 82.5
+          },
+          "status": "match",
+          "measuredLabel": "Class C",
+          "measuredValue": 82.5549056745655,
+          "claimedPoint": {
+            "x": 414,
+            "y": 53.71797742326713
+          },
+          "measuredPoint": {
+            "x": 414,
+            "y": 53.5
+          },
+          "truePoint": {
+            "x": 414.16,
+            "y": 53.71
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Class D",
+            "value": 77
+          },
+          "status": "match",
+          "measuredLabel": "Class D",
+          "measuredValue": 77.01339214377697,
+          "claimedPoint": {
+            "x": 556,
+            "y": 75.55316727306655
+          },
+          "measuredPoint": {
+            "x": 556,
+            "y": 75.5
+          },
+          "truePoint": {
+            "x": 555.57,
+            "y": 75.55
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 4,
+        "passed": 4,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 82.5
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v03",
+      "file": "v03.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 234.96954099999994,
+      "checkMs": 5.679084000000103,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "2019",
+            "value": 12400
+          },
+          "status": "match",
+          "measuredLabel": "2019",
+          "measuredValue": 12434.285454548037,
+          "claimedPoint": {
+            "x": 149,
+            "y": 97.28469440832247
+          },
+          "measuredPoint": {
+            "x": 149,
+            "y": 96.5
+          },
+          "truePoint": {
+            "x": 149.21,
+            "y": 97.23
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2020",
+            "value": 3100
+          },
+          "status": "match",
+          "measuredLabel": "2020",
+          "measuredValue": 3127.730264045669,
+          "claimedPoint": {
+            "x": 254,
+            "y": 310.13466514954484
+          },
+          "measuredPoint": {
+            "x": 254,
+            "y": 309.5
+          },
+          "truePoint": {
+            "x": 253.99,
+            "y": 310.27
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "2021",
+            "value": 5200
+          },
+          "status": "match",
+          "measuredLabel": "2021",
+          "measuredValue": 5224.982137961695,
+          "claimedPoint": {
+            "x": 359,
+            "y": 262.07176853055915
+          },
+          "measuredPoint": {
+            "x": 359,
+            "y": 261.5
+          },
+          "truePoint": {
+            "x": 358.76,
+            "y": 262.16
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "2022",
+            "value": 9800
+          },
+          "status": "match",
+          "measuredLabel": "2022",
+          "measuredValue": 9812.720612153003,
+          "claimedPoint": {
+            "x": 464,
+            "y": 156.7911378413524
+          },
+          "measuredPoint": {
+            "x": 464,
+            "y": 156.5
+          },
+          "truePoint": {
+            "x": 463.54,
+            "y": 156.79
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "2023",
+            "value": 14300
+          },
+          "status": "match",
+          "measuredLabel": "2023",
+          "measuredValue": 14313.07359159781,
+          "claimedPoint": {
+            "x": 568,
+            "y": 53.79921651495446
+          },
+          "measuredPoint": {
+            "x": 568,
+            "y": 53.5
+          },
+          "truePoint": {
+            "x": 568.32,
+            "y": 53.71
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "swap-labels": {
+          "untrue": 20,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "shift-values": {
+          "untrue": 10,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 10
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 10,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 5,
+        "passed": 5,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 5200
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v04",
+      "file": "v04.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 194.50537499999996,
+      "checkMs": 31.82220899999993,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Walk",
+            "value": 0.21
+          },
+          "status": "match",
+          "measuredLabel": "Walk",
+          "measuredValue": 0.2100962686722039,
+          "claimedPoint": {
+            "x": 199.5,
+            "y": 214.66396668963247
+          },
+          "measuredPoint": {
+            "x": 199.5,
+            "y": 214.5
+          },
+          "truePoint": {
+            "x": 199.69,
+            "y": 215.04
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Cycle",
+            "value": 0.09
+          },
+          "status": "match",
+          "measuredLabel": "Cycle",
+          "measuredValue": 0.08973598179905301,
+          "claimedPoint": {
+            "x": 361.5,
+            "y": 419.0503190246533
+          },
+          "measuredPoint": {
+            "x": 361.5,
+            "y": 419.5
+          },
+          "truePoint": {
+            "x": 362.17,
+            "y": 419.54
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Bus",
+            "value": 0.17
+          },
+          "status": "match",
+          "measuredLabel": "Bus",
+          "measuredValue": 0.17017188083135387,
+          "claimedPoint": {
+            "x": 524.5,
+            "y": 282.79275080130606
+          },
+          "measuredPoint": {
+            "x": 524.5,
+            "y": 282.5
+          },
+          "truePoint": {
+            "x": 524.65,
+            "y": 283.21
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Train",
+            "value": 0.24
+          },
+          "status": "match",
+          "measuredLabel": "Train",
+          "measuredValue": 0.24003955955284145,
+          "claimedPoint": {
+            "x": 686.5,
+            "y": 163.56737860587728
+          },
+          "measuredPoint": {
+            "x": 686.5,
+            "y": 163.5
+          },
+          "truePoint": {
+            "x": 687.12,
+            "y": 163.92
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Car",
+            "value": 0.29
+          },
+          "status": "match",
+          "measuredLabel": "Car",
+          "measuredValue": 0.289945044353904,
+          "claimedPoint": {
+            "x": 849.5,
+            "y": 78.40639846628528
+          },
+          "measuredPoint": {
+            "x": 849.5,
+            "y": 78.5
+          },
+          "truePoint": {
+            "x": 849.6,
+            "y": 78.71
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "swap-labels": {
+          "untrue": 20,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "shift-values": {
+          "untrue": 10,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 10
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 10,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 5,
+        "passed": 5,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 0.17
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v05",
+      "file": "v05.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 243.52595799999995,
+      "checkMs": 6.436500000000024,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Jan",
+            "value": 4
+          },
+          "status": "match",
+          "measuredLabel": "Jan",
+          "measuredValue": 4.044432248517831,
+          "claimedPoint": {
+            "x": 123,
+            "y": 145.31375083574773
+          },
+          "measuredPoint": {
+            "x": 123,
+            "y": 144.5
+          },
+          "truePoint": {
+            "x": 122.89,
+            "y": 144.93
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Feb",
+            "value": 7
+          },
+          "status": "match",
+          "measuredLabel": "Feb",
+          "measuredValue": 7.047530446549392,
+          "claimedPoint": {
+            "x": 188,
+            "y": 90.37049253398709
+          },
+          "measuredPoint": {
+            "x": 188,
+            "y": 89.5
+          },
+          "truePoint": {
+            "x": 188.18,
+            "y": 89.75
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Mar",
+            "value": -3
+          },
+          "status": "match",
+          "measuredLabel": "Mar",
+          "measuredValue": -2.9991980705016488,
+          "claimedPoint": {
+            "x": 253,
+            "y": 273.51468687318925
+          },
+          "measuredPoint": {
+            "x": 253,
+            "y": 273.5
+          },
+          "truePoint": {
+            "x": 253.46,
+            "y": 273.68
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Apr",
+            "value": -8
+          },
+          "status": "match",
+          "measuredLabel": "Apr",
+          "measuredValue": -8.022562329027169,
+          "claimedPoint": {
+            "x": 319,
+            "y": 365.08678404279027
+          },
+          "measuredPoint": {
+            "x": 319,
+            "y": 365.5
+          },
+          "truePoint": {
+            "x": 318.75,
+            "y": 365.64
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "May",
+            "value": -5
+          },
+          "status": "match",
+          "measuredLabel": "May",
+          "measuredValue": -4.964862345576853,
+          "claimedPoint": {
+            "x": 384,
+            "y": 310.14352574102963
+          },
+          "measuredPoint": {
+            "x": 384,
+            "y": 309.5
+          },
+          "truePoint": {
+            "x": 384.03,
+            "y": 310.47
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Jun",
+            "value": 2
+          },
+          "status": "match",
+          "measuredLabel": "Jun",
+          "measuredValue": 2.0241661880238713,
+          "claimedPoint": {
+            "x": 449,
+            "y": 181.94258970358817
+          },
+          "measuredPoint": {
+            "x": 449,
+            "y": 181.5
+          },
+          "truePoint": {
+            "x": 449.32,
+            "y": 181.72
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "Jul",
+            "value": 6
+          },
+          "status": "match",
+          "measuredLabel": "Jul",
+          "measuredValue": 6.06469830901179,
+          "claimedPoint": {
+            "x": 515,
+            "y": 108.6849119679073
+          },
+          "measuredPoint": {
+            "x": 515,
+            "y": 107.5
+          },
+          "truePoint": {
+            "x": 514.6,
+            "y": 108.15
+          }
+        },
+        {
+          "index": 7,
+          "row": {
+            "label": "Aug",
+            "value": 9
+          },
+          "status": "match",
+          "measuredLabel": "Aug",
+          "measuredValue": 9.06779650704335,
+          "claimedPoint": {
+            "x": 580,
+            "y": 53.74165366614666
+          },
+          "measuredPoint": {
+            "x": 580,
+            "y": 52.5
+          },
+          "truePoint": {
+            "x": 579.89,
+            "y": 52.97
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "swap-labels": {
+          "untrue": 56,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-values": {
+          "untrue": 16,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 16
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 16,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 8,
+        "passed": 8,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 4,
+          "row": {
+            "label": "[extra category]",
+            "value": -5
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v06",
+      "file": "v06.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 158.51033400000006,
+      "checkMs": 6.830375000000004,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Clay",
+            "value": 18
+          },
+          "status": "match",
+          "measuredLabel": "Clay",
+          "measuredValue": 18.039156501642637,
+          "claimedPoint": {
+            "x": 131,
+            "y": 162.97480364436066
+          },
+          "measuredPoint": {
+            "x": 131,
+            "y": 162.5
+          },
+          "truePoint": {
+            "x": 131.34,
+            "y": 162.9
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Sand",
+            "value": 9
+          },
+          "status": "match",
+          "measuredLabel": "Sand",
+          "measuredValue": 9.05005389103647,
+          "claimedPoint": {
+            "x": 273,
+            "y": 272.1069431354068
+          },
+          "measuredPoint": {
+            "x": 273,
+            "y": 271.5
+          },
+          "truePoint": {
+            "x": 272.75,
+            "y": 272.09
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Loam",
+            "value": 27
+          },
+          "status": "match",
+          "measuredLabel": "Loam",
+          "measuredValue": 27.02825911224881,
+          "claimedPoint": {
+            "x": 414,
+            "y": 53.842664153314466
+          },
+          "measuredPoint": {
+            "x": 414,
+            "y": 53.5
+          },
+          "truePoint": {
+            "x": 414.16,
+            "y": 53.71
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Peat",
+            "value": 22
+          },
+          "status": "match",
+          "measuredLabel": "Peat",
+          "measuredValue": 22.080129234850915,
+          "claimedPoint": {
+            "x": 556,
+            "y": 114.47163053722902
+          },
+          "measuredPoint": {
+            "x": 556,
+            "y": 113.5
+          },
+          "truePoint": {
+            "x": 555.57,
+            "y": 114.37
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 4,
+        "passed": 4,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 27
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v07",
+      "file": "v07.jpg",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 202.72216600000002,
+      "checkMs": 7.100625000000036,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "s1",
+            "value": 212
+          },
+          "status": "match",
+          "measuredLabel": "s1",
+          "measuredValue": 212.23695646448417,
+          "claimedPoint": {
+            "x": 120,
+            "y": 172.29973333333328
+          },
+          "measuredPoint": {
+            "x": 120,
+            "y": 171.5
+          },
+          "truePoint": {
+            "x": 119.56,
+            "y": 172.21
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "s2",
+            "value": 198
+          },
+          "status": "match",
+          "measuredLabel": "s2",
+          "measuredValue": 198.31112223129395,
+          "claimedPoint": {
+            "x": 196,
+            "y": 219.55004444444438
+          },
+          "measuredPoint": {
+            "x": 196,
+            "y": 218.5
+          },
+          "truePoint": {
+            "x": 195.67,
+            "y": 219.42
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "s3",
+            "value": 240
+          },
+          "status": "match",
+          "measuredLabel": "s3",
+          "measuredValue": 240.08862493086463,
+          "claimedPoint": {
+            "x": 272,
+            "y": 77.79911111111105
+          },
+          "measuredPoint": {
+            "x": 272,
+            "y": 77.5
+          },
+          "truePoint": {
+            "x": 271.78,
+            "y": 77.8
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "s4",
+            "value": 205
+          },
+          "status": "match",
+          "measuredLabel": "s4",
+          "measuredValue": 205.12589217519553,
+          "claimedPoint": {
+            "x": 348,
+            "y": 195.92488888888883
+          },
+          "measuredPoint": {
+            "x": 348,
+            "y": 195.5
+          },
+          "truePoint": {
+            "x": 347.89,
+            "y": 195.82
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "s5",
+            "value": 221
+          },
+          "status": "match",
+          "measuredLabel": "s5",
+          "measuredValue": 221.12578682609495,
+          "claimedPoint": {
+            "x": 424,
+            "y": 141.92453333333327
+          },
+          "measuredPoint": {
+            "x": 424,
+            "y": 141.5
+          },
+          "truePoint": {
+            "x": 424,
+            "y": 141.87
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "s6",
+            "value": 190
+          },
+          "status": "match",
+          "measuredLabel": "s6",
+          "measuredValue": 190.3111749058442,
+          "claimedPoint": {
+            "x": 500,
+            "y": 246.55022222222215
+          },
+          "measuredPoint": {
+            "x": 500,
+            "y": 245.5
+          },
+          "truePoint": {
+            "x": 500.11,
+            "y": 246.4
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "s7",
+            "value": 233
+          },
+          "status": "match",
+          "measuredLabel": "s7",
+          "measuredValue": 233.27385498696304,
+          "claimedPoint": {
+            "x": 576,
+            "y": 101.4242666666666
+          },
+          "measuredPoint": {
+            "x": 576,
+            "y": 100.5
+          },
+          "truePoint": {
+            "x": 576.21,
+            "y": 101.4
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "swap-labels": {
+          "untrue": 42,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "shift-values": {
+          "untrue": 14,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 14
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 14,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 7,
+        "passed": 7,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 205
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "v08",
+      "file": "v08.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 181.9844579999999,
+      "checkMs": 6.3947079999998095,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "1F",
+            "value": 530
+          },
+          "status": "match",
+          "measuredLabel": "1F",
+          "measuredValue": 531.4126180059866,
+          "claimedPoint": {
+            "x": 130,
+            "y": 140.14240837696335
+          },
+          "measuredPoint": {
+            "x": 130,
+            "y": 139.5
+          },
+          "truePoint": {
+            "x": 129.67,
+            "y": 140.15
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2F",
+            "value": 610
+          },
+          "status": "match",
+          "measuredLabel": "2F",
+          "measuredValue": 610.5744876813262,
+          "claimedPoint": {
+            "x": 239,
+            "y": 103.76125654450261
+          },
+          "measuredPoint": {
+            "x": 239,
+            "y": 103.5
+          },
+          "truePoint": {
+            "x": 238.75,
+            "y": 103.76
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "3F",
+            "value": 480
+          },
+          "status": "match",
+          "measuredLabel": "3F",
+          "measuredValue": 480.8369790467419,
+          "claimedPoint": {
+            "x": 348,
+            "y": 162.8806282722513
+          },
+          "measuredPoint": {
+            "x": 348,
+            "y": 162.5
+          },
+          "truePoint": {
+            "x": 347.83,
+            "y": 162.9
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "4F",
+            "value": 720
+          },
+          "status": "match",
+          "measuredLabel": "4F",
+          "measuredValue": 720.5215288970758,
+          "claimedPoint": {
+            "x": 457,
+            "y": 53.73717277486911
+          },
+          "measuredPoint": {
+            "x": 457,
+            "y": 53.5
+          },
+          "truePoint": {
+            "x": 456.91,
+            "y": 53.71
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "5F",
+            "value": 655
+          },
+          "status": "match",
+          "measuredLabel": "5F",
+          "measuredValue": 656.7522449919411,
+          "claimedPoint": {
+            "x": 566,
+            "y": 83.29685863874346
+          },
+          "measuredPoint": {
+            "x": 566,
+            "y": 82.5
+          },
+          "truePoint": {
+            "x": 565.99,
+            "y": 83.28
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "swap-labels": {
+          "untrue": 20,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "shift-values": {
+          "untrue": 10,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 10
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 10,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 5,
+        "passed": 5,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 480
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "h01",
+      "file": "h01.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 151.1904169999998,
+      "checkMs": 6.995625000000018,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Child",
+            "value": 10.5
+          },
+          "status": "match",
+          "measuredLabel": "Child",
+          "measuredValue": 10.504192672553259,
+          "claimedPoint": {
+            "x": 598.288748700501,
+            "y": 77
+          },
+          "measuredPoint": {
+            "x": 598.5,
+            "y": 77
+          },
+          "truePoint": {
+            "x": 598.52,
+            "y": 76.65
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Teen",
+            "value": 8.5
+          },
+          "status": "match",
+          "measuredLabel": "Teen",
+          "measuredValue": 8.49966096608254,
+          "claimedPoint": {
+            "x": 497.51708250637944,
+            "y": 159
+          },
+          "measuredPoint": {
+            "x": 497.5,
+            "y": 159
+          },
+          "truePoint": {
+            "x": 497.63,
+            "y": 158.57
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Adult",
+            "value": 7
+          },
+          "status": "match",
+          "measuredLabel": "Adult",
+          "measuredValue": 6.991300474084771,
+          "claimedPoint": {
+            "x": 421.93833286078825,
+            "y": 240
+          },
+          "measuredPoint": {
+            "x": 421.5,
+            "y": 240
+          },
+          "truePoint": {
+            "x": 421.96,
+            "y": 240.49
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Senior",
+            "value": 7.5
+          },
+          "status": "match",
+          "measuredLabel": "Senior",
+          "measuredValue": 7.487471688557721,
+          "claimedPoint": {
+            "x": 447.1312494093187,
+            "y": 322
+          },
+          "measuredPoint": {
+            "x": 446.5,
+            "y": 322
+          },
+          "truePoint": {
+            "x": 447.18,
+            "y": 322.4
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "bottom-up -2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "bottom-up shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 4,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 4,
+        "passed": 4,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 7
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      },
+      "bottomUpMatches": 4
+    },
+    {
+      "id": "h02",
+      "file": "h02.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 200.07458399999996,
+      "checkMs": 5.69420799999989,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Bottles",
+            "value": 320
+          },
+          "status": "match",
+          "measuredLabel": "Bottles",
+          "measuredValue": 319.2290112250708,
+          "claimedPoint": {
+            "x": 478.47607512725995,
+            "y": 68
+          },
+          "measuredPoint": {
+            "x": 477.5,
+            "y": 68
+          },
+          "truePoint": {
+            "x": 478.46,
+            "y": 67.88
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Bags",
+            "value": 210
+          },
+          "status": "match",
+          "measuredLabel": "Bags",
+          "measuredValue": 209.43475797327574,
+          "claimedPoint": {
+            "x": 339.2155988531976,
+            "y": 121
+          },
+          "measuredPoint": {
+            "x": 338.5,
+            "y": 121
+          },
+          "truePoint": {
+            "x": 339.2,
+            "y": 120.54
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Caps",
+            "value": 415
+          },
+          "status": "match",
+          "measuredLabel": "Caps",
+          "measuredValue": 414.8053036241154,
+          "claimedPoint": {
+            "x": 598.7464864548593,
+            "y": 173
+          },
+          "measuredPoint": {
+            "x": 598.5,
+            "y": 173
+          },
+          "truePoint": {
+            "x": 598.73,
+            "y": 173.2
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Straws",
+            "value": 150
+          },
+          "status": "match",
+          "measuredLabel": "Straws",
+          "measuredValue": 149.40336770610725,
+          "claimedPoint": {
+            "x": 263.25533906734535,
+            "y": 226
+          },
+          "measuredPoint": {
+            "x": 262.5,
+            "y": 226
+          },
+          "truePoint": {
+            "x": 263.24,
+            "y": 225.86
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Nets",
+            "value": 95
+          },
+          "status": "match",
+          "measuredLabel": "Nets",
+          "measuredValue": 94.90118443723057,
+          "claimedPoint": {
+            "x": 193.62510093031418,
+            "y": 279
+          },
+          "measuredPoint": {
+            "x": 193.5,
+            "y": 279
+          },
+          "truePoint": {
+            "x": 193.62,
+            "y": 278.52
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Cups",
+            "value": 180
+          },
+          "status": "match",
+          "measuredLabel": "Cups",
+          "measuredValue": 179.4190628396915,
+          "claimedPoint": {
+            "x": 301.2354689602715,
+            "y": 331
+          },
+          "measuredPoint": {
+            "x": 300.5,
+            "y": 331
+          },
+          "truePoint": {
+            "x": 301.22,
+            "y": 331.18
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "bottom-up -2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up +2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up -3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up +3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up -5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up +5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up -10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up +10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "bottom-up shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "bottom-up shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 4,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 150
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      },
+      "bottomUpMatches": 6
+    },
+    {
+      "id": "h03",
+      "file": "h03.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 175.02854200000002,
+      "checkMs": 14.161625000000186,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "North",
+            "value": 1450
+          },
+          "status": "match",
+          "measuredLabel": "North",
+          "measuredValue": 1449.0652643597489,
+          "claimedPoint": {
+            "x": 518.7719548921405,
+            "y": 112.5
+          },
+          "measuredPoint": {
+            "x": 518.5,
+            "y": 112.5
+          },
+          "truePoint": {
+            "x": 519.3,
+            "y": 113.46
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "South",
+            "value": 2300
+          },
+          "status": "match",
+          "measuredLabel": "South",
+          "measuredValue": 2301.465590596602,
+          "claimedPoint": {
+            "x": 766.0735965170709,
+            "y": 236.5
+          },
+          "measuredPoint": {
+            "x": 766.5,
+            "y": 236.5
+          },
+          "truePoint": {
+            "x": 766.58,
+            "y": 237.35
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "East",
+            "value": 1900
+          },
+          "status": "match",
+          "measuredLabel": "East",
+          "measuredValue": 1899.3251141058286,
+          "claimedPoint": {
+            "x": 649.6963533994566,
+            "y": 360.5
+          },
+          "measuredPoint": {
+            "x": 649.5,
+            "y": 360.5
+          },
+          "truePoint": {
+            "x": 650.21,
+            "y": 361.23
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "West",
+            "value": 2750
+          },
+          "status": "match",
+          "measuredLabel": "West",
+          "measuredValue": 2748.288342253017,
+          "claimedPoint": {
+            "x": 896.9979950243869,
+            "y": 484.5
+          },
+          "measuredPoint": {
+            "x": 896.5,
+            "y": 484.5
+          },
+          "truePoint": {
+            "x": 897.5,
+            "y": 485.12
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "-10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "+10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "bottom-up -2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +2%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +3%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +5%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up -10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up +10%": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up swap-labels": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up scale-10x": {
+          "untrue": 4,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up shift-values": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "bottom-up shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 8,
+          "stillTrueAccepted": 4,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 4,
+        "passed": 4,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 1900
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      },
+      "bottomUpMatches": 4
+    },
+    {
+      "id": "h04",
+      "file": "h04.jpg",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 235.85570800000005,
+      "checkMs": 5.902624999999716,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Math",
+            "value": 48
+          },
+          "status": "match",
+          "measuredLabel": "Math",
+          "measuredValue": 47.99065420560748,
+          "claimedPoint": {
+            "x": 594.6,
+            "y": 71
+          },
+          "measuredPoint": {
+            "x": 594.5,
+            "y": 71
+          },
+          "truePoint": {
+            "x": 594.52,
+            "y": 71.31
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Reading",
+            "value": 35
+          },
+          "status": "match",
+          "measuredLabel": "Reading",
+          "measuredValue": 35,
+          "claimedPoint": {
+            "x": 455.50000000000006,
+            "y": 135
+          },
+          "measuredPoint": {
+            "x": 455.5,
+            "y": 135
+          },
+          "truePoint": {
+            "x": 455.5,
+            "y": 135.42
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Science",
+            "value": 41
+          },
+          "status": "match",
+          "measuredLabel": "Science",
+          "measuredValue": 40.981308411214954,
+          "claimedPoint": {
+            "x": 519.7,
+            "y": 200
+          },
+          "measuredPoint": {
+            "x": 519.5,
+            "y": 200
+          },
+          "truePoint": {
+            "x": 519.67,
+            "y": 199.53
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "History",
+            "value": 26
+          },
+          "status": "match",
+          "measuredLabel": "History",
+          "measuredValue": 25.93457943925233,
+          "claimedPoint": {
+            "x": 359.20000000000005,
+            "y": 264
+          },
+          "measuredPoint": {
+            "x": 358.5,
+            "y": 264
+          },
+          "truePoint": {
+            "x": 359.26,
+            "y": 263.64
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Art",
+            "value": 15
+          },
+          "status": "match",
+          "measuredLabel": "Art",
+          "measuredValue": 14.999999999999996,
+          "claimedPoint": {
+            "x": 241.50000000000003,
+            "y": 328
+          },
+          "measuredPoint": {
+            "x": 241.5,
+            "y": 328
+          },
+          "truePoint": {
+            "x": 241.63,
+            "y": 327.74
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "-10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "+10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "swap-labels": {
+          "untrue": 20,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "shift-values": {
+          "untrue": 10,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 10
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 10,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "bottom-up -2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up +2%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up -3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up +3%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up -5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up +5%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up -10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up +10%": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up swap-labels": {
+          "untrue": 20,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 4
+        },
+        "bottom-up scale-10x": {
+          "untrue": 5,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 5
+        },
+        "bottom-up shift-values": {
+          "untrue": 10,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 10
+        },
+        "bottom-up shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 10,
+          "stillTrueAccepted": 2,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 5,
+        "passed": 5,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 2,
+          "row": {
+            "label": "[extra category]",
+            "value": 41
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      },
+      "bottomUpMatches": 5
+    },
+    {
+      "id": "m01",
+      "file": "m01.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 236.88250000000016,
+      "checkMs": 4.233749999999873,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "0",
+            "value": 11
+          },
+          "status": "match",
+          "measuredLabel": "0",
+          "measuredValue": 11.005119043529051,
+          "claimedPoint": {
+            "x": 88,
+            "y": 305.10804931109504
+          },
+          "measuredPoint": {
+            "x": 88,
+            "y": 305
+          },
+          "truePoint": {
+            "x": 87.62,
+            "y": 304.85
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "3",
+            "value": 9
+          },
+          "status": "match",
+          "measuredLabel": "3",
+          "measuredValue": 9.015288418593467,
+          "claimedPoint": {
+            "x": 161,
+            "y": 347.32269760696164
+          },
+          "measuredPoint": {
+            "x": 161,
+            "y": 347
+          },
+          "truePoint": {
+            "x": 160.73,
+            "y": 346.98
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "6",
+            "value": 10
+          },
+          "status": "match",
+          "measuredLabel": "6",
+          "measuredValue": 10.01020373106126,
+          "claimedPoint": {
+            "x": 234,
+            "y": 326.21537345902834
+          },
+          "measuredPoint": {
+            "x": 234,
+            "y": 326
+          },
+          "truePoint": {
+            "x": 233.84,
+            "y": 325.91
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "9",
+            "value": 15
+          },
+          "status": "match",
+          "measuredLabel": "9",
+          "measuredValue": 14.984780293400217,
+          "claimedPoint": {
+            "x": 307,
+            "y": 220.6787527193619
+          },
+          "measuredPoint": {
+            "x": 307,
+            "y": 221
+          },
+          "truePoint": {
+            "x": 306.96,
+            "y": 220.59
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "12",
+            "value": 21
+          },
+          "status": "match",
+          "measuredLabel": "12",
+          "measuredValue": 21.001649087848286,
+          "claimedPoint": {
+            "x": 380,
+            "y": 94.03480783176221
+          },
+          "measuredPoint": {
+            "x": 380,
+            "y": 94
+          },
+          "truePoint": {
+            "x": 380.07,
+            "y": 94.21
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "15",
+            "value": 23
+          },
+          "status": "match",
+          "measuredLabel": "15",
+          "measuredValue": 22.99147971278387,
+          "claimedPoint": {
+            "x": 453,
+            "y": 51.82015953589564
+          },
+          "measuredPoint": {
+            "x": 453,
+            "y": 52
+          },
+          "truePoint": {
+            "x": 453.18,
+            "y": 52.08
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "18",
+            "value": 18
+          },
+          "status": "match",
+          "measuredLabel": "18",
+          "measuredValue": 18.016903150444914,
+          "claimedPoint": {
+            "x": 526,
+            "y": 157.35678027556207
+          },
+          "measuredPoint": {
+            "x": 526,
+            "y": 157
+          },
+          "truePoint": {
+            "x": 526.3,
+            "y": 157.4
+          }
+        },
+        {
+          "index": 7,
+          "row": {
+            "label": "21",
+            "value": 14
+          },
+          "status": "match",
+          "measuredLabel": "21",
+          "measuredValue": 13.989864980932424,
+          "claimedPoint": {
+            "x": 599,
+            "y": 241.7860768672952
+          },
+          "measuredPoint": {
+            "x": 599,
+            "y": 242
+          },
+          "truePoint": {
+            "x": 599.41,
+            "y": 241.66
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "swap-labels": {
+          "untrue": 56,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-values": {
+          "untrue": 16,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 16
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 16,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 8,
+        "passed": 8,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 4,
+          "row": {
+            "label": "[extra category]",
+            "value": 21
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "m02",
+      "file": "m02.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 196.1300000000001,
+      "checkMs": 3.9792919999999867,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "1",
+            "value": 2
+          },
+          "status": "match",
+          "measuredLabel": "1",
+          "measuredValue": 1.9872074156425583,
+          "claimedPoint": {
+            "x": 100,
+            "y": 346.7962918660287
+          },
+          "measuredPoint": {
+            "x": 100,
+            "y": 347
+          },
+          "truePoint": {
+            "x": 100.03,
+            "y": 346.98
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2",
+            "value": 3.5
+          },
+          "status": "match",
+          "measuredLabel": "2",
+          "measuredValue": 3.4943736666566494,
+          "claimedPoint": {
+            "x": 171,
+            "y": 322.9104066985646
+          },
+          "measuredPoint": {
+            "x": 171,
+            "y": 323
+          },
+          "truePoint": {
+            "x": 171.45,
+            "y": 323.07
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "3",
+            "value": 6
+          },
+          "status": "match",
+          "measuredLabel": "3",
+          "measuredValue": 6.0063174183468035,
+          "claimedPoint": {
+            "x": 243,
+            "y": 283.10059808612436
+          },
+          "measuredPoint": {
+            "x": 243,
+            "y": 283
+          },
+          "truePoint": {
+            "x": 242.88,
+            "y": 283.22
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "4",
+            "value": 9.5
+          },
+          "status": "match",
+          "measuredLabel": "4",
+          "measuredValue": 9.523038670713017,
+          "claimedPoint": {
+            "x": 314,
+            "y": 227.3668660287081
+          },
+          "measuredPoint": {
+            "x": 314,
+            "y": 227
+          },
+          "truePoint": {
+            "x": 314.3,
+            "y": 227.42
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "5",
+            "value": 14
+          },
+          "status": "match",
+          "measuredLabel": "5",
+          "measuredValue": 13.98173882996304,
+          "claimedPoint": {
+            "x": 386,
+            "y": 155.70921052631576
+          },
+          "measuredPoint": {
+            "x": 386,
+            "y": 156
+          },
+          "truePoint": {
+            "x": 385.73,
+            "y": 155.69
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "6",
+            "value": 17.5
+          },
+          "status": "match",
+          "measuredLabel": "6",
+          "measuredValue": 17.498460082329252,
+          "claimedPoint": {
+            "x": 457,
+            "y": 99.97547846889948
+          },
+          "measuredPoint": {
+            "x": 457,
+            "y": 100
+          },
+          "truePoint": {
+            "x": 457.15,
+            "y": 99.9
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "7",
+            "value": 19.5
+          },
+          "status": "match",
+          "measuredLabel": "7",
+          "measuredValue": 19.50801508368138,
+          "claimedPoint": {
+            "x": 529,
+            "y": 68.12763157894733
+          },
+          "measuredPoint": {
+            "x": 529,
+            "y": 68
+          },
+          "truePoint": {
+            "x": 528.58,
+            "y": 68.02
+          }
+        },
+        {
+          "index": 7,
+          "row": {
+            "label": "8",
+            "value": 20.5
+          },
+          "status": "match",
+          "measuredLabel": "8",
+          "measuredValue": 20.512792584357438,
+          "claimedPoint": {
+            "x": 600,
+            "y": 52.20370813397125
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 52
+          },
+          "truePoint": {
+            "x": 600,
+            "y": 52.08
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+2%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+3%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+5%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "-10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "+10%": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "swap-labels": {
+          "untrue": 56,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 8,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 8
+        },
+        "shift-values": {
+          "untrue": 16,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 16
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 16,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 8,
+        "passed": 8,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 4,
+          "row": {
+            "label": "[extra category]",
+            "value": 14
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "m03",
+      "file": "m03.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 243.29904100000022,
+      "checkMs": 9.459792000000107,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Jan",
+            "value": 820
+          },
+          "status": "match",
+          "measuredLabel": "Jan",
+          "measuredValue": 818.9279173979753,
+          "claimedPoint": {
+            "x": 161.5,
+            "y": 533.450556097561
+          },
+          "measuredPoint": {
+            "x": 161.5,
+            "y": 534
+          },
+          "truePoint": {
+            "x": 162.09,
+            "y": 533.95
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Feb",
+            "value": 790
+          },
+          "status": "match",
+          "measuredLabel": "Feb",
+          "measuredValue": 789.659708288757,
+          "claimedPoint": {
+            "x": 228.5,
+            "y": 548.8256
+          },
+          "measuredPoint": {
+            "x": 228.5,
+            "y": 549
+          },
+          "truePoint": {
+            "x": 229.23,
+            "y": 549.33
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Mar",
+            "value": 910
+          },
+          "status": "match",
+          "measuredLabel": "Mar",
+          "measuredValue": 908.6837586662454,
+          "claimedPoint": {
+            "x": 295.5,
+            "y": 487.32542439024394
+          },
+          "measuredPoint": {
+            "x": 295.5,
+            "y": 488
+          },
+          "truePoint": {
+            "x": 296.36,
+            "y": 487.8
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Apr",
+            "value": 980
+          },
+          "status": "match",
+          "measuredLabel": "Apr",
+          "measuredValue": 978.9274605283697,
+          "claimedPoint": {
+            "x": 362.5,
+            "y": 451.4503219512195
+          },
+          "measuredPoint": {
+            "x": 362.5,
+            "y": 452
+          },
+          "truePoint": {
+            "x": 363.5,
+            "y": 451.9
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "May",
+            "value": 1040
+          },
+          "status": "match",
+          "measuredLabel": "May",
+          "measuredValue": 1039.4150926874213,
+          "claimedPoint": {
+            "x": 430.5,
+            "y": 420.7002341463415
+          },
+          "measuredPoint": {
+            "x": 430.5,
+            "y": 421
+          },
+          "truePoint": {
+            "x": 430.63,
+            "y": 421.14
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Jun",
+            "value": 1010
+          },
+          "status": "match",
+          "measuredLabel": "Jun",
+          "measuredValue": 1009.1712766078955,
+          "claimedPoint": {
+            "x": 497.5,
+            "y": 436.0752780487805
+          },
+          "measuredPoint": {
+            "x": 497.5,
+            "y": 436.5
+          },
+          "truePoint": {
+            "x": 497.77,
+            "y": 436.52
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "Jul",
+            "value": 1180
+          },
+          "status": "match",
+          "measuredLabel": "Jul",
+          "measuredValue": 1179.90249641167,
+          "claimedPoint": {
+            "x": 564.5,
+            "y": 348.95002926829267
+          },
+          "measuredPoint": {
+            "x": 564.5,
+            "y": 349
+          },
+          "truePoint": {
+            "x": 564.9,
+            "y": 349.35
+          }
+        },
+        {
+          "index": 7,
+          "row": {
+            "label": "Aug",
+            "value": 1240
+          },
+          "status": "match",
+          "measuredLabel": "Aug",
+          "measuredValue": 1238.4389146301069,
+          "claimedPoint": {
+            "x": 631.5,
+            "y": 318.19994146341463
+          },
+          "measuredPoint": {
+            "x": 631.5,
+            "y": 319
+          },
+          "truePoint": {
+            "x": 632.04,
+            "y": 318.59
+          }
+        },
+        {
+          "index": 8,
+          "row": {
+            "label": "Sep",
+            "value": 1130
+          },
+          "status": "match",
+          "measuredLabel": "Sep",
+          "measuredValue": 1129.1709339556915,
+          "claimedPoint": {
+            "x": 698.5,
+            "y": 374.5751024390244
+          },
+          "measuredPoint": {
+            "x": 698.5,
+            "y": 375
+          },
+          "truePoint": {
+            "x": 699.17,
+            "y": 374.99
+          }
+        },
+        {
+          "index": 9,
+          "row": {
+            "label": "Oct",
+            "value": 1290
+          },
+          "status": "match",
+          "measuredLabel": "Oct",
+          "measuredValue": 1290.146084056393,
+          "claimedPoint": {
+            "x": 765.5,
+            "y": 292.57486829268294
+          },
+          "measuredPoint": {
+            "x": 765.5,
+            "y": 292.5
+          },
+          "truePoint": {
+            "x": 766.31,
+            "y": 292.95
+          }
+        },
+        {
+          "index": 10,
+          "row": {
+            "label": "Nov",
+            "value": 1520
+          },
+          "status": "match",
+          "measuredLabel": "Nov",
+          "measuredValue": 1519.4137220786045,
+          "claimedPoint": {
+            "x": 832.5,
+            "y": 174.69953170731708
+          },
+          "measuredPoint": {
+            "x": 832.5,
+            "y": 175
+          },
+          "truePoint": {
+            "x": 833.44,
+            "y": 175.01
+          }
+        },
+        {
+          "index": 11,
+          "row": {
+            "label": "Dec",
+            "value": 1710
+          },
+          "status": "match",
+          "measuredLabel": "Dec",
+          "measuredValue": 1708.6814743182172,
+          "claimedPoint": {
+            "x": 900.5,
+            "y": 77.32425365853658
+          },
+          "measuredPoint": {
+            "x": 900.5,
+            "y": 78
+          },
+          "truePoint": {
+            "x": 900.58,
+            "y": 77.59
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+2%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-3%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+3%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-5%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+5%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-10%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+10%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "swap-labels": {
+          "untrue": 132,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-values": {
+          "untrue": 24,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 24
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 24,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 12,
+        "passed": 12,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 6,
+          "row": {
+            "label": "[extra category]",
+            "value": 1180
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "m04",
+      "file": "m04.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 262.886583,
+      "checkMs": 6.022541999999703,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "2016",
+            "value": 88
+          },
+          "status": "match",
+          "measuredLabel": "2016",
+          "measuredValue": 88.00777089932186,
+          "claimedPoint": {
+            "x": 87,
+            "y": 53.05929226736572
+          },
+          "measuredPoint": {
+            "x": 87,
+            "y": 53
+          },
+          "truePoint": {
+            "x": 87.5,
+            "y": 52.97
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2017",
+            "value": 81
+          },
+          "status": "match",
+          "measuredLabel": "2017",
+          "measuredValue": 81.06154194980178,
+          "claimedPoint": {
+            "x": 173,
+            "y": 106.46956749672351
+          },
+          "measuredPoint": {
+            "x": 173,
+            "y": 106
+          },
+          "truePoint": {
+            "x": 172.82,
+            "y": 106.35
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "2018",
+            "value": 76
+          },
+          "status": "match",
+          "measuredLabel": "2018",
+          "measuredValue": 76.08122685391947,
+          "claimedPoint": {
+            "x": 258,
+            "y": 144.61976408912193
+          },
+          "measuredPoint": {
+            "x": 258,
+            "y": 144
+          },
+          "truePoint": {
+            "x": 258.13,
+            "y": 144.48
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "2019",
+            "value": 69
+          },
+          "status": "match",
+          "measuredLabel": "2019",
+          "measuredValue": 69.00393698082354,
+          "claimedPoint": {
+            "x": 343,
+            "y": 198.03003931847974
+          },
+          "measuredPoint": {
+            "x": 343,
+            "y": 198
+          },
+          "truePoint": {
+            "x": 343.45,
+            "y": 197.87
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "2020",
+            "value": 74
+          },
+          "status": "match",
+          "measuredLabel": "2020",
+          "measuredValue": 73.98425207670586,
+          "claimedPoint": {
+            "x": 429,
+            "y": 159.8798427260813
+          },
+          "measuredPoint": {
+            "x": 429,
+            "y": 160
+          },
+          "truePoint": {
+            "x": 428.77,
+            "y": 159.73
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "2021",
+            "value": 52
+          },
+          "status": "match",
+          "measuredLabel": "2021",
+          "measuredValue": 51.96601691596298,
+          "claimedPoint": {
+            "x": 514,
+            "y": 327.74070773263435
+          },
+          "measuredPoint": {
+            "x": 514,
+            "y": 328
+          },
+          "truePoint": {
+            "x": 514.09,
+            "y": 327.51
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "2022",
+            "value": 47
+          },
+          "status": "match",
+          "measuredLabel": "2022",
+          "measuredValue": 46.98570182008067,
+          "claimedPoint": {
+            "x": 599,
+            "y": 365.8909043250328
+          },
+          "measuredPoint": {
+            "x": 599,
+            "y": 366
+          },
+          "truePoint": {
+            "x": 599.4,
+            "y": 365.64
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "swap-labels": {
+          "untrue": 42,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "shift-values": {
+          "untrue": 14,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 14
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 14,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 7,
+        "passed": 7,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 69
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "m05",
+      "file": "m05.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 851.1169999999993,
+      "checkMs": 7.512291999999434,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Q1",
+            "value": 1.2
+          },
+          "status": "match",
+          "measuredLabel": "Q1",
+          "measuredValue": 1.20322896590945,
+          "claimedPoint": {
+            "x": 103,
+            "y": 131.2803071859572
+          },
+          "measuredPoint": {
+            "x": 103,
+            "y": 131
+          },
+          "truePoint": {
+            "x": 102.77,
+            "y": 131.14
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Q2",
+            "value": 0.4
+          },
+          "status": "match",
+          "measuredLabel": "Q2",
+          "measuredValue": 0.39687213674133526,
+          "claimedPoint": {
+            "x": 202,
+            "y": 200.72846955567746
+          },
+          "measuredPoint": {
+            "x": 202,
+            "y": 201
+          },
+          "truePoint": {
+            "x": 202.24,
+            "y": 200.62
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Q3",
+            "value": -0.8
+          },
+          "status": "match",
+          "measuredLabel": "Q3",
+          "measuredValue": -0.8011437237370069,
+          "claimedPoint": {
+            "x": 302,
+            "y": 304.9007131102578
+          },
+          "measuredPoint": {
+            "x": 302,
+            "y": 305
+          },
+          "truePoint": {
+            "x": 301.72,
+            "y": 304.85
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Q4",
+            "value": -1.5
+          },
+          "status": "match",
+          "measuredLabel": "Q4",
+          "measuredValue": -1.5038261034406495,
+          "claimedPoint": {
+            "x": 401,
+            "y": 365.66785518376304
+          },
+          "measuredPoint": {
+            "x": 401,
+            "y": 366
+          },
+          "truePoint": {
+            "x": 401.19,
+            "y": 365.64
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Q5",
+            "value": 0.3
+          },
+          "status": "match",
+          "measuredLabel": "Q5",
+          "measuredValue": 0.3047170705506934,
+          "claimedPoint": {
+            "x": 501,
+            "y": 209.4094898518925
+          },
+          "measuredPoint": {
+            "x": 501,
+            "y": 209
+          },
+          "truePoint": {
+            "x": 500.66,
+            "y": 209.31
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Q6",
+            "value": 2.1
+          },
+          "status": "match",
+          "measuredLabel": "Q6",
+          "measuredValue": 2.1017408612682065,
+          "claimedPoint": {
+            "x": 600,
+            "y": 53.15112452002194
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 53
+          },
+          "truePoint": {
+            "x": 600.13,
+            "y": 52.97
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": -1.5
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "m06",
+      "file": "m06.jpg",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 358.7798750000002,
+      "checkMs": 6.321208000000297,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "0",
+            "value": 72
+          },
+          "status": "match",
+          "measuredLabel": "0",
+          "measuredValue": 71.97791255544493,
+          "claimedPoint": {
+            "x": 96,
+            "y": 324.93203342618386
+          },
+          "measuredPoint": {
+            "x": 96,
+            "y": 325
+          },
+          "truePoint": {
+            "x": 95.97,
+            "y": 324.81
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "5",
+            "value": 118
+          },
+          "status": "match",
+          "measuredLabel": "5",
+          "measuredValue": 118.12437765909299,
+          "claimedPoint": {
+            "x": 180,
+            "y": 183.38272980501398
+          },
+          "measuredPoint": {
+            "x": 180,
+            "y": 183
+          },
+          "truePoint": {
+            "x": 179.94,
+            "y": 183.3
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "10",
+            "value": 141
+          },
+          "status": "match",
+          "measuredLabel": "10",
+          "measuredValue": 141.03512265773514,
+          "claimedPoint": {
+            "x": 264,
+            "y": 112.60807799442902
+          },
+          "measuredPoint": {
+            "x": 264,
+            "y": 112.5
+          },
+          "truePoint": {
+            "x": 263.92,
+            "y": 112.55
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "15",
+            "value": 152
+          },
+          "status": "match",
+          "measuredLabel": "15",
+          "measuredValue": 151.92178872091972,
+          "claimedPoint": {
+            "x": 348,
+            "y": 78.75933147632317
+          },
+          "measuredPoint": {
+            "x": 348,
+            "y": 79
+          },
+          "truePoint": {
+            "x": 347.89,
+            "y": 78.71
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "20",
+            "value": 158
+          },
+          "status": "match",
+          "measuredLabel": "20",
+          "measuredValue": 158.25880329501223,
+          "claimedPoint": {
+            "x": 432,
+            "y": 60.296378830083626
+          },
+          "measuredPoint": {
+            "x": 432,
+            "y": 59.5
+          },
+          "truePoint": {
+            "x": 431.86,
+            "y": 60.25
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "25",
+            "value": 161
+          },
+          "status": "match",
+          "measuredLabel": "25",
+          "measuredValue": 160.69611659274014,
+          "claimedPoint": {
+            "x": 516,
+            "y": 51.06490250696385
+          },
+          "measuredPoint": {
+            "x": 516,
+            "y": 52
+          },
+          "truePoint": {
+            "x": 515.84,
+            "y": 51.02
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "30",
+            "value": 126
+          },
+          "status": "match",
+          "measuredLabel": "30",
+          "measuredValue": 126.0862677650041,
+          "claimedPoint": {
+            "x": 600,
+            "y": 158.7654596100279
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 158.5
+          },
+          "truePoint": {
+            "x": 599.81,
+            "y": 158.69
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "swap-labels": {
+          "untrue": 42,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "shift-values": {
+          "untrue": 14,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 14
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 14,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 7,
+        "passed": 7,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 152
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l01",
+      "file": "l01.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 295.975958,
+      "checkMs": 6.831333999999515,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Mon",
+            "value": 1012
+          },
+          "status": "match",
+          "measuredLabel": "Mon",
+          "measuredValue": 1012.0338983050847,
+          "claimedPoint": {
+            "x": 104,
+            "y": 121.39999999999975
+          },
+          "measuredPoint": {
+            "x": 104,
+            "y": 121
+          },
+          "truePoint": {
+            "x": 104.32,
+            "y": 121.25
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Tue",
+            "value": 1009
+          },
+          "status": "match",
+          "measuredLabel": "Tue",
+          "measuredValue": 1008.9406779661017,
+          "claimedPoint": {
+            "x": 187,
+            "y": 156.79999999999976
+          },
+          "measuredPoint": {
+            "x": 187,
+            "y": 157.5
+          },
+          "truePoint": {
+            "x": 186.97,
+            "y": 156.71
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Wed",
+            "value": 1001
+          },
+          "status": "match",
+          "measuredLabel": "Wed",
+          "measuredValue": 1001.0169491525423,
+          "claimedPoint": {
+            "x": 270,
+            "y": 251.19999999999976
+          },
+          "measuredPoint": {
+            "x": 270,
+            "y": 251
+          },
+          "truePoint": {
+            "x": 269.62,
+            "y": 251.26
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Thu",
+            "value": 996
+          },
+          "status": "match",
+          "measuredLabel": "Thu",
+          "measuredValue": 996.1016949152543,
+          "claimedPoint": {
+            "x": 352,
+            "y": 310.19999999999976
+          },
+          "measuredPoint": {
+            "x": 352,
+            "y": 309
+          },
+          "truePoint": {
+            "x": 352.26,
+            "y": 310.36
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Fri",
+            "value": 1004
+          },
+          "status": "match",
+          "measuredLabel": "Fri",
+          "measuredValue": 1004.0677966101695,
+          "claimedPoint": {
+            "x": 435,
+            "y": 215.79999999999976
+          },
+          "measuredPoint": {
+            "x": 435,
+            "y": 215
+          },
+          "truePoint": {
+            "x": 434.91,
+            "y": 215.81
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Sat",
+            "value": 1015
+          },
+          "status": "match",
+          "measuredLabel": "Sat",
+          "measuredValue": 1015.0847457627118,
+          "claimedPoint": {
+            "x": 518,
+            "y": 85.99999999999976
+          },
+          "measuredPoint": {
+            "x": 518,
+            "y": 85
+          },
+          "truePoint": {
+            "x": 517.56,
+            "y": 85.79
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "Sun",
+            "value": 1018
+          },
+          "status": "match",
+          "measuredLabel": "sun",
+          "measuredValue": 1018.093220338983,
+          "claimedPoint": {
+            "x": 600,
+            "y": 50.59999999999975
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 49.5
+          },
+          "truePoint": {
+            "x": 600.21,
+            "y": 50.33
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+2%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+3%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+5%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "-10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "+10%": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "swap-labels": {
+          "untrue": 42,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 7,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 7
+        },
+        "shift-values": {
+          "untrue": 14,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 14
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 14,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 7,
+        "passed": 7,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 996
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l02",
+      "file": "l02.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 359.1912090000005,
+      "checkMs": 6.080582999999933,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Jan",
+            "value": 140
+          },
+          "status": "match",
+          "measuredLabel": "Jan",
+          "measuredValue": 140.83884403780394,
+          "claimedPoint": {
+            "x": 96,
+            "y": 359.9594505303425
+          },
+          "measuredPoint": {
+            "x": 96,
+            "y": 359.5
+          },
+          "truePoint": {
+            "x": 95.85,
+            "y": 360.16
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Feb",
+            "value": 160
+          },
+          "status": "match",
+          "measuredLabel": "Feb",
+          "measuredValue": 162.74790233433748,
+          "claimedPoint": {
+            "x": 142,
+            "y": 349.00507737784733
+          },
+          "measuredPoint": {
+            "x": 142,
+            "y": 347.5
+          },
+          "truePoint": {
+            "x": 141.66,
+            "y": 349.19
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Mar",
+            "value": 290
+          },
+          "status": "match",
+          "measuredLabel": "Mar",
+          "measuredValue": 290.55074239745005,
+          "claimedPoint": {
+            "x": 187,
+            "y": 277.8016518866284
+          },
+          "measuredPoint": {
+            "x": 187,
+            "y": 277.5
+          },
+          "truePoint": {
+            "x": 187.48,
+            "y": 277.88
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Apr",
+            "value": 410
+          },
+          "status": "match",
+          "measuredLabel": "Apr",
+          "measuredValue": 411.963440457407,
+          "claimedPoint": {
+            "x": 233,
+            "y": 212.0754129716571
+          },
+          "measuredPoint": {
+            "x": 233,
+            "y": 211
+          },
+          "truePoint": {
+            "x": 233.29,
+            "y": 212.05
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "May",
+            "value": 560
+          },
+          "status": "match",
+          "measuredLabel": "May",
+          "measuredValue": 561.6753388170531,
+          "claimedPoint": {
+            "x": 279,
+            "y": 129.91761432794297
+          },
+          "measuredPoint": {
+            "x": 279,
+            "y": 129
+          },
+          "truePoint": {
+            "x": 279.11,
+            "y": 129.76
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Jun",
+            "value": 640
+          },
+          "status": "match",
+          "measuredLabel": "Jun",
+          "measuredValue": 642.0085525710095,
+          "claimedPoint": {
+            "x": 325,
+            "y": 86.1001217179621
+          },
+          "measuredPoint": {
+            "x": 325,
+            "y": 85
+          },
+          "truePoint": {
+            "x": 324.92,
+            "y": 85.88
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "Jul",
+            "value": 700
+          },
+          "status": "match",
+          "measuredLabel": "Jul",
+          "measuredValue": 700.4327080284324,
+          "claimedPoint": {
+            "x": 371,
+            "y": 53.237002260476444
+          },
+          "measuredPoint": {
+            "x": 371,
+            "y": 53
+          },
+          "truePoint": {
+            "x": 370.73,
+            "y": 52.97
+          }
+        },
+        {
+          "index": 7,
+          "row": {
+            "label": "Aug",
+            "value": 690
+          },
+          "status": "match",
+          "measuredLabel": "Aug",
+          "measuredValue": 687.6524240221212,
+          "claimedPoint": {
+            "x": 417,
+            "y": 58.714188836724055
+          },
+          "measuredPoint": {
+            "x": 417,
+            "y": 60
+          },
+          "truePoint": {
+            "x": 416.55,
+            "y": 58.45
+          }
+        },
+        {
+          "index": 8,
+          "row": {
+            "label": "Sep",
+            "value": 520
+          },
+          "status": "match",
+          "measuredLabel": "sep",
+          "measuredValue": 521.5087319400748,
+          "claimedPoint": {
+            "x": 462,
+            "y": 151.8263606329334
+          },
+          "measuredPoint": {
+            "x": 462,
+            "y": 151
+          },
+          "truePoint": {
+            "x": 462.36,
+            "y": 151.71
+          }
+        },
+        {
+          "index": 9,
+          "row": {
+            "label": "Oct",
+            "value": 380
+          },
+          "status": "match",
+          "measuredLabel": "Oct",
+          "measuredValue": 379.0998530126066,
+          "claimedPoint": {
+            "x": 508,
+            "y": 228.50697270039993
+          },
+          "measuredPoint": {
+            "x": 508,
+            "y": 229
+          },
+          "truePoint": {
+            "x": 508.17,
+            "y": 228.51
+          }
+        },
+        {
+          "index": 10,
+          "row": {
+            "label": "Nov",
+            "value": 210
+          },
+          "status": "match",
+          "measuredLabel": "Nov",
+          "measuredValue": 210.21752864349367,
+          "claimedPoint": {
+            "x": 554,
+            "y": 321.61914449660924
+          },
+          "measuredPoint": {
+            "x": 554,
+            "y": 321.5
+          },
+          "truePoint": {
+            "x": 553.99,
+            "y": 321.76
+          }
+        },
+        {
+          "index": 11,
+          "row": {
+            "label": "Dec",
+            "value": 130
+          },
+          "status": "match",
+          "measuredLabel": "Dec",
+          "measuredValue": 129.88431488953722,
+          "claimedPoint": {
+            "x": 600,
+            "y": 365.4366371065901
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 365.5
+          },
+          "truePoint": {
+            "x": 599.8,
+            "y": 365.64
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+2%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-3%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+3%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-5%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+5%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "-10%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "+10%": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "swap-labels": {
+          "untrue": 132,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-values": {
+          "untrue": 24,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 24
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 24,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 12,
+        "passed": 12,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 6,
+          "row": {
+            "label": "[extra category]",
+            "value": 700
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l03",
+      "file": "l03.png",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 277.5829160000003,
+      "checkMs": 3.8560829999996713,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "0",
+            "value": 100
+          },
+          "status": "match",
+          "measuredLabel": "0",
+          "measuredValue": 99.97615731451098,
+          "claimedPoint": {
+            "x": 96,
+            "y": 51.85633001422474
+          },
+          "measuredPoint": {
+            "x": 96,
+            "y": 52
+          },
+          "truePoint": {
+            "x": 95.85,
+            "y": 52.08
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2",
+            "value": 93
+          },
+          "status": "match",
+          "measuredLabel": "2",
+          "measuredValue": 93.00606690115909,
+          "claimedPoint": {
+            "x": 197,
+            "y": 94.03655761024181
+          },
+          "measuredPoint": {
+            "x": 197,
+            "y": 94
+          },
+          "truePoint": {
+            "x": 196.64,
+            "y": 94.21
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "4",
+            "value": 87
+          },
+          "status": "match",
+          "measuredLabel": "4",
+          "measuredValue": 87.03170368971459,
+          "claimedPoint": {
+            "x": 297,
+            "y": 130.19103840682786
+          },
+          "measuredPoint": {
+            "x": 297,
+            "y": 130
+          },
+          "truePoint": {
+            "x": 297.43,
+            "y": 130.32
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "6",
+            "value": 78
+          },
+          "status": "match",
+          "measuredLabel": "6",
+          "measuredValue": 78.07015887254786,
+          "claimedPoint": {
+            "x": 398,
+            "y": 184.42275960170696
+          },
+          "measuredPoint": {
+            "x": 398,
+            "y": 184
+          },
+          "truePoint": {
+            "x": 398.22,
+            "y": 184.48
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "8",
+            "value": 66
+          },
+          "status": "match",
+          "measuredLabel": "8",
+          "measuredValue": 66.03845518283327,
+          "claimedPoint": {
+            "x": 499,
+            "y": 256.73172119487907
+          },
+          "measuredPoint": {
+            "x": 499,
+            "y": 256.5
+          },
+          "truePoint": {
+            "x": 499.01,
+            "y": 256.7
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "10",
+            "value": 51
+          },
+          "status": "match",
+          "measuredLabel": "10",
+          "measuredValue": 51.102547154222044,
+          "claimedPoint": {
+            "x": 600,
+            "y": 347.1179231863442
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 346.5
+          },
+          "truePoint": {
+            "x": 599.8,
+            "y": 346.98
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 78
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l04",
+      "file": "l04.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 258.74045900000056,
+      "checkMs": 8.68499999999949,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "2000",
+            "value": 64
+          },
+          "status": "match",
+          "measuredLabel": "2000",
+          "measuredValue": 64.03493891495324,
+          "claimedPoint": {
+            "x": 129.5,
+            "y": 77.22067868504769
+          },
+          "measuredPoint": {
+            "x": 129.5,
+            "y": 76.75
+          },
+          "truePoint": {
+            "x": 130.47,
+            "y": 77.59
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2004",
+            "value": 59
+          },
+          "status": "match",
+          "measuredLabel": "2004",
+          "measuredValue": 58.98723590163418,
+          "claimedPoint": {
+            "x": 283.5,
+            "y": 144.57804878048776
+          },
+          "measuredPoint": {
+            "x": 283.5,
+            "y": 144.75
+          },
+          "truePoint": {
+            "x": 284.19,
+            "y": 144.98
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "2008",
+            "value": 47
+          },
+          "status": "match",
+          "measuredLabel": "2008",
+          "measuredValue": 46.99894124500142,
+          "claimedPoint": {
+            "x": 437.5,
+            "y": 306.235737009544
+          },
+          "measuredPoint": {
+            "x": 437.5,
+            "y": 306.25
+          },
+          "truePoint": {
+            "x": 437.91,
+            "y": 306.72
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "2012",
+            "value": 31
+          },
+          "status": "match",
+          "measuredLabel": "2012",
+          "measuredValue": 31.039292011713215,
+          "claimedPoint": {
+            "x": 591.5,
+            "y": 521.7793213149522
+          },
+          "measuredPoint": {
+            "x": 591.5,
+            "y": 521.25
+          },
+          "truePoint": {
+            "x": 591.63,
+            "y": 522.37
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "2016",
+            "value": 38
+          },
+          "status": "match",
+          "measuredLabel": "2016",
+          "measuredValue": 37.961325923360306,
+          "claimedPoint": {
+            "x": 744.5,
+            "y": 427.4790031813361
+          },
+          "measuredPoint": {
+            "x": 744.5,
+            "y": 428
+          },
+          "truePoint": {
+            "x": 745.35,
+            "y": 428.02
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "2020",
+            "value": 29
+          },
+          "status": "match",
+          "measuredLabel": "2020",
+          "measuredValue": 29.016499260052264,
+          "claimedPoint": {
+            "x": 898.5,
+            "y": 548.7222693531282
+          },
+          "measuredPoint": {
+            "x": 898.5,
+            "y": 548.5
+          },
+          "truePoint": {
+            "x": 899.07,
+            "y": 549.33
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 31
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l05",
+      "file": "l05.jpg",
+      "split": "odd",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 201.7850410000001,
+      "checkMs": 4.330291999999645,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "6",
+            "value": 48
+          },
+          "status": "match",
+          "measuredLabel": "6",
+          "measuredValue": 48.1298688032404,
+          "claimedPoint": {
+            "x": 87,
+            "y": 346.9730982367759
+          },
+          "measuredPoint": {
+            "x": 87,
+            "y": 345.5
+          },
+          "truePoint": {
+            "x": 87.5,
+            "y": 346.98
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "9",
+            "value": 71
+          },
+          "status": "match",
+          "measuredLabel": "9",
+          "measuredValue": 71.00747030973805,
+          "claimedPoint": {
+            "x": 190,
+            "y": 86.08473551637289
+          },
+          "measuredPoint": {
+            "x": 190,
+            "y": 86
+          },
+          "truePoint": {
+            "x": 189.88,
+            "y": 86.11
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "12",
+            "value": 66
+          },
+          "status": "match",
+          "measuredLabel": "12",
+          "measuredValue": 66.026412563622,
+          "claimedPoint": {
+            "x": 292,
+            "y": 142.79959697733008
+          },
+          "measuredPoint": {
+            "x": 292,
+            "y": 142.5
+          },
+          "truePoint": {
+            "x": 292.26,
+            "y": 142.82
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "15",
+            "value": 63
+          },
+          "status": "match",
+          "measuredLabel": "15",
+          "measuredValue": 63.16120235567913,
+          "claimedPoint": {
+            "x": 395,
+            "y": 176.82851385390438
+          },
+          "measuredPoint": {
+            "x": 395,
+            "y": 175
+          },
+          "truePoint": {
+            "x": 394.64,
+            "y": 176.84
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "18",
+            "value": 74
+          },
+          "status": "match",
+          "measuredLabel": "18",
+          "measuredValue": 73.9167606747262,
+          "claimedPoint": {
+            "x": 497,
+            "y": 52.05581863979859
+          },
+          "measuredPoint": {
+            "x": 497,
+            "y": 53
+          },
+          "truePoint": {
+            "x": 497.02,
+            "y": 52.08
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "21",
+            "value": 55
+          },
+          "status": "match",
+          "measuredLabel": "21",
+          "measuredValue": 55.09453361639383,
+          "claimedPoint": {
+            "x": 599,
+            "y": 267.57229219143585
+          },
+          "measuredPoint": {
+            "x": 599,
+            "y": 266.5
+          },
+          "truePoint": {
+            "x": 599.4,
+            "y": 267.58
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 63
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "l06",
+      "file": "l06.png",
+      "split": "even",
+      "supported": true,
+      "refused": false,
+      "ocrMs": 201.95958299999984,
+      "checkMs": 3.9314580000000205,
+      "correct": [
+        {
+          "index": 0,
+          "row": {
+            "label": "G1",
+            "value": 53
+          },
+          "status": "match",
+          "measuredLabel": "G1",
+          "measuredValue": 53.39568490582364,
+          "claimedPoint": {
+            "x": 96,
+            "y": 365.7760930232558
+          },
+          "measuredPoint": {
+            "x": 96,
+            "y": 364.5
+          },
+          "truePoint": {
+            "x": 95.85,
+            "y": 365.64
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "G2",
+            "value": 89
+          },
+          "status": "match",
+          "measuredLabel": "G2",
+          "measuredValue": 89.20938013787533,
+          "claimedPoint": {
+            "x": 197,
+            "y": 249.67525581395347
+          },
+          "measuredPoint": {
+            "x": 197,
+            "y": 249
+          },
+          "truePoint": {
+            "x": 196.64,
+            "y": 249.6
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "G3",
+            "value": 107
+          },
+          "status": "match",
+          "measuredLabel": "G3",
+          "measuredValue": 107.19374657474977,
+          "claimedPoint": {
+            "x": 297,
+            "y": 191.62483720930229
+          },
+          "measuredPoint": {
+            "x": 297,
+            "y": 191
+          },
+          "truePoint": {
+            "x": 297.43,
+            "y": 191.58
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "G4",
+            "value": 123
+          },
+          "status": "match",
+          "measuredLabel": "G4",
+          "measuredValue": 123.1626236695607,
+          "claimedPoint": {
+            "x": 398,
+            "y": 140.02446511627903
+          },
+          "measuredPoint": {
+            "x": 398,
+            "y": 139.5
+          },
+          "truePoint": {
+            "x": 398.22,
+            "y": 140
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "G5",
+            "value": 139
+          },
+          "status": "match",
+          "measuredLabel": "G5",
+          "measuredValue": 139.28653840606881,
+          "claimedPoint": {
+            "x": 499,
+            "y": 88.42409302325578
+          },
+          "measuredPoint": {
+            "x": 499,
+            "y": 87.5
+          },
+          "truePoint": {
+            "x": 499.01,
+            "y": 88.43
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "G6",
+            "value": 150
+          },
+          "status": "match",
+          "measuredLabel": "G6",
+          "measuredValue": 150.13917332487236,
+          "claimedPoint": {
+            "x": 600,
+            "y": 52.94883720930228
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 52.5
+          },
+          "truePoint": {
+            "x": 599.8,
+            "y": 52.97
+          }
+        }
+      ],
+      "corruption": {
+        "-2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+2%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+3%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+5%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "-10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "+10%": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "swap-labels": {
+          "untrue": 30,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        },
+        "scale-10x": {
+          "untrue": 6,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 6
+        },
+        "shift-values": {
+          "untrue": 12,
+          "falseMatches": 0,
+          "stillTrue": 0,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 12
+        },
+        "shift-rows": {
+          "untrue": 0,
+          "falseMatches": 0,
+          "stillTrue": 12,
+          "stillTrueAccepted": 0,
+          "valueDifferences": 0
+        }
+      },
+      "falseMatches": [],
+      "deletion": {
+        "trials": 6,
+        "passed": 6,
+        "failures": []
+      },
+      "addition": {
+        "row": {
+          "index": 3,
+          "row": {
+            "label": "[extra category]",
+            "value": 123
+          },
+          "status": "unreadable",
+          "reason": "unknown-label",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "x01",
+      "file": "x01.png",
+      "split": "odd",
+      "supported": false,
+      "refused": true,
+      "reason": "insufficient-value-ticks",
+      "ocrMs": 225.1064580000002,
+      "checkMs": 3.8634170000004815,
+      "correct": [],
+      "corruption": {},
+      "falseMatches": [],
+      "deletion": {
+        "trials": 0,
+        "passed": 0,
+        "failures": []
+      },
+      "addition": null,
+      "expectedUnsupported": "log axis"
+    },
+    {
+      "id": "x02",
+      "file": "x02.png",
+      "split": "even",
+      "supported": false,
+      "refused": true,
+      "reason": "stacked-or-multiple-series",
+      "ocrMs": 276.96683399999984,
+      "checkMs": 7.1437919999998485,
+      "correct": [],
+      "corruption": {},
+      "falseMatches": [],
+      "deletion": {
+        "trials": 0,
+        "passed": 0,
+        "failures": []
+      },
+      "addition": null,
+      "expectedUnsupported": "stacked bars"
+    },
+    {
+      "id": "x03",
+      "file": "x03.png",
+      "split": "odd",
+      "supported": false,
+      "refused": true,
+      "reason": "multiple-value-axes",
+      "ocrMs": 304.84541699999954,
+      "checkMs": 6.3474999999998545,
+      "correct": [],
+      "corruption": {},
+      "falseMatches": [],
+      "deletion": {
+        "trials": 0,
+        "passed": 0,
+        "failures": []
+      },
+      "addition": null,
+      "expectedUnsupported": "two value axes"
+    },
+    {
+      "id": "x04",
+      "file": "x04.png",
+      "split": "even",
+      "supported": false,
+      "refused": true,
+      "reason": "stacked-or-multiple-series",
+      "ocrMs": 856.9967499999993,
+      "checkMs": 4.0789999999997235,
+      "correct": [],
+      "corruption": {},
+      "falseMatches": [],
+      "deletion": {
+        "trials": 0,
+        "passed": 0,
+        "failures": []
+      },
+      "addition": null,
+      "expectedUnsupported": "pie chart"
+    },
+    {
+      "id": "x05",
+      "file": "x05.png",
+      "split": "odd",
+      "supported": false,
+      "refused": true,
+      "reason": "nonlinear-value-axis",
+      "ocrMs": 186.53525000000081,
+      "checkMs": 5.473125000000437,
+      "correct": [],
+      "corruption": {},
+      "falseMatches": [],
+      "deletion": {
+        "trials": 0,
+        "passed": 0,
+        "failures": []
+      },
+      "addition": null,
+      "expectedUnsupported": "tick labels do not fit a straight line"
+    }
+  ],
+  "summary": {
+    "odd": {
+      "A": {
+        "falseMatches": 0,
+        "untrue": 1125,
+        "counts": {
+          "-2%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "+2%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "-3%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "+3%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "-5%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "+5%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "-10%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "+10%": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "swap-labels": {
+            "untrue": 492,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "scale-10x": {
+            "untrue": 79,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 79
+          },
+          "shift-values": {
+            "untrue": 158,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 158
+          },
+          "shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 158,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "bottom-up -2%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up +2%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up -3%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up +3%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up -5%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up +5%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up -10%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up +10%": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up swap-labels": {
+            "untrue": 24,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up scale-10x": {
+            "untrue": 8,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 8
+          },
+          "bottom-up shift-values": {
+            "untrue": 16,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 16
+          },
+          "bottom-up shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 16,
+            "stillTrueAccepted": 8,
+            "valueDifferences": 0
+          }
+        }
+      },
+      "B": {
+        "refused": 3,
+        "total": 3
+      },
+      "C": {
+        "matches": 79,
+        "total": 79,
+        "differs": 0,
+        "labelDiffers": 0,
+        "unreadable": 0
+      },
+      "D": {
+        "deleted": 79,
+        "deletionTrials": 79,
+        "added": 12,
+        "additionTrials": 12
+      },
+      "E": {
+        "ocrMs": {
+          "min": 151.1904169999998,
+          "median": 236.88250000000016,
+          "max": 851.1169999999993
+        },
+        "checkMs": {
+          "min": 3.8560829999996713,
+          "median": 6.436500000000024,
+          "max": 31.32579199999998
+        }
+      }
+    },
+    "even": {
+      "A": {
+        "falseMatches": 0,
+        "untrue": 1098,
+        "counts": {
+          "-2%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "+2%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "-3%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "+3%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "-5%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "+5%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "-10%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "+10%": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "swap-labels": {
+            "untrue": 446,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "scale-10x": {
+            "untrue": 75,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 75
+          },
+          "shift-values": {
+            "untrue": 150,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 150
+          },
+          "shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 150,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "bottom-up -2%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up +2%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up -3%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up +3%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up -5%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up +5%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up -10%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up +10%": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up swap-labels": {
+            "untrue": 50,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 10
+          },
+          "bottom-up scale-10x": {
+            "untrue": 11,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 11
+          },
+          "bottom-up shift-values": {
+            "untrue": 22,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 22
+          },
+          "bottom-up shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 22,
+            "stillTrueAccepted": 6,
+            "valueDifferences": 0
+          }
+        }
+      },
+      "B": {
+        "refused": 2,
+        "total": 2
+      },
+      "C": {
+        "matches": 75,
+        "total": 75,
+        "differs": 0,
+        "labelDiffers": 0,
+        "unreadable": 0
+      },
+      "D": {
+        "deleted": 75,
+        "deletionTrials": 75,
+        "added": 12,
+        "additionTrials": 12
+      },
+      "E": {
+        "ocrMs": {
+          "min": 158.51033400000006,
+          "median": 247.2980835000003,
+          "max": 856.9967499999993
+        },
+        "checkMs": {
+          "min": 3.9314580000000205,
+          "median": 6.200895500000115,
+          "max": 31.82220899999993
+        }
+      }
+    },
+    "all": {
+      "A": {
+        "falseMatches": 0,
+        "untrue": 2223,
+        "counts": {
+          "-2%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "+2%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "-3%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "+3%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "-5%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "+5%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "-10%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "+10%": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "swap-labels": {
+            "untrue": 938,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "scale-10x": {
+            "untrue": 154,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 154
+          },
+          "shift-values": {
+            "untrue": 308,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 308
+          },
+          "shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 308,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 0
+          },
+          "bottom-up -2%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up +2%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up -3%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up +3%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up -5%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up +5%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up -10%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up +10%": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up swap-labels": {
+            "untrue": 74,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 18
+          },
+          "bottom-up scale-10x": {
+            "untrue": 19,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 19
+          },
+          "bottom-up shift-values": {
+            "untrue": 38,
+            "falseMatches": 0,
+            "stillTrue": 0,
+            "stillTrueAccepted": 0,
+            "valueDifferences": 38
+          },
+          "bottom-up shift-rows": {
+            "untrue": 0,
+            "falseMatches": 0,
+            "stillTrue": 38,
+            "stillTrueAccepted": 14,
+            "valueDifferences": 0
+          }
+        }
+      },
+      "B": {
+        "refused": 5,
+        "total": 5
+      },
+      "C": {
+        "matches": 154,
+        "total": 154,
+        "differs": 0,
+        "labelDiffers": 0,
+        "unreadable": 0
+      },
+      "D": {
+        "deleted": 154,
+        "deletionTrials": 154,
+        "added": 24,
+        "additionTrials": 24
+      },
+      "E": {
+        "ocrMs": {
+          "min": 151.1904169999998,
+          "median": 236.88250000000016,
+          "max": 856.9967499999993
+        },
+        "checkMs": {
+          "min": 3.8560829999996713,
+          "median": 6.3474999999998545,
+          "max": 31.82220899999993
+        }
+      }
+    }
+  }
+}

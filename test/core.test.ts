@@ -1,0 +1,167 @@
+import assert from 'node:assert/strict';
+import { test } from '@vitest/runner';
+import { check, measureMarks, prepareCheck, readAxes } from '../src/core/index.js';
+import type { Claim, Raster, Word } from '../src/core/index.js';
+import { parseTick } from '../src/core/text.js';
+
+function drawing() {
+  const width = 200;
+  const height = 150;
+  const raster: Raster = { width, height, data: new Uint8ClampedArray(width * height * 4).fill(255) };
+  function fill(x0: number, y0: number, x1: number, y1: number, color = [10, 10, 10]) {
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+      raster.data.set(color, (y * width + x) * 4);
+    }
+  }
+  function segment(x0: number, y0: number, x1: number, y1: number) {
+    for (let x = x0; x <= x1; x++) {
+      const y = Math.round(y0 + (y1 - y0) * (x - x0) / (x1 - x0));
+      fill(x, y, x, y, [36, 85, 164]);
+    }
+  }
+  const words: Word[] = [];
+  const plot = { x0: 32, x1: 182, y0: 16, y1: 116 };
+  fill(plot.x0, plot.y0, plot.x0, plot.y1);
+  fill(plot.x0, plot.y1, plot.x1, plot.y1);
+  function left(pixel: number, text: string) {
+    fill(plot.x0 - 4, pixel, plot.x0, pixel);
+    words.push({ x0: 10, x1: 24, y0: pixel - 4, y1: pixel + 4, text, conf: 95 });
+  }
+  function bottom(pixel: number, text: string) {
+    fill(pixel, plot.y1, pixel, plot.y1 + 4);
+    words.push({ x0: pixel - 7, x1: pixel + 7, y0: 124, y1: 133, text, conf: 95 });
+  }
+  return { raster, fill, segment, words, plot, left, bottom };
+}
+
+function vertical() {
+  const d = drawing();
+  for (const [y, text] of [[16, '100'], [66, '50'], [116, '0']] as const) d.left(y, text);
+  const candidates = [[59, 'Alpha', 35], [107, 'Beta', 70], [155, 'Gamma', 58]] as const;
+  const claim = { rows: candidates.map(([, label, value]) => ({ label, value })) };
+  for (const [x, name, value] of candidates) {
+    d.bottom(x, name);
+    d.fill(x - 10, 116 - value, x + 10, 115, [36, 85, 164]);
+  }
+  return { ...d, claim };
+}
+
+test('measures a vertical bar independently and projects a conflicting claim', () => {
+  const d = vertical();
+  const axes = readAxes(d.raster, d.words);
+  assert.equal(axes.status, 'ok');
+  assert.deepEqual(axes.plot, d.plot);
+  assert.equal(axes.kind, 'vbar');
+  assert.equal(axes.value.ticks.length, 3);
+  const marks = measureMarks(d.raster, axes);
+  assert.equal(marks[1].value, 70.5);
+  const claim = { rows: d.claim.rows.map((row, i) => i === 1 ? { ...row, value: 80 } : row) };
+  const result = check(d.raster, d.words, claim);
+  assert.deepEqual(result.rows.map(r => r.status), ['match', 'differs', 'match']);
+  assert.deepEqual(result.rows[1].claimedPoint, { x: 107, y: 36 });
+  assert.deepEqual(result.rows[1].measuredPoint, { x: 107, y: 45.5 });
+});
+
+test('checks a horizontal bar against a percentage axis in fractional units', () => {
+  const d = drawing();
+  for (const [x, text] of [[32, '0%'], [82, '50 %'], [132, '100％']] as const) d.bottom(x, text);
+  d.left(38, 'First group');
+  d.left(68, 'Second group');
+  d.left(98, 'Third group');
+  for (const [y, value] of [[38, 42], [68, 83], [98, 31]]) {
+    d.fill(33, y - 7, 32 + value, y + 7, [136, 46, 52]);
+  }
+  const claim = { rows: [
+    { label: 'First group', value: 0.42 }, { label: 'Second group', value: 0.83 },
+    { label: 'Third group', value: 0.31 },
+  ] };
+  const result = check(d.raster, d.words, claim);
+  assert.equal(result.axes?.kind, 'hbar');
+  assert.deepEqual(result.rows.map(r => r.status), ['match', 'match', 'match']);
+  assert.deepEqual(result.rows[0].measuredPoint, { x: 74.5, y: 38 });
+
+  const bottomUp = check(d.raster, d.words, { rows: [...claim.rows].reverse() });
+  assert.deepEqual(bottomUp.rows.map(r => [r.index, r.row.label, r.status]), [
+    [0, 'Third group', 'match'], [1, 'Second group', 'match'], [2, 'First group', 'match'],
+  ]);
+  const values = claim.rows.map(r => r.value);
+  const mislabelled = [...claim.rows].reverse().map((r, i) => ({ ...r, value: values[i] }));
+  assert.deepEqual(check(d.raster, d.words, { rows: mislabelled }).rows.map(r => r.status), ['differs', 'match', 'differs']);
+  const shuffled = [claim.rows[1], claim.rows[0], claim.rows[2]];
+  assert.deepEqual(check(d.raster, d.words, { rows: shuffled }).rows.map(r => r.status), ['label-differs', 'label-differs', 'match']);
+});
+
+test('samples an unmarked line at the category pixels', () => {
+  const d = drawing();
+  for (const [y, text] of [[16, '10'], [66, '0'], [116, '−10']] as const) d.left(y, text);
+  d.bottom(51, 'Sun');
+  d.bottom(100, 'Moon');
+  d.bottom(161, 'Star');
+  d.segment(51, 81, 100, 46);
+  d.segment(100, 46, 161, 31);
+  const result = check(d.raster, d.words, { rows: [
+    { label: 'Sun', value: -3 }, { label: 'Moon', value: 4 }, { label: 'Star', value: 7 },
+  ] });
+  assert.equal(result.axes?.kind, 'line');
+  assert.deepEqual(result.rows.map(r => r.status), ['match', 'match', 'match']);
+  assert.deepEqual(result.rows.map(r => r.measuredPoint?.y), [81, 46, 31]);
+});
+
+test('reports swapped names, a missing mark, and a spurious row', () => {
+  const { raster, words, claim } = vertical();
+  const compare = prepareCheck(raster, words);
+  const [a, b, c] = claim.rows;
+  const swapped = compare({ rows: [{ ...a, label: b.label }, { ...b, label: a.label }, c] });
+  assert.deepEqual(swapped.rows.map(r => r.status), ['label-differs', 'label-differs', 'match']);
+  assert.equal(swapped.rows[0].measuredLabel, a.label);
+  assert.equal(compare({ rows: [a, c] }).missing[0].category.label, b.label);
+  assert.equal(compare({ rows: [a, c] }).missing.length, 1);
+  assert.equal(compare({ rows: [a, { label: 'Unknown', value: b.value }, b, c] }).rows[1].status, 'unreadable');
+  assert.equal(compare({ rows: [a, a, b, c] }).rows[0].status, 'unreadable');
+  assert.equal(compare({ rows: [a, { ...b, value: Infinity }, c] }).rows[1].reason, 'invalid-value');
+  assert.equal(compare({ rows: [a, { ...b, value: '70' as unknown as number }, c] }).rows[1].reason, 'invalid-value');
+  assert.equal(compare({ rows: [a, { ...b, label: 'Wrong name' }, c] }).rows[1].status, 'label-differs');
+});
+
+test('refuses incomplete and inconsistent value ticks even if other ticks fit', () => {
+  const d = vertical();
+  assert.equal(check(d.raster, d.words.slice(1), d.claim).reason, 'insufficient-value-ticks');
+  d.left(41, '15');
+  const result = check(d.raster, d.words, d.claim);
+  assert.equal(result.status, 'refused');
+  assert.equal(result.reason, 'nonlinear-value-axis');
+  assert.ok(result.rows.every(r => r.status === 'unreadable'));
+});
+
+test('refuses bars with distinct stacked sections', () => {
+  const d = vertical();
+  d.fill(49, 46, 69, 80, [182, 80, 31]);
+  assert.equal(check(d.raster, d.words, d.claim).reason, 'stacked-or-multiple-series');
+});
+
+test('rejects an empty raster and explicit log scales', () => {
+  const d = vertical();
+  const claim: Claim = d.claim;
+  const empty = { ...d.raster, data: new Uint8ClampedArray(0) };
+  assert.equal(check(empty, d.words, claim).reason, 'no-plot-frame');
+  const logHint: Word = { text: 'Log scale', x0: 70, y0: 2, x1: 122, y1: 12, conf: 90 };
+  assert.equal(check(d.raster, [...d.words, logHint], claim).reason, 'logarithmic-axis');
+});
+
+test('parses signed, grouped and percent values and rejects malformed numerals', () => {
+  assert.deepEqual(parseTick('− 1,234.5'), { value: -1234.5, percent: false });
+  assert.deepEqual(parseTick('2 345'), { value: 2345, percent: false });
+  assert.deepEqual(parseTick('−.5 ％'), { value: -0.005, percent: true });
+  for (const malformed of ['1,2', '10^3', '1e3', '12%z', '1,000 000']) {
+    assert.equal(parseTick(malformed), null);
+  }
+});
+
+test('a full table shifted past a misread category cannot match through its other names', () => {
+  const d = vertical();
+  const wrongOcr = d.words.map(w => w.text === 'Gamma' ? { ...w, text: 'G' } : w);
+  const [a, b, c] = d.claim.rows;
+  const shifted = check(d.raster, wrongOcr, { rows: [c, a, b] });
+  assert.deepEqual(shifted.rows.map(r => r.status), ['label-differs', 'label-differs', 'label-differs']);
+  assert.deepEqual(shifted.rows.map(r => r.measuredLabel), ['Alpha', 'Beta', 'G']);
+});

@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "points": 154,
+    "confirmed": 144,
+    "readerWrong": 11,
+    "wrongCaught": 11,
+    "wrongPassed": 0,
+    "rightFlagged": 1,
+    "refusedInScope": 0,
+    "outOfScope": 5,
+    "outOfScopeRefused": 5
+  },
+  "charts": [
+    {
+      "id": "v01",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 6,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "v02",
+      "status": "ok",
+      "points": 4,
+      "confirmed": 4,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "v03",
+      "status": "ok",
+      "points": 5,
+      "confirmed": 5,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "v04",
+      "status": "ok",
+      "points": 5,
+      "confirmed": 4,
+      "missing": [],
+      "bad": [
+        {
+          "label": "Cycle",
+          "read": 0.19,
+          "real": 0.09,
+          "status": "differs",
+          "measured": 0.08973598179905301,
+          "errorShare": 0.33333333333333337
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "status": "ok",
+      "points": 8,
+      "confirmed": 5,
+      "missing": [],
+      "bad": [
+        {
+          "label": "Mar",
+          "read": 0,
+          "real": -3,
+          "status": "differs",
+          "measured": -2.9991980705016488,
+          "errorShare": 0.2
+        },
+        {
+          "label": "Apr",
+          "read": 0,
+          "real": -8,
+          "status": "differs",
+          "measured": -8.022562329027169,
+          "errorShare": 0.5333333333333333
+        },
+        {
+          "label": "May",
+          "read": 0,
+          "real": -5,
+          "status": "differs",
+          "measured": -4.964862345576853,
+          "errorShare": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "status": "ok",
+      "points": 4,
+      "confirmed": 4,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "v07",
+      "status": "ok",
+      "points": 7,
+      "confirmed": 7,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "v08",
+      "status": "ok",
+      "points": 5,
+      "confirmed": 5,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "h01",
+      "status": "ok",
+      "points": 4,
+      "confirmed": 4,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "h02",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 6,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "h03",
+      "status": "ok",
+      "points": 4,
+      "confirmed": 4,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "h04",
+      "status": "ok",
+      "points": 5,
+      "confirmed": 5,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "m01",
+      "status": "ok",
+      "points": 8,
+      "confirmed": 8,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "m02",
+      "status": "ok",
+      "points": 8,
+      "confirmed": 8,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "m03",
+      "status": "ok",
+      "points": 12,
+      "confirmed": 12,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "m04",
+      "status": "ok",
+      "points": 7,
+      "confirmed": 7,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "m05",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 4,
+      "missing": [],
+      "bad": [
+        {
+          "label": "Q3",
+          "read": 1.2,
+          "real": -0.8,
+          "status": "differs",
+          "measured": -0.8011437237370069,
+          "errorShare": 0.5714285714285714
+        },
+        {
+          "label": "Q4",
+          "read": -1.4,
+          "real": -1.5,
+          "status": "differs",
+          "measured": -1.5038261034406495,
+          "errorShare": 0.0285714285714286
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "status": "ok",
+      "points": 7,
+      "confirmed": 7,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "l01",
+      "status": "ok",
+      "points": 7,
+      "confirmed": 7,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "l02",
+      "status": "ok",
+      "points": 12,
+      "confirmed": 11,
+      "missing": [],
+      "bad": [
+        {
+          "label": "Dec",
+          "read": 135,
+          "real": 130,
+          "status": "differs",
+          "reason": "value-outside-tolerance",
+          "measured": 129.88431488953722
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 3,
+      "missing": [],
+      "bad": [
+        {
+          "label": "5",
+          "read": 77.92,
+          "status": "unreadable",
+          "measured": null,
+          "errorShare": null
+        },
+        {
+          "label": "6",
+          "read": 66.02,
+          "real": 78,
+          "status": "differs",
+          "measured": 78.07015887254786,
+          "errorShare": 0.2396000000000001
+        },
+        {
+          "label": "7",
+          "read": 51.08,
+          "status": "unreadable",
+          "measured": null,
+          "errorShare": null
+        },
+        {
+          "label": "8",
+          "read": 42.04,
+          "real": 66,
+          "status": "differs",
+          "measured": 66.03845518283327,
+          "errorShare": 0.4792
+        },
+        {
+          "label": "9",
+          "read": 50.74,
+          "status": "label-differs",
+          "measured": 51.102547154222044,
+          "errorShare": null
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 6,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "l05",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 6,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "l06",
+      "status": "ok",
+      "points": 6,
+      "confirmed": 6,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "x01",
+      "status": "refused",
+      "reason": "insufficient-value-ticks"
+    },
+    {
+      "id": "x02",
+      "status": "refused",
+      "reason": "stacked-or-multiple-series"
+    },
+    {
+      "id": "x03",
+      "status": "refused",
+      "reason": "multiple-value-axes"
+    },
+    {
+      "id": "x04",
+      "status": "refused",
+      "reason": "stacked-or-multiple-series"
+    },
+    {
+      "id": "x05",
+      "status": "refused",
+      "reason": "nonlinear-value-axis"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+import { plotInk, rectangular, substantial } from './ink.js';
+import type { Component, PlotInk } from './ink.js';
+import { findFrame, median } from './raster.js';
+import type { Frame, Side } from './raster.js';
+import { parseTick } from './text.js';
+import type { Axes, Category, Raster, Refusal, RefusalReason, Word } from './types.js';
+
+interface PositionedLabel {
+  pixel: number;
+  text: string | null;
+}
+
+function alongX(side: Side): boolean {
+  return side === 'top' || side === 'bottom';
+}
+
+function sideWords(raster: Raster, frame: Frame, words: Word[], side: Side): Word[] {
+  const { plot } = frame;
+  const horizontal = alongX(side);
+  const extent = horizontal ? raster.height : raster.width;
+  return words.filter(w => {
+    if (!w.text.trim() || !Number.isFinite(w.conf) || w.conf < 0 ||
+        ![w.x0, w.x1, w.y0, w.y1].every(Number.isFinite) ||
+        w.x0 < 0 || w.y0 < 0 || w.x1 > raster.width || w.y1 > raster.height ||
+        w.x1 <= w.x0 || w.y1 <= w.y0) return false;
+    const position = horizontal ? (w.x0 + w.x1) / 2 : (w.y0 + w.y1) / 2;
+    const start = horizontal ? plot.x0 : plot.y0;
+    const end = horizontal ? plot.x1 : plot.y1;
+    if (position < start - 3 || position > end + 3) return false;
+    const gap = side === 'left' ? plot.x0 - w.x1 : side === 'right' ? w.x0 - plot.x1 :
+      side === 'top' ? plot.y0 - w.y1 : w.y0 - plot.y1;
+    return gap >= 1 && gap <= extent * 0.075;
+  });
+}
+
+function positionedLabels(raster: Raster, frame: Frame, words: Word[], side: Side): PositionedLabel[] {
+  let candidates = sideWords(raster, frame, words, side);
+  const horizontal = alongX(side);
+  const center = (w: Word) => horizontal ? (w.x0 + w.x1) / 2 : (w.y0 + w.y1) / 2;
+  if (horizontal && candidates.length) {
+    const gap = (w: Word) => side === 'bottom' ? w.y0 - frame.plot.y1 : frame.plot.y0 - w.y1;
+    const near = Math.min(...candidates.map(gap));
+    const height = median(candidates.map(w => w.y1 - w.y0));
+    candidates = candidates.filter(w => gap(w) <= near + Math.max(3, height * 0.63));
+  }
+  const ticks = frame.ticks[side];
+  if (!ticks.length) {
+    return candidates.map(w => ({ pixel: center(w), text: w.text.trim() }))
+      .sort((a, b) => a.pixel - b.pixel);
+  }
+  const groups = ticks.map(() => [] as Word[]);
+  for (const w of candidates) {
+    const position = center(w);
+    let closest = 0;
+    for (let i = 1; i < ticks.length; i++) {
+      if (Math.abs(ticks[i] - position) < Math.abs(ticks[closest] - position)) closest = i;
+    }
+    const gap = Math.min(ticks[closest] - (ticks[closest - 1] ?? -Infinity),
+      (ticks[closest + 1] ?? Infinity) - ticks[closest]);
+    const maxDrift = (horizontal ? raster.width : raster.height) * (horizontal ? 0.04 : 0.023);
+    if (Math.abs(ticks[closest] - position) <= Math.min(gap * 0.48, maxDrift)) groups[closest].push(w);
+  }
+  return ticks.map((pixel, i) => ({
+    pixel,
+    text: groups[i].sort((a, b) => a.x0 - b.x0).map(w => w.text.trim()).join(' ') || null,
+  }));
+}
+
+function fit(labels: PositionedLabel[], span: number, registered: boolean): Axes['value'] | Refusal {
+  const parsed = labels.map(l => l.text === null ? null : parseTick(l.text));
+  const ticks = labels.flatMap(({ pixel, text }, i) =>
+    text !== null && parsed[i] ? [{ pixel, value: parsed[i].value, text }] : []);
+  if (ticks.length < 3) return refuse('insufficient-value-ticks');
+  if (parsed.some(t => t === null) || new Set(parsed.map(t => t?.percent)).size !== 1 ||
+      new Set(ticks.map(t => t.value)).size !== ticks.length) return refuse('nonlinear-value-axis');
+  const n = ticks.length;
+  const px = ticks.reduce((sum, t) => sum + t.pixel, 0) / n;
+  const val = ticks.reduce((sum, t) => sum + t.value, 0) / n;
+  const sumXX = ticks.reduce((sum, t) => sum + (t.pixel - px) ** 2, 0);
+  const sumXY = ticks.reduce((sum, t) => sum + (t.pixel - px) * (t.value - val), 0);
+  const a = sumXY / sumXX;
+  if (!Number.isFinite(a) || a === 0 || ticks[n - 1].pixel - ticks[0].pixel < span * 0.24) {
+    return refuse('nonlinear-value-axis');
+  }
+  const b = val - a * px;
+  const limit = registered ? Math.max(0.85, span * 0.0018) : Math.max(1.6, span * 0.004);
+  if (ticks.some(t => Math.abs((t.value - val) / a + px - t.pixel) > limit)) {
+    return refuse('nonlinear-value-axis');
+  }
+  return { a, b, ticks };
+}
+
+function barBaseline(rectangles: Component[], frame: Frame, horizontal: boolean): number | null {
+  const pairs = rectangles.map(c => horizontal ? [c.x0 - 0.5, c.x1 + 0.5] : [c.y0 - 0.5, c.y1 + 0.5]);
+  const candidates = pairs.flat();
+  const span = horizontal ? frame.plot.x1 - frame.plot.x0 : frame.plot.y1 - frame.plot.y0;
+  const allowance = Math.max(2, span * 0.005);
+  const ranked = candidates.map(pixel => ({
+    pixel,
+    errors: pairs.map(pair => Math.min(...pair.map(p => Math.abs(p - pixel)))),
+  })).filter(c => c.errors.every(e => e <= allowance))
+    .sort((a, b) => a.errors.reduce((s, e) => s + e, 0) - b.errors.reduce((s, e) => s + e, 0));
+  if (!ranked.length) return null;
+  const origin = ranked[0].pixel;
+  if (ranked.some(c => Math.abs(c.pixel - origin) > allowance)) {
+    const edge = horizontal ? frame.plot.x0 : frame.plot.y1;
+    const anchored = ranked.find(c => Math.abs(c.pixel - edge) <= allowance);
+    return anchored?.pixel ?? null;
+  }
+  return origin;
+}
+
+function barsAtCategories(rectangles: Component[], categories: Category[], frame: Frame, horizontal: boolean): boolean {
+  const plotSpan = horizontal ? frame.plot.y1 - frame.plot.y0 : frame.plot.x1 - frame.plot.x0;
+  const used = new Set<number>();
+  for (const c of rectangles) {
+    const p = horizontal ? (c.y0 + c.y1) / 2 : (c.x0 + c.x1) / 2;
+    const errors = categories.map(t => Math.abs(p - t.pixel));
+    const index = errors.indexOf(Math.min(...errors));
+    if (index < 0 || errors[index] > Math.max(1.6, plotSpan * 0.011) || used.has(index)) return false;
+    used.add(index);
+  }
+  return true;
+}
+
+function refuse(reason: RefusalReason): Refusal {
+  return { status: 'refused', reason };
+}
+
+export function readAxes(raster: Raster, words: Word[]): Axes | Refusal {
+  const frame = findFrame(raster);
+  return frame ? analyzeAxes(raster, words, frame, plotInk(raster, frame)) : refuse('no-plot-frame');
+}
+
+export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: PlotInk): Axes | Refusal {
+  const { plot } = frame;
+  if (words.some(w => /\b(?:log(?:arithmic)?[ -]+(?:scale|axis))\b/i.test(w.text))) {
+    return refuse('logarithmic-axis');
+  }
+  for (const side of ['right', 'top'] as const) {
+    const secondary = positionedLabels(raster, frame, words, side);
+    if (frame.ticks[side].length >= 2 && secondary.filter(l => l.text && parseTick(l.text)).length >= 2) {
+      return refuse('multiple-value-axes');
+    }
+  }
+  const left = positionedLabels(raster, frame, words, 'left');
+  const bottom = positionedLabels(raster, frame, words, 'bottom');
+  const verticalCategories = bottom.map(l => ({ pixel: l.pixel, label: l.text }));
+  const horizontalCategories = left.map(l => ({ pixel: l.pixel, label: l.text }));
+  const rectangles = ink.components.filter(c => rectangular(c, plot));
+  const largeOther = ink.components.filter(c => substantial(c, plot) && !rectangles.includes(c));
+  let kind: Axes['kind'];
+  let baseline: number | null = null;
+  if (rectangles.length) {
+    if (largeOther.length) return refuse('stacked-or-multiple-series');
+    const x = barBaseline(rectangles, frame, true);
+    const y = barBaseline(rectangles, frame, false);
+    const isH = x !== null && barsAtCategories(rectangles, horizontalCategories, frame, true);
+    const isV = y !== null && barsAtCategories(rectangles, verticalCategories, frame, false);
+    if (isH === isV) return refuse('stacked-or-multiple-series');
+    kind = isH ? 'hbar' : 'vbar';
+    baseline = isH ? x : y;
+  } else {
+    if (largeOther.length !== 1) return refuse(largeOther.length ? 'stacked-or-multiple-series' : 'unsupported-mark-layout');
+    const line = largeOther[0];
+    if (line.x1 - line.x0 < (plot.x1 - plot.x0) * 0.35) return refuse('unsupported-mark-layout');
+    kind = 'line';
+  }
+  const isH = kind === 'hbar';
+  const side = isH ? 'bottom' : 'left';
+  const span = isH ? plot.x1 - plot.x0 : plot.y1 - plot.y0;
+  const value = fit(isH ? bottom : left, span, frame.ticks[side].length >= 3);
+  if ('status' in value) return value;
+  const categories = isH ? horizontalCategories : verticalCategories;
+  if (!categories.some(c => c.label !== null)) return refuse('no-category-ticks');
+  return { status: 'ok', plot, kind, value, categories, baseline };
+}

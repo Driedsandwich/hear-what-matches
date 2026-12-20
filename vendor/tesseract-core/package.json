@@ -1,0 +1,16 @@
+{
+  "name": "tesseract.js-core",
+  "version": "6.1.2",
+  "description": "Tesseract.js WebAssembly core built with Leptonica's BMP reader and the LSTM engine",
+  "private": true,
+  "license": "Apache-2.0",
+  "main": "tesseract-core-lstm.wasm.js",
+  "exports": {
+    ".": "./tesseract-core-lstm.wasm.js",
+    "./tesseract-core-lstm": "./tesseract-core-lstm.wasm.js",
+    "./tesseract-core-simd-lstm": "./tesseract-core-lstm.wasm.js",
+    "./tesseract-core-lstm.wasm.js": "./tesseract-core-lstm.wasm.js",
+    "./tesseract-core": "./tesseract-core-lstm.wasm.js",
+    "./tesseract-core-simd": "./tesseract-core-lstm.wasm.js"
+  }
+}
