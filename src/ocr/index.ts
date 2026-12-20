@@ -11,6 +11,11 @@ export interface ChartOcr {
   close(): Promise<void>;
 }
 
+export interface ChartOcrOptions extends Partial<WorkerOptions> {
+  /** Override the WASM URL when serving the split core from a custom corePath. */
+  wasmPath?: string;
+}
+
 function textCell(raster: Raster, frame: Frame, side: Side, i: number): Box | null {
   const horizontal = side === 'bottom' || side === 'top';
   const limit = horizontal ? raster.width : raster.height;
@@ -153,12 +158,30 @@ async function readCell(worker: Worker, raster: Raster, box: Box, light: boolean
  * worker and accept its workerPath/corePath/langPath settings for self-hosting.
  * Pass langPath to use a local traineddata directory from Node.
  */
-export async function createChartOcr(options: Partial<WorkerOptions> = {}, languages = 'eng'): Promise<ChartOcr> {
-  const settings = { ...options };
-  if ((typeof process === 'undefined' || !process.versions?.node) && !settings.corePath) {
-    settings.corePath = new URL('../../vendor/tesseract-core/tesseract-core-lstm.wasm.js', import.meta.url).href;
+export async function createChartOcr(options: ChartOcrOptions = {}, languages = 'eng'): Promise<ChartOcr> {
+  const { wasmPath, ...settings } = options;
+  const browser = typeof process === 'undefined' || !process.versions?.node;
+  let relay: string | undefined;
+  const knownCore = settings.corePath && /(?:^|\/)tesseract-core-lstm\.wasm\.js$/.test(settings.corePath);
+  if (browser && (!settings.corePath || wasmPath || knownCore)) {
+    const core = settings.corePath ? new URL(settings.corePath, document.baseURI) :
+      new URL('../../vendor/tesseract-core/tesseract-core-lstm.wasm.js', import.meta.url);
+    const wasm = wasmPath ? new URL(wasmPath, document.baseURI) : settings.corePath ?
+      new URL('tesseract-core-lstm.wasm', core) :
+      new URL('../../vendor/tesseract-core/tesseract-core-lstm.wasm', import.meta.url);
+    // Tesseract loads the core with importScripts, which does not set the script
+    // URL for Emscripten. Supply the binary URL in the same worker.
+    relay = URL.createObjectURL(new Blob([
+      `self.chartOcrWasmUrl=${JSON.stringify(wasm.href)};importScripts(${JSON.stringify(core.href)});`,
+    ], { type: 'text/javascript' }));
+    settings.corePath = `${relay}#.js`;
   }
-  const worker = await Tesseract.createWorker(languages, Tesseract.OEM.LSTM_ONLY, settings);
+  let worker: Worker;
+  try {
+    worker = await Tesseract.createWorker(languages, Tesseract.OEM.LSTM_ONLY, settings);
+  } finally {
+    if (relay) URL.revokeObjectURL(relay);
+  }
   let queue: Promise<unknown> = Promise.resolve();
   let closed = false;
 

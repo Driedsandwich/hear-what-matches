@@ -1,0 +1,738 @@
+[
+  {
+    "id": "chartjs-hbar-02",
+    "title": "Drama festival audiences",
+    "rows": [
+      {
+        "label": "School Auditorium",
+        "value": 62.0
+      },
+      {
+        "label": "Civic Arts Centre",
+        "value": 120.0
+      },
+      {
+        "label": "Lakeside Theatre",
+        "value": 88.0
+      }
+    ],
+    "unparsed": [],
+    "header": "School Auditorium | Drama festival audiences",
+    "raw": "TITLE | Drama festival audiences <0x0A> School Auditorium | Drama festival audiences <0x0A> School Auditorium | 62 <0x0A> Civic Arts Centre | 120 <0x0A> Lakeside Theatre | 88",
+    "generatedTokens": 45
+  },
+  {
+    "id": "echarts-hbar-02",
+    "title": "Energy from a school wind turbine",
+    "rows": [
+      {
+        "label": "May",
+        "value": 166.5
+      },
+      {
+        "label": "Apr",
+        "value": 270.5
+      },
+      {
+        "label": "Mar",
+        "value": 281.9
+      },
+      {
+        "label": "Feb",
+        "value": 381.7
+      },
+      {
+        "label": "Jan",
+        "value": 309.8
+      }
+    ],
+    "unparsed": [],
+    "header": "| kWh",
+    "raw": "TITLE | Energy from a school wind turbine <0x0A>  | kWh <0x0A> May | 166.5 <0x0A> Apr | 270.5 <0x0A> Mar | 281.9 <0x0A> Feb | 381.7 <0x0A> Jan | 309.8",
+    "generatedTokens": 65
+  },
+  {
+    "id": "plotly-hbar-02",
+    "title": "Energy sources in a model city",
+    "rows": [
+      {
+        "label": "Gas",
+        "value": 0.4
+      },
+      {
+        "label": "Water",
+        "value": 0.1
+      },
+      {
+        "label": "Wind",
+        "value": 0.2
+      },
+      {
+        "label": "Solar",
+        "value": 0.3
+      }
+    ],
+    "unparsed": [],
+    "header": "Share | Share",
+    "raw": "TITLE | Energy sources in a model city<0x0A>Share | Share<0x0A>Gas | 40% <0x0A> Water | 10% <0x0A> Wind | 20% <0x0A> Solar | 30%",
+    "generatedTokens": 45
+  },
+  {
+    "id": "vega-hbar-02",
+    "title": "Wetland restoration plots",
+    "rows": [
+      {
+        "label": "South Oxbow",
+        "value": 5100.0
+      },
+      {
+        "label": "Little Willow Marsh",
+        "value": 4600.0
+      },
+      {
+        "label": "Western Footpath",
+        "value": 2900.0
+      },
+      {
+        "label": "Eastern Reed Beds",
+        "value": 3800.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Square metres",
+    "raw": "TITLE | Wetland restoration plots <0x0A>  | Square metres <0x0A> South Oxbow | 5100 <0x0A> Little Willow Marsh | 4600 <0x0A> Western Footpath | 2900 <0x0A> Eastern Reed Beds | 3800",
+    "generatedTokens": 58
+  },
+  {
+    "id": "chartjs-hbar-04",
+    "title": "Mean shoot length by tray",
+    "rows": [
+      {
+        "label": "106",
+        "value": 3.7
+      },
+      {
+        "label": "105",
+        "value": 8.5
+      },
+      {
+        "label": "104",
+        "value": 5.1
+      },
+      {
+        "label": "103",
+        "value": 6.75
+      },
+      {
+        "label": "102",
+        "value": 4.25
+      },
+      {
+        "label": "101",
+        "value": 2.5
+      }
+    ],
+    "unparsed": [],
+    "header": "Year | Mean shoot length by tray",
+    "raw": "TITLE | Mean shoot length by tray<0x0A>Year | Mean shoot length by tray<0x0A>106 | 3.70<0x0A>105 | 8.50<0x0A>104 | 5.10<0x0A>103 | 6.75<0x0A>102 | 4.25<0x0A>101 | 2.50",
+    "generatedTokens": 80
+  },
+  {
+    "id": "echarts-hbar-04",
+    "title": "Share of metals recovered",
+    "rows": [
+      {
+        "label": "Zinc",
+        "value": 66.29
+      },
+      {
+        "label": "Aluminium",
+        "value": 44.7
+      },
+      {
+        "label": "Tin",
+        "value": 71.04
+      },
+      {
+        "label": "Copper",
+        "value": 58.19
+      },
+      {
+        "label": "Iron",
+        "value": 86.21
+      }
+    ],
+    "unparsed": [],
+    "header": "Recovery | Share of metals recovered",
+    "raw": "TITLE | Share of metals recovered<0x0A>Recovery | Share of metals recovered<0x0A>Zinc | 66.29<0x0A>Aluminium | 44.70<0x0A>Tin | 71.04<0x0A>Copper | 58.19<0x0A>Iron | 86.21",
+    "generatedTokens": 68
+  },
+  {
+    "id": "plotly-hbar-04",
+    "title": "Seed weights by group",
+    "rows": [
+      {
+        "label": "107",
+        "value": 160.0
+      },
+      {
+        "label": "106",
+        "value": 92.0
+      },
+      {
+        "label": "105",
+        "value": 179.0
+      },
+      {
+        "label": "104",
+        "value": 106.0
+      },
+      {
+        "label": "103",
+        "value": 134.0
+      },
+      {
+        "label": "102",
+        "value": 154.0
+      },
+      {
+        "label": "101",
+        "value": 121.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| mg",
+    "raw": "TITLE | Seed weights by group <0x0A>  | mg <0x0A> 107 | 160 <0x0A> 106 | 92 <0x0A> 105 | 179 <0x0A> 104 | 106 <0x0A> 103 | 134 <0x0A> 102 | 154 <0x0A> 101 | 121",
+    "generatedTokens": 88
+  },
+  {
+    "id": "vega-hbar-04",
+    "title": "Time to dissolve a tablet",
+    "rows": [
+      {
+        "label": "Hot",
+        "value": 32.0
+      },
+      {
+        "label": "Warm",
+        "value": 44.0
+      },
+      {
+        "label": "Cool",
+        "value": 67.0
+      },
+      {
+        "label": "Cold",
+        "value": 86.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Seconds",
+    "raw": "TITLE | Time to dissolve a tablet<0x0A>  | Seconds<0x0A>Hot | 32<0x0A>Warm | 44<0x0A>Cool | 67<0x0A>Cold | 86",
+    "generatedTokens": 39
+  },
+  {
+    "id": "chartjs-line-02",
+    "title": "After-school attendance",
+    "rows": [
+      {
+        "label": "Sep",
+        "value": 21.8
+      },
+      {
+        "label": "Oct",
+        "value": 34.8
+      },
+      {
+        "label": "Nov",
+        "value": 30.78
+      },
+      {
+        "label": "Dec",
+        "value": 46.91
+      },
+      {
+        "label": "Jan",
+        "value": 38.98
+      },
+      {
+        "label": "Feb",
+        "value": 49.94
+      },
+      {
+        "label": "Mar",
+        "value": 43.88
+      },
+      {
+        "label": "Apr",
+        "value": 58.88
+      }
+    ],
+    "unparsed": [],
+    "header": "| After-school attendance",
+    "raw": "TITLE | After-school attendance <0x0A>  | After-school attendance <0x0A> Sep | 21.80 <0x0A> Oct | 34.80 <0x0A> Nov | 30.78 <0x0A> Dec | 46.91 <0x0A> Jan | 38.98 <0x0A> Feb | 49.94 <0x0A> Mar | 43.88 <0x0A> Apr | 58.88",
+    "generatedTokens": 95
+  },
+  {
+    "id": "echarts-line-02",
+    "title": "Grams",
+    "rows": [],
+    "unparsed": [
+      "A | 1.26 | 1.00",
+      "B | 0.58 | 0.60",
+      "C | 1.42 | 1.42",
+      "D | 1.10 | 1.10",
+      "E | 2.25 | 2.25",
+      "F | 1.86 | 1.86"
+    ],
+    "header": "A | B | C",
+    "raw": "TITLE | Grams <0x0A> A | B | C <0x0A> A | 1.26 | 1.00 <0x0A> B | 0.58 | 0.60 <0x0A> C | 1.42 | 1.42 <0x0A> D | 1.10 | 1.10 <0x0A> E | 2.25 | 2.25 <0x0A> F | 1.86 | 1.86",
+    "generatedTokens": 102
+  },
+  {
+    "id": "plotly-line-02",
+    "title": "Glacier surface elevation change",
+    "rows": [
+      {
+        "label": "2018",
+        "value": 0.9
+      },
+      {
+        "label": "2019",
+        "value": 0.4
+      },
+      {
+        "label": "2020",
+        "value": 0.0
+      },
+      {
+        "label": "2021",
+        "value": 0.8
+      },
+      {
+        "label": "2022",
+        "value": -1.8
+      },
+      {
+        "label": "2023",
+        "value": 2.2
+      },
+      {
+        "label": "2024",
+        "value": -1.7
+      }
+    ],
+    "unparsed": [],
+    "header": "| Metres",
+    "raw": "TITLE | Glacier surface elevation change <0x0A>  | Metres <0x0A> 2018 | 0.9 <0x0A> 2019 | 0.4 <0x0A> 2020 | 0.0 <0x0A> 2021 | 0.8 <0x0A> 2022 | -1.8 <0x0A> 2023 | 2.2 <0x0A> 2024 | -1.7",
+    "generatedTokens": 97
+  },
+  {
+    "id": "vega-line-02",
+    "title": "Campus garden watering",
+    "rows": [
+      {
+        "label": "May",
+        "value": 1215.0
+      },
+      {
+        "label": "Jun",
+        "value": 2141.0
+      },
+      {
+        "label": "Jul",
+        "value": 2783.0
+      },
+      {
+        "label": "Aug",
+        "value": 2484.0
+      },
+      {
+        "label": "Sep",
+        "value": 1452.0
+      },
+      {
+        "label": "Oct",
+        "value": 816.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Litres",
+    "raw": "TITLE | Campus garden watering <0x0A>  | Litres <0x0A> May | 1215 <0x0A> Jun | 2141 <0x0A> Jul | 2783 <0x0A> Aug | 2484 <0x0A> Sep | 1452 <0x0A> Oct | 816",
+    "generatedTokens": 65
+  },
+  {
+    "id": "chartjs-line-04",
+    "title": "Temperature during a cold spell",
+    "rows": [
+      {
+        "label": "Dawn",
+        "value": -4.0
+      },
+      {
+        "label": "Morning",
+        "value": 2.9
+      },
+      {
+        "label": "Noon",
+        "value": 2.9
+      },
+      {
+        "label": "Evening",
+        "value": 0.9
+      },
+      {
+        "label": "Night",
+        "value": 1.9
+      }
+    ],
+    "unparsed": [],
+    "header": "Year | Temperature during a cold spell",
+    "raw": "TITLE | Temperature during a cold spell<0x0A>Year | Temperature during a cold spell<0x0A>Dawn | -4<0x0A>Morning | 2.9<0x0A>Noon | 2.9<0x0A>Evening | 0.9<0x0A>Night | 1.9",
+    "generatedTokens": 54
+  },
+  {
+    "id": "echarts-line-04",
+    "title": "Metres",
+    "rows": [
+      {
+        "label": "07:00",
+        "value": 1.1
+      },
+      {
+        "label": "09:00",
+        "value": 2.5
+      },
+      {
+        "label": "11:00",
+        "value": 3.2
+      },
+      {
+        "label": "13:00",
+        "value": 2.9
+      },
+      {
+        "label": "15:00",
+        "value": 1.8
+      },
+      {
+        "label": "17:00",
+        "value": 0.9
+      }
+    ],
+    "unparsed": [
+      "()"
+    ],
+    "header": "| Metres",
+    "raw": "TITLE | Metres <0x0A>  | Metres<0x0A>() <0x0A> 07:00 | 1.10 <0x0A> 09:00 | 2.50 <0x0A> 11:00 | 3.20 <0x0A> 13:00 | 2.90 <0x0A> 15:00 | 1.80 <0x0A> 17:00 | 0.90",
+    "generatedTokens": 98
+  },
+  {
+    "id": "plotly-line-04",
+    "title": "Battery remaining in the experiment",
+    "rows": [
+      {
+        "label": "1",
+        "value": 85.99
+      },
+      {
+        "label": "2",
+        "value": 73.0
+      },
+      {
+        "label": "3",
+        "value": 66.99
+      },
+      {
+        "label": "4",
+        "value": 54.0
+      },
+      {
+        "label": "5",
+        "value": 47.99
+      },
+      {
+        "label": "6",
+        "value": 32.99
+      },
+      {
+        "label": "7",
+        "value": 28.99
+      }
+    ],
+    "unparsed": [],
+    "header": "Charge | 0.0009",
+    "raw": "TITLE | Battery remaining in the experiment <0x0A> Charge | 0.0009 <0x0A> 1 | 85.99 <0x0A> 2 | 73.00 <0x0A> 3 | 66.99 <0x0A> 4 | 54.00 <0x0A> 5 | 47.99 <0x0A> 6 | 32.99 <0x0A> 7 | 28.99",
+    "generatedTokens": 96
+  },
+  {
+    "id": "vega-line-04",
+    "title": "Daily quiz completion",
+    "rows": [
+      {
+        "label": "Mon",
+        "value": 75.0
+      },
+      {
+        "label": "Tue",
+        "value": 69.0
+      },
+      {
+        "label": "Wed",
+        "value": 80.0
+      },
+      {
+        "label": "Thu",
+        "value": 91.0
+      },
+      {
+        "label": "Fri",
+        "value": 84.0
+      }
+    ],
+    "unparsed": [],
+    "header": "Completion | Daily quiz completion",
+    "raw": "TITLE | Daily quiz completion<0x0A>Completion | Daily quiz completion<0x0A>Mon | 75<0x0A>Tue | 69<0x0A>Wed | 80<0x0A>Thu | 91<0x0A>Fri | 84",
+    "generatedTokens": 46
+  },
+  {
+    "id": "chartjs-vbar-02",
+    "title": "Weekly library loans",
+    "rows": [
+      {
+        "label": "Mon",
+        "value": 32.0
+      },
+      {
+        "label": "Tue",
+        "value": 46.0
+      },
+      {
+        "label": "Wed",
+        "value": 26.0
+      },
+      {
+        "label": "Thu",
+        "value": 51.0
+      },
+      {
+        "label": "Fri",
+        "value": 63.0
+      },
+      {
+        "label": "Sat",
+        "value": 38.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Weekly library loans",
+    "raw": "TITLE | Weekly library loans <0x0A>  | Weekly library loans <0x0A> Mon | 32 <0x0A> Tue | 46 <0x0A> Wed | 26 <0x0A> Thu | 51 <0x0A> Fri | 63 <0x0A> Sat | 38",
+    "generatedTokens": 55
+  },
+  {
+    "id": "echarts-vbar-02",
+    "title": "Grams",
+    "rows": [
+      {
+        "label": "Control",
+        "value": 8.2
+      },
+      {
+        "label": "Compost",
+        "value": 19.7
+      },
+      {
+        "label": "Sand",
+        "value": 4.3
+      },
+      {
+        "label": "Loam",
+        "value": 16.1
+      },
+      {
+        "label": "Clay",
+        "value": 12.6
+      }
+    ],
+    "unparsed": [],
+    "header": "| Grams",
+    "raw": "TITLE | Grams <0x0A>  | Grams <0x0A> Control | 8.2 <0x0A> Compost | 19.7 <0x0A> Sand | 4.3 <0x0A> Loam | 16.1 <0x0A> Clay | 12.6",
+    "generatedTokens": 56
+  },
+  {
+    "id": "plotly-vbar-02",
+    "title": "pH of household liquids",
+    "rows": [
+      {
+        "label": "Vinegar",
+        "value": 2.6
+      },
+      {
+        "label": "Lemon juice",
+        "value": 2.2
+      },
+      {
+        "label": "Milk",
+        "value": 6.4
+      },
+      {
+        "label": "Tap water",
+        "value": 7.2
+      },
+      {
+        "label": "Soap",
+        "value": 9.6
+      }
+    ],
+    "unparsed": [],
+    "header": "| pH",
+    "raw": "TITLE | pH of household liquids <0x0A>  | pH <0x0A> Vinegar | 2.6 <0x0A> Lemon juice | 2.2 <0x0A> Milk | 6.4 <0x0A> Tap water | 7.2 <0x0A> Soap | 9.6",
+    "generatedTokens": 55
+  },
+  {
+    "id": "vega-vbar-02",
+    "title": "Observed birds at the pond",
+    "rows": [
+      {
+        "label": "Heron",
+        "value": 3.0
+      },
+      {
+        "label": "Duck",
+        "value": 28.0
+      },
+      {
+        "label": "Robin",
+        "value": 18.0
+      },
+      {
+        "label": "Gull",
+        "value": 20.0
+      },
+      {
+        "label": "Swan",
+        "value": 8.0
+      }
+    ],
+    "unparsed": [],
+    "header": "Sightings | Observed birds at the pond",
+    "raw": "TITLE | Observed birds at the pond<0x0A>Sightings | Observed birds at the pond<0x0A>Heron | 3<0x0A>Duck | 28<0x0A>Robin | 18<0x0A>Gull | 20<0x0A>Swan | 8",
+    "generatedTokens": 54
+  },
+  {
+    "id": "chartjs-vbar-04",
+    "title": "Fraction of seeds germinated",
+    "rows": [
+      {
+        "label": "Bean",
+        "value": 0.62
+      },
+      {
+        "label": "Lentil",
+        "value": 0.91
+      },
+      {
+        "label": "Radish",
+        "value": 0.55
+      },
+      {
+        "label": "Oat",
+        "value": 0.72
+      }
+    ],
+    "unparsed": [],
+    "header": "Pea | 78%",
+    "raw": "TITLE | Fraction of seeds germinated <0x0A> Pea | 78% <0x0A> Bean | 62% <0x0A> Lentil | 91% <0x0A> Radish | 55% <0x0A> Oat | 72%",
+    "generatedTokens": 53
+  },
+  {
+    "id": "echarts-vbar-04",
+    "title": "Moths",
+    "rows": [
+      {
+        "label": "Site A",
+        "value": 1920.0
+      },
+      {
+        "label": "Site B",
+        "value": 2220.0
+      },
+      {
+        "label": "Site C",
+        "value": 4320.0
+      },
+      {
+        "label": "Site D",
+        "value": 3800.0
+      },
+      {
+        "label": "Site E",
+        "value": 2760.0
+      },
+      {
+        "label": "Site F",
+        "value": 1070.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Moths",
+    "raw": "TITLE | Moths <0x0A>  | Moths <0x0A> Site A | 1920 <0x0A> Site B | 2220 <0x0A> Site C | 4320 <0x0A> Site D | 3800 <0x0A> Site E | 2760 <0x0A> Site F | 1070",
+    "generatedTokens": 73
+  },
+  {
+    "id": "plotly-vbar-04",
+    "title": "Change in the number of insects",
+    "rows": [
+      {
+        "label": "Field",
+        "value": 10.0
+      },
+      {
+        "label": "Wood",
+        "value": 24.0
+      },
+      {
+        "label": "Pond",
+        "value": 11.0
+      },
+      {
+        "label": "Orchard",
+        "value": 0.0
+      },
+      {
+        "label": "Dunes",
+        "value": 34.0
+      }
+    ],
+    "unparsed": [],
+    "header": "| Insects",
+    "raw": "TITLE | Change in the number of insects <0x0A>  | Insects <0x0A> Field | 10 <0x0A> Wood | 24 <0x0A> Pond | 11 <0x0A> Orchard | 0 <0x0A> Dunes | 34",
+    "generatedTokens": 51
+  },
+  {
+    "id": "vega-vbar-04",
+    "title": "Greenhouse temperature differences",
+    "rows": [
+      {
+        "label": "Glass",
+        "value": 2.7
+      },
+      {
+        "label": "Plastic",
+        "value": 1.9
+      },
+      {
+        "label": "Shade",
+        "value": 0.0
+      },
+      {
+        "label": "Open",
+        "value": 0.0
+      }
+    ],
+    "unparsed": [],
+    "header": "Greenhouse temperature differences | %",
+    "raw": "TITLE | Greenhouse temperature differences<0x0A>Greenhouse temperature differences | %<0x0A>Glass | 2.70<0x0A>Plastic | 1.90<0x0A>Shade | 0.00<0x0A>Open | 0.00",
+    "generatedTokens": 50
+  }
+]

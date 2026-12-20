@@ -24,7 +24,7 @@ function barEnd(component: Component, width: number, horizontal: boolean, baseli
   return ends.size ? median([...ends.values()]) + (nearMin ? 0.5 : -0.5) : null;
 }
 
-function linePositions(line: Component, width: number): Map<number, number | null> {
+function linePositions(line: Component, width: number, plotHeight: number): Map<number, number | null> {
   const columns = new Map<number, number[]>();
   for (const p of line.pixels) {
     const x = p % width;
@@ -34,10 +34,33 @@ function linePositions(line: Component, width: number): Map<number, number | nul
     columns.set(x, ys);
   }
   const heights = new Map<number, number | null>();
+  const gaps = new Map<number, [number, number]>();
   for (const [x, ys] of columns) {
     ys.sort((a, b) => a - b);
-    const separate = ys.some((y, i) => i > 0 && y - ys[i - 1] > 2);
-    heights.set(x, separate ? null : (ys[0] + ys[ys.length - 1]) / 2);
+    const breaks = ys.flatMap((y, i) => i > 0 && y - ys[i - 1] > 2 ? [i] : []);
+    if (breaks.length === 1) gaps.set(x, [ys[breaks[0] - 1] + 1, ys[breaks[0]] - 1]);
+    heights.set(x, breaks.length ? null : (ys[0] + ys[ys.length - 1]) / 2);
+  }
+  // Use a hollow point's center only when its gap closes on both sides and
+  // stays short and roughly circular. Separated traces remain ambiguous.
+  const limit = Math.max(4, Math.round(plotHeight * 0.012));
+  for (const x of [...gaps.keys()].sort((a, b) => a - b)) {
+    if (gaps.has(x - 1)) continue;
+    const opening: [number, number][] = [];
+    let end = x;
+    for (let gap = gaps.get(end); gap; gap = gaps.get(++end)) opening.push(gap);
+    const left = heights.get(x - 1);
+    const right = heights.get(end);
+    if (typeof left !== 'number' || typeof right !== 'number' ||
+        opening.length < 2 || opening.length > limit) continue;
+    const top = Math.min(...opening.map(([lo]) => lo));
+    const bottom = Math.max(...opening.map(([, hi]) => hi));
+    const height = bottom - top + 1;
+    if (height > limit ||
+        height < opening.length * 0.6 || height > opening.length * 1.5 ||
+        left < top - 1 || left > bottom + 1 || right < top - 1 || right > bottom + 1 ||
+        !opening.every(([lo, hi], i) => i === 0 || lo <= opening[i - 1][1] && hi >= opening[i - 1][0])) continue;
+    for (let column = x; column < end; column++) heights.set(column, (top + bottom) / 2);
   }
   return heights;
 }
@@ -48,7 +71,8 @@ export function measureInk(axes: Axes, ink: PlotInk): Mark[] {
   const span = horizontal ? axes.plot.y1 - axes.plot.y0 : axes.plot.x1 - axes.plot.x0;
   const relevant = bar ? ink.components.filter(c => rectangular(c, axes.plot)) :
     ink.components.filter(c => substantial(c, axes.plot));
-  const heights = !bar && relevant.length === 1 ? linePositions(relevant[0], ink.width) : null;
+  const heights = !bar && relevant.length === 1 ?
+    linePositions(relevant[0], ink.width, axes.plot.y1 - axes.plot.y0) : null;
   return axes.categories.map(category => {
     let p: number | null = null;
     let ambiguous = false;

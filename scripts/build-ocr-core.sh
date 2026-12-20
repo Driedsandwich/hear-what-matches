@@ -57,3 +57,4 @@ emcmake cmake -S third_party/tesseract -B third_party/tesseract/build "${common[
   -DDISABLED_LEGACY_ENGINE=ON -DHAVE_SSE4_1=OFF -DDISABLE_CURL=ON -DDISABLE_TIFF=ON -DDISABLE_ARCHIVE=ON
 cmake --build third_party/tesseract/build --target tesseract-core-lstm.wasm --parallel "${1:-4}"
 cp third_party/tesseract/build/bin/tesseract-core-lstm.wasm.js "$project/vendor/tesseract-core/"
+node "$project/scripts/split-ocr-wasm.mjs"

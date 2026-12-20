@@ -1,0 +1,6359 @@
+[
+  {
+    "id": "chartjs-hbar-01",
+    "file": "chartjs-hbar-01.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 5007.768599999999,
+    "checkMs": 53.289112999999816,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "North Basin",
+          "value": 2400
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Green Valley",
+          "value": 4100
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "South Ridge",
+          "value": 1300
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Old Station",
+          "value": 3200
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "North Basin",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Green Valley",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "South Ridge",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Old Station",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 1300
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "chartjs-hbar-03",
+    "file": "chartjs-hbar-03.jpg",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 9881.285498,
+    "checkMs": 50.88046399999985,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Music",
+          "value": 35
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Robotics",
+          "value": -48
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "History",
+          "value": 62
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Debate",
+          "value": -21
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Film",
+          "value": 14
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Music",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Robotics",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "History",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Debate",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Film",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 62
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "chartjs-line-01",
+    "file": "chartjs-line-01.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": true,
+    "reason": "insufficient-value-ticks",
+    "ocrMs": 4970.365473000002,
+    "checkMs": 140.38672299999962,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "1",
+          "value": 2
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "2",
+          "value": 3.7
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "3",
+          "value": 3
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "4",
+          "value": 5.4
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "5",
+          "value": 5.8
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "6",
+          "value": 7.5
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 6,
+        "row": {
+          "label": "7",
+          "value": 9
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 42,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 14,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 7,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "1",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "2",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "3",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "4",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "5",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "6",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        },
+        {
+          "label": "7",
+          "missingLabels": [],
+          "reason": "insufficient-value-ticks"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": 5.4
+        },
+        "status": "unreadable",
+        "reason": "insufficient-value-ticks",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "chartjs-line-03",
+    "file": "chartjs-line-03.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 5407.969888,
+    "checkMs": 7.9143069999990985,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Mon",
+          "value": 105
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Tue",
+          "value": 125
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Wed",
+          "value": 75
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Thu",
+          "value": 180
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Fri",
+          "value": 150
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "Sat",
+          "value": 195
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 6,
+        "row": {
+          "label": "Sun",
+          "value": 130
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 42,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 7,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 14,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 7,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Mon",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Tue",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Wed",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Thu",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Fri",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Sat",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Sun",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": 180
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "chartjs-reject-01",
+    "file": "chartjs-reject-01.jpg",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 8363.427407000003,
+    "checkMs": 67.90181100000336,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "grouped bars with two series"
+  },
+  {
+    "id": "chartjs-reject-03",
+    "file": "chartjs-reject-03.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 3809.086040999995,
+    "checkMs": 2.102400999996462,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "logarithmic value axis"
+  },
+  {
+    "id": "chartjs-vbar-01",
+    "file": "chartjs-vbar-01.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 7922.865527000002,
+    "checkMs": 4.42160000000149,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Red pot",
+          "value": 14
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Blue pot",
+          "value": 25
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Green pot",
+          "value": 7
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Clay pot",
+          "value": 33
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Red pot",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Blue pot",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Green pot",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Clay pot",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 7
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "chartjs-vbar-03",
+    "file": "chartjs-vbar-03.png",
+    "split": "dev",
+    "tool": "chartjs",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 7588.310312000001,
+    "checkMs": 212.34663600000204,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "North",
+          "value": -3.2
+        },
+        "status": "match",
+        "measuredLabel": "North",
+        "measuredValue": -3.2264150943396235,
+        "claimedPoint": {
+          "x": 201,
+          "y": 677.1
+        },
+        "measuredPoint": {
+          "x": 201,
+          "y": 678.5
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "East",
+          "value": 4.1
+        },
+        "status": "match",
+        "measuredLabel": "East",
+        "measuredValue": 4.094339622641509,
+        "claimedPoint": {
+          "x": 474,
+          "y": 290.2
+        },
+        "measuredPoint": {
+          "x": 474,
+          "y": 290.5
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "South",
+          "value": 1.8
+        },
+        "status": "match",
+        "measuredLabel": "South",
+        "measuredValue": 1.7735849056603765,
+        "claimedPoint": {
+          "x": 744.5,
+          "y": 412.09999999999997
+        },
+        "measuredPoint": {
+          "x": 744.5,
+          "y": 413.5
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "West",
+          "value": -1.2
+        },
+        "status": "match",
+        "measuredLabel": "West",
+        "measuredValue": -1.2264150943396235,
+        "claimedPoint": {
+          "x": 1016.5,
+          "y": 571.0999999999999
+        },
+        "measuredPoint": {
+          "x": 1016.5,
+          "y": 572.5
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Hill",
+          "value": 6.1
+        },
+        "status": "match",
+        "measuredLabel": "Hill",
+        "measuredValue": 6.094339622641509,
+        "claimedPoint": {
+          "x": 1288.5,
+          "y": 184.2
+        },
+        "measuredPoint": {
+          "x": 1288.5,
+          "y": 184.5
+        }
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 10
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 5,
+      "failures": []
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 1.8
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "echarts-hbar-01",
+    "file": "echarts-hbar-01.jpg",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 5955.362531999999,
+    "checkMs": 8.355147000002034,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Zero",
+          "value": 4.1
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Low",
+          "value": 2.9
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Medium",
+          "value": 0.6
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "High",
+          "value": -1.8
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Zero",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Low",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Medium",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "High",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 0.6
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "echarts-hbar-03",
+    "file": "echarts-hbar-03.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4865.391017999995,
+    "checkMs": 2.229525000002468,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Upper Primary",
+          "value": 66
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Middle School",
+          "value": 89
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Secondary School",
+          "value": 112
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Evening Classes",
+          "value": 32
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Upper Primary",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Middle School",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Secondary School",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Evening Classes",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 112
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "echarts-line-01",
+    "file": "echarts-line-01.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 6888.716611000011,
+    "checkMs": 4.594389000005322,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "0",
+          "value": 86
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "5",
+          "value": 78
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "10",
+          "value": 69
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "15",
+          "value": 60
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "20",
+          "value": 55
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "25",
+          "value": 48
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 6,
+        "row": {
+          "label": "30",
+          "value": 44
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 7,
+        "row": {
+          "label": "35",
+          "value": 41
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 8,
+        "row": {
+          "label": "40",
+          "value": 38
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 72,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 9,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 18,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 18,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 9,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "0",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "5",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "10",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "15",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "20",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "25",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "30",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "35",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "40",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 4,
+        "row": {
+          "label": "[extra category]",
+          "value": 55
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "echarts-line-03",
+    "file": "echarts-line-03.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 6918.946961000009,
+    "checkMs": 124.6705820000061,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Mon",
+          "value": 420
+        },
+        "status": "match",
+        "measuredLabel": "Mon",
+        "measuredValue": 424.17524848902485,
+        "claimedPoint": {
+          "x": 327.5,
+          "y": 641.3416158752657
+        },
+        "measuredPoint": {
+          "x": 327.5,
+          "y": 640.5
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Tue",
+          "value": 1130
+        },
+        "status": "match",
+        "measuredLabel": "Tue",
+        "measuredValue": 1133.5969115987327,
+        "claimedPoint": {
+          "x": 542.5,
+          "y": 498.22503897944716
+        },
+        "measuredPoint": {
+          "x": 542.5,
+          "y": 497.5
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Wed",
+          "value": 1920
+        },
+        "status": "match",
+        "measuredLabel": "Wed",
+        "measuredValue": 1927.3554157774267,
+        "claimedPoint": {
+          "x": 758.5,
+          "y": 338.9826506024096
+        },
+        "measuredPoint": {
+          "x": 758.5,
+          "y": 337.5
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Thu",
+          "value": 2430
+        },
+        "status": "match",
+        "measuredLabel": "Thu",
+        "measuredValue": 2438.337452842461,
+        "claimedPoint": {
+          "x": 973.5,
+          "y": 236.18060240963854
+        },
+        "measuredPoint": {
+          "x": 973.5,
+          "y": 234.5
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Fri",
+          "value": 2890
+        },
+        "status": "match",
+        "measuredLabel": "Fri",
+        "measuredValue": 2899.709583396327,
+        "claimedPoint": {
+          "x": 1188.25,
+          "y": 143.45718639262932
+        },
+        "measuredPoint": {
+          "x": 1188.25,
+          "y": 141.5
+        }
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 10
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 5,
+      "failures": []
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 1920
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "echarts-reject-01",
+    "file": "echarts-reject-01.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 2095.5869479999965,
+    "checkMs": 9.635852000006707,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "pie chart"
+  },
+  {
+    "id": "echarts-reject-03",
+    "file": "echarts-reject-03.jpg",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 5369.127787000005,
+    "checkMs": 43.02552999999898,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "numeric axis labels hidden"
+  },
+  {
+    "id": "echarts-vbar-01",
+    "file": "echarts-vbar-01.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": true,
+    "reason": "stacked-or-multiple-series",
+    "ocrMs": 4978.9345170000015,
+    "checkMs": 87.85259300000325,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Pond A",
+          "value": 28
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Pond B",
+          "value": 19
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Pond C",
+          "value": 34
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Pond D",
+          "value": 49
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Pond E",
+          "value": 41
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Pond A",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Pond B",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Pond C",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Pond D",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Pond E",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 34
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "echarts-vbar-03",
+    "file": "echarts-vbar-03.png",
+    "split": "dev",
+    "tool": "echarts",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4839.003832000002,
+    "checkMs": 5.370394999990822,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Main campus",
+          "value": 6
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "River bridge",
+          "value": 17
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Sports field",
+          "value": 22
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Glacier hut",
+          "value": 35
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Main campus",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "River bridge",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Sports field",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Glacier hut",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 22
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "plotly-hbar-01",
+    "file": "plotly-hbar-01.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4182.817918999994,
+    "checkMs": 5.320940000005066,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Barn A",
+          "value": 6.8
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Barn B",
+          "value": 5.3
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Barn C",
+          "value": 7.9
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Barn D",
+          "value": 8.1
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Barn A",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Barn B",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Barn C",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Barn D",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 7.9
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "plotly-hbar-03",
+    "file": "plotly-hbar-03.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 983.3603569999977,
+    "checkMs": 285.94818599999417,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Broken electronics",
+          "value": 17
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "electronics",
+        "measuredValue": 16.979989908956746,
+        "claimedPoint": {
+          "x": 439.7378582158952,
+          "y": 193.5
+        },
+        "measuredPoint": {
+          "x": 439.5,
+          "y": 193.5
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Cardboard boxes",
+          "value": 72
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "boxes",
+        "measuredValue": 71.99847852006377,
+        "claimedPoint": {
+          "x": 1093.5180856999784,
+          "y": 326.5
+        },
+        "measuredPoint": {
+          "x": 1093.5,
+          "y": 326.5
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Glass bottles",
+          "value": 35
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "bottles",
+        "measuredValue": 34.98298159515996,
+        "claimedPoint": {
+          "x": 653.7022963015952,
+          "y": 459.5
+        },
+        "measuredPoint": {
+          "x": 653.5,
+          "y": 459.5
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Steel cans",
+          "value": 24
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "cans",
+        "measuredValue": 23.9624586470636,
+        "claimedPoint": {
+          "x": 522.9462508047785,
+          "y": 592.5
+        },
+        "measuredPoint": {
+          "x": 522.5,
+          "y": 592.5
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Mixed paper",
+          "value": 59
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "paper",
+        "measuredValue": 58.958928466972665,
+        "claimedPoint": {
+          "x": 938.9882137491952,
+          "y": 725.5
+        },
+        "measuredPoint": {
+          "x": 938.5,
+          "y": 725.5
+        }
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Broken electronics",
+          "missingLabels": [
+            "electronics",
+            "boxes",
+            "bottles",
+            "cans",
+            "paper"
+          ]
+        },
+        {
+          "label": "Cardboard boxes",
+          "missingLabels": [
+            "electronics",
+            "boxes",
+            "bottles",
+            "cans",
+            "paper"
+          ]
+        },
+        {
+          "label": "Glass bottles",
+          "missingLabels": [
+            "electronics",
+            "boxes",
+            "bottles",
+            "cans",
+            "paper"
+          ]
+        },
+        {
+          "label": "Steel cans",
+          "missingLabels": [
+            "electronics",
+            "boxes",
+            "bottles",
+            "cans",
+            "paper"
+          ]
+        },
+        {
+          "label": "Mixed paper",
+          "missingLabels": [
+            "electronics",
+            "boxes",
+            "bottles",
+            "cans",
+            "paper"
+          ]
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 35
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "plotly-line-01",
+    "file": "plotly-line-01.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 2509.0842269999994,
+    "checkMs": 2.3305969999928493,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Door",
+          "value": 54
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Bench",
+          "value": 37
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Corner",
+          "value": 71
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Stairs",
+          "value": 62
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Exit",
+          "value": 46
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Door",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Bench",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Corner",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Stairs",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Exit",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 71
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "plotly-line-03",
+    "file": "plotly-line-03.jpg",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 5179.081848000002,
+    "checkMs": 6.2676290000090376,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Feb",
+          "value": 1280
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Mar",
+          "value": 2410
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Apr",
+          "value": 3990
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "May",
+          "value": 2710
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Jun",
+          "value": 4980
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "Jul",
+          "value": 3310
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 30,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 12,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 6,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Feb",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Mar",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Apr",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "May",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Jun",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Jul",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": 2710
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "plotly-reject-01",
+    "file": "plotly-reject-01.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": false,
+    "refused": true,
+    "reason": "nonlinear-value-axis",
+    "ocrMs": 1067.169028000004,
+    "checkMs": 118.00413000000117,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "logarithmic value axis"
+  },
+  {
+    "id": "plotly-reject-03",
+    "file": "plotly-reject-03.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4079.240140000009,
+    "checkMs": 4.578678000005311,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "unconnected scatter points"
+  },
+  {
+    "id": "plotly-vbar-01",
+    "file": "plotly-vbar-01.jpg",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4482.24302200001,
+    "checkMs": 5.618839999995544,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Group A",
+          "value": 15
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Group B",
+          "value": 26
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Group C",
+          "value": 17
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Group D",
+          "value": 33
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Group E",
+          "value": 23
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 20,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 10,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 10,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 5,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Group A",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Group B",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Group C",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Group D",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Group E",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 17
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "plotly-vbar-03",
+    "file": "plotly-vbar-03.png",
+    "split": "dev",
+    "tool": "plotly",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 2670.5141460000013,
+    "checkMs": 2.4279180000012275,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "North Coast",
+          "value": 1120
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Central Hills",
+          "value": 1890
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Eastern Plateau",
+          "value": 630
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Western Coast",
+          "value": 2350
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "North Coast",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Central Hills",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Eastern Plateau",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Western Coast",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 630
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "vega-hbar-01",
+    "file": "vega-hbar-01.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": true,
+    "reason": "stacked-or-multiple-series",
+    "ocrMs": 703.4202399999922,
+    "checkMs": 306.32000599999446,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Walking",
+          "value": 0.34
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Bicycle",
+          "value": 0.14
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "School bus",
+          "value": 0.38
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Family car",
+          "value": 0.12
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +2%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +3%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +5%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up +10%": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up swap-labels": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up scale-10x": {
+        "untrue": 4,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-values": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 8,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 4,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Walking",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Bicycle",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "School bus",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        },
+        {
+          "label": "Family car",
+          "missingLabels": [],
+          "reason": "stacked-or-multiple-series"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 2,
+        "row": {
+          "label": "[extra category]",
+          "value": 0.38
+        },
+        "status": "unreadable",
+        "reason": "stacked-or-multiple-series",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 0
+  },
+  {
+    "id": "vega-hbar-03",
+    "file": "vega-hbar-03.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 848.9649119999958,
+    "checkMs": 23.941354999988107,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Beach",
+          "value": -5
+        },
+        "status": "match",
+        "measuredLabel": "Beach",
+        "measuredValue": -5.003857981548784,
+        "claimedPoint": {
+          "x": 235.57120743034054,
+          "y": 61
+        },
+        "measuredPoint": {
+          "x": 235.5,
+          "y": 61
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Cliffs",
+          "value": 11
+        },
+        "status": "match",
+        "measuredLabel": "Cliffs",
+        "measuredValue": 10.979088621750073,
+        "claimedPoint": {
+          "x": 530.8859649122807,
+          "y": 125
+        },
+        "measuredPoint": {
+          "x": 530.5,
+          "y": 125
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Marsh",
+          "value": 7
+        },
+        "status": "match",
+        "measuredLabel": "Marsh",
+        "measuredValue": 6.969807100922562,
+        "claimedPoint": {
+          "x": 457.05727554179566,
+          "y": 190
+        },
+        "measuredPoint": {
+          "x": 456.5,
+          "y": 190
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Field",
+          "value": -9
+        },
+        "status": "match",
+        "measuredLabel": "Field",
+        "measuredValue": -9.013139502376292,
+        "claimedPoint": {
+          "x": 161.7425180598555,
+          "y": 254
+        },
+        "measuredPoint": {
+          "x": 161.5,
+          "y": 254
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Woods",
+          "value": 14
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "Woads",
+        "measuredValue": 13.958960022365112,
+        "claimedPoint": {
+          "x": 586.2574819401444,
+          "y": 319
+        },
+        "measuredPoint": {
+          "x": 585.5,
+          "y": 319
+        }
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "Park",
+          "value": -2
+        },
+        "status": "match",
+        "measuredLabel": "Park",
+        "measuredValue": -2.0239865809337427,
+        "claimedPoint": {
+          "x": 290.94272445820434,
+          "y": 383
+        },
+        "measuredPoint": {
+          "x": 290.5,
+          "y": 383
+        }
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "-10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "+10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "swap-labels": {
+        "untrue": 30,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "shift-values": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 10
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 12,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "bottom-up -2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up +2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up -3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up +3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up -5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up +5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up -10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up +10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up swap-labels": {
+        "untrue": 30,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up scale-10x": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 5
+      },
+      "bottom-up shift-values": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 10
+      },
+      "bottom-up shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 12,
+        "stillTrueAccepted": 4,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 6,
+      "passed": 3,
+      "failures": [
+        {
+          "label": "Field",
+          "missingLabels": [
+            "Field",
+            "Woads"
+          ]
+        },
+        {
+          "label": "Woods",
+          "missingLabels": [
+            "Woads"
+          ]
+        },
+        {
+          "label": "Park",
+          "missingLabels": [
+            "Woads",
+            "Park"
+          ]
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": -9
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    },
+    "bottomUpMatches": 5
+  },
+  {
+    "id": "vega-line-01",
+    "file": "vega-line-01.jpg",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4990.338646000004,
+    "checkMs": 5.220540999987861,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "0",
+          "value": 73
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "2",
+          "value": 65
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "4",
+          "value": 58
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "6",
+          "value": 51
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "8",
+          "value": 43
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "10",
+          "value": 38
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 6,
+        "row": {
+          "label": "12",
+          "value": 33
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 7,
+        "row": {
+          "label": "14",
+          "value": 27
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 8,
+        "row": {
+          "label": "16",
+          "value": 25
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 9,
+        "row": {
+          "label": "18",
+          "value": 21
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 10,
+        "row": {
+          "label": "20",
+          "value": 15
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 11,
+        "row": {
+          "label": "22",
+          "value": 12
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 12,
+        "row": {
+          "label": "24",
+          "value": 9
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 13,
+        "row": {
+          "label": "26",
+          "value": 5
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 182,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 14,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 28,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 28,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 14,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "0",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "2",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "4",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "6",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "8",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "10",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "12",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "14",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "16",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "18",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "20",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "22",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "24",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "26",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 7,
+        "row": {
+          "label": "[extra category]",
+          "value": 27
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "vega-line-03",
+    "file": "vega-line-03.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 717.5271599999978,
+    "checkMs": 18.261174000013852,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Start",
+          "value": 0
+        },
+        "status": "match",
+        "measuredLabel": "Start",
+        "measuredValue": 0.030011778139414247,
+        "claimedPoint": {
+          "x": 75,
+          "y": 301.0008995502249
+        },
+        "measuredPoint": {
+          "x": 75,
+          "y": 300
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "A",
+          "value": 1.25
+        },
+        "status": "match",
+        "measuredLabel": "A",
+        "measuredValue": 1.2743811981334803,
+        "claimedPoint": {
+          "x": 144,
+          "y": 259.31311844077965
+        },
+        "measuredPoint": {
+          "x": 144,
+          "y": 258.5
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "B",
+          "value": 2.8
+        },
+        "status": "match",
+        "measuredLabel": "B",
+        "measuredValue": 2.8185986711381643,
+        "claimedPoint": {
+          "x": 214,
+          "y": 207.62026986506748
+        },
+        "measuredPoint": {
+          "x": 214,
+          "y": 207
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "C",
+          "value": 3.5
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "[+",
+        "measuredValue": 3.5382339983636486,
+        "claimedPoint": {
+          "x": 284,
+          "y": 184.2751124437781
+        },
+        "measuredPoint": {
+          "x": 284,
+          "y": 183
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "D",
+          "value": 5.65
+        },
+        "status": "match",
+        "measuredLabel": "D",
+        "measuredValue": 5.6821475773895695,
+        "claimedPoint": {
+          "x": 354,
+          "y": 112.57212893553223
+        },
+        "measuredPoint": {
+          "x": 354,
+          "y": 111.5
+        }
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "End",
+          "value": 7.15
+        },
+        "status": "unreadable",
+        "reason": "mark-not-visible",
+        "measuredLabel": "End",
+        "measuredValue": null,
+        "claimedPoint": {
+          "x": 423,
+          "y": 62.54679160419791
+        },
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "+2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "-3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "+3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "-5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "+5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "-10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "+10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 4
+      },
+      "swap-labels": {
+        "untrue": 30,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 5,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 3
+      },
+      "shift-values": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 8
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 12,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 6,
+      "passed": 2,
+      "failures": [
+        {
+          "label": "B",
+          "missingLabels": [
+            "B",
+            "[+"
+          ]
+        },
+        {
+          "label": "C",
+          "missingLabels": [
+            "[+"
+          ]
+        },
+        {
+          "label": "D",
+          "missingLabels": [
+            "[+",
+            "D"
+          ]
+        },
+        {
+          "label": "End",
+          "missingLabels": []
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": 3.5
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "vega-reject-01",
+    "file": "vega-reject-01.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4037.0740579999983,
+    "checkMs": 13.410105999995722,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "stacked bars with two series"
+  },
+  {
+    "id": "vega-reject-03",
+    "file": "vega-reject-03.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": false,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4120.641386000003,
+    "checkMs": 93.75716499998816,
+    "correct": [],
+    "corruption": {},
+    "falseMatches": [],
+    "deletion": {
+      "trials": 0,
+      "passed": 0,
+      "failures": []
+    },
+    "addition": null,
+    "expectedUnsupported": "two independent value axes"
+  },
+  {
+    "id": "vega-vbar-01",
+    "file": "vega-vbar-01.png",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": false,
+    "ocrMs": 1214.2628320000076,
+    "checkMs": 14.510614000028,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "6A",
+          "value": 18
+        },
+        "status": "match",
+        "measuredLabel": "6A",
+        "measuredValue": 18.078615063138002,
+        "claimedPoint": {
+          "x": 71,
+          "y": 204.9202565473009
+        },
+        "measuredPoint": {
+          "x": 71,
+          "y": 204.5
+        }
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "6B",
+          "value": 27
+        },
+        "status": "match",
+        "measuredLabel": "6B",
+        "measuredValue": 27.0577090352833,
+        "claimedPoint": {
+          "x": 123,
+          "y": 156.8084981293426
+        },
+        "measuredPoint": {
+          "x": 123,
+          "y": 156.5
+        }
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "6C",
+          "value": 14
+        },
+        "status": "match",
+        "measuredLabel": "6C",
+        "measuredValue": 14.150261450324436,
+        "claimedPoint": {
+          "x": 174,
+          "y": 226.30326028861572
+        },
+        "measuredPoint": {
+          "x": 174,
+          "y": 225.5
+        }
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "7A",
+          "value": 36
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "TA",
+        "measuredValue": 36.03680300742859,
+        "claimedPoint": {
+          "x": 226,
+          "y": 108.6967397113843
+        },
+        "measuredPoint": {
+          "x": 226,
+          "y": 108.5
+        }
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "7B",
+          "value": 22
+        },
+        "status": "match",
+        "measuredLabel": "7B",
+        "measuredValue": 22.00696867595157,
+        "claimedPoint": {
+          "x": 277,
+          "y": 183.5372528059861
+        },
+        "measuredPoint": {
+          "x": 277,
+          "y": 183.5
+        }
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "7C",
+          "value": 33
+        },
+        "status": "match",
+        "measuredLabel": "7c",
+        "measuredValue": 33.04377168338016,
+        "claimedPoint": {
+          "x": 329,
+          "y": 124.7339925173704
+        },
+        "measuredPoint": {
+          "x": 329,
+          "y": 124.5
+        }
+      },
+      {
+        "index": 6,
+        "row": {
+          "label": "8A",
+          "value": 42
+        },
+        "status": "label-differs",
+        "reason": "label-at-different-position",
+        "measuredLabel": "BA",
+        "measuredValue": 42.02286565552545,
+        "claimedPoint": {
+          "x": 380,
+          "y": 76.6222340994121
+        },
+        "measuredPoint": {
+          "x": 380,
+          "y": 76.5
+        }
+      },
+      {
+        "index": 7,
+        "row": {
+          "label": "8B",
+          "value": 29
+        },
+        "status": "match",
+        "measuredLabel": "8B",
+        "measuredValue": 29.115418070566594,
+        "claimedPoint": {
+          "x": 432,
+          "y": 146.1169962586852
+        },
+        "measuredPoint": {
+          "x": 432,
+          "y": 145.5
+        }
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "+2%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "-3%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "+3%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "-5%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "+5%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "-10%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "+10%": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "swap-labels": {
+        "untrue": 56,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 8,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 6
+      },
+      "shift-values": {
+        "untrue": 16,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 12
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 16,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 8,
+      "passed": 2,
+      "failures": [
+        {
+          "label": "6C",
+          "missingLabels": [
+            "6C",
+            "TA"
+          ]
+        },
+        {
+          "label": "7A",
+          "missingLabels": [
+            "TA"
+          ]
+        },
+        {
+          "label": "7B",
+          "missingLabels": [
+            "TA",
+            "7B"
+          ]
+        },
+        {
+          "label": "7C",
+          "missingLabels": [
+            "7c",
+            "BA"
+          ]
+        },
+        {
+          "label": "8A",
+          "missingLabels": [
+            "BA"
+          ]
+        },
+        {
+          "label": "8B",
+          "missingLabels": [
+            "BA",
+            "8B"
+          ]
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 4,
+        "row": {
+          "label": "[extra category]",
+          "value": 22
+        },
+        "status": "unreadable",
+        "reason": "unknown-label",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "vega-vbar-03",
+    "file": "vega-vbar-03.jpg",
+    "split": "dev",
+    "tool": "vega",
+    "supported": true,
+    "refused": true,
+    "reason": "no-plot-frame",
+    "ocrMs": 4735.898214999994,
+    "checkMs": 6.092013000015868,
+    "correct": [
+      {
+        "index": 0,
+        "row": {
+          "label": "Pure",
+          "value": 8.1
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 1,
+        "row": {
+          "label": "Mix A",
+          "value": 6.7
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 2,
+        "row": {
+          "label": "Mix B",
+          "value": 4.4
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 3,
+        "row": {
+          "label": "Mix C",
+          "value": 2.8
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 4,
+        "row": {
+          "label": "Mix D",
+          "value": 1.3
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      {
+        "index": 5,
+        "row": {
+          "label": "Water",
+          "value": 0.3
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      }
+    ],
+    "corruption": {
+      "-2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+2%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+3%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+5%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "-10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "+10%": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "swap-labels": {
+        "untrue": 30,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "scale-10x": {
+        "untrue": 6,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-values": {
+        "untrue": 12,
+        "falseMatches": 0,
+        "stillTrue": 0,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      },
+      "shift-rows": {
+        "untrue": 0,
+        "falseMatches": 0,
+        "stillTrue": 12,
+        "stillTrueAccepted": 0,
+        "valueDifferences": 0
+      }
+    },
+    "falseMatches": [],
+    "deletion": {
+      "trials": 6,
+      "passed": 0,
+      "failures": [
+        {
+          "label": "Pure",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Mix A",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Mix B",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Mix C",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Mix D",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        },
+        {
+          "label": "Water",
+          "missingLabels": [],
+          "reason": "no-plot-frame"
+        }
+      ]
+    },
+    "addition": {
+      "row": {
+        "index": 3,
+        "row": {
+          "label": "[extra category]",
+          "value": 2.8
+        },
+        "status": "unreadable",
+        "reason": "no-plot-frame",
+        "measuredLabel": null,
+        "measuredValue": null,
+        "claimedPoint": null,
+        "measuredPoint": null
+      },
+      "passed": true
+    }
+  }
+]

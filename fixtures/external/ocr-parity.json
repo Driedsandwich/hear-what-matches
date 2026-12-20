@@ -1,0 +1,8 @@
+{
+  "node": "v26.13.0",
+  "chromium": "159.0.8154.6",
+  "charts": 7,
+  "separateBrowserWasmRequests": 1,
+  "identicalOcrWordsAndResults": 7,
+  "acceptedRows": 21
+}

@@ -87,3 +87,22 @@ export function substantial(component: Component, plot: Box): boolean {
     (component.x1 - component.x0 >= (plot.x1 - plot.x0) * 0.045 ||
      component.y1 - component.y0 >= (plot.y1 - plot.y0) * 0.055);
 }
+
+/** An antialiased edge can be disconnected from the solid bar by the color mask. */
+export function barFringe(edge: Component, bar: Component, raster: Raster, frame: Frame): boolean {
+  if (edge.x0 < bar.x0 - 1 || edge.x1 > bar.x1 + 1 || edge.y0 < bar.y0 - 1 || edge.y1 > bar.y1 + 1) {
+    return false;
+  }
+  const fill = colorAt(raster, Math.round((bar.x0 + bar.x1) / 2), Math.round((bar.y0 + bar.y1) / 2));
+  const delta = fill.map((channel, i) => channel - frame.background[i]);
+  const norm = delta.reduce((sum, channel) => sum + channel ** 2, 0);
+  if (!norm) return false;
+  return edge.pixels.every(pixel => {
+    const x = pixel % raster.width;
+    const y = Math.floor(pixel / raster.width);
+    if (Math.min(x - bar.x0, bar.x1 - x, y - bar.y0, bar.y1 - y) > 1) return false;
+    const sample = colorAt(raster, x, y).map((channel, i) => channel - frame.background[i]);
+    const opacity = sample.reduce((sum, channel, i) => sum + channel * delta[i], 0) / norm;
+    return opacity >= 0 && opacity < 1 && sample.every((channel, i) => Math.abs(channel - opacity * delta[i]) <= 10);
+  });
+}

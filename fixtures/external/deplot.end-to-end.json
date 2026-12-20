@@ -1,0 +1,17 @@
+{
+  "criterion": "normalized label and exact value (1e-10 numeric tolerance)",
+  "summary": {
+    "supportedCharts": 24,
+    "points": 130,
+    "confirmed": 6,
+    "readerWrong": 57,
+    "wrongCaught": 57,
+    "wrongPassed": 0,
+    "rightFlagged": 59,
+    "omittedPoints": 8,
+    "unparsedRows": 7,
+    "refusedInScope": 21,
+    "outOfScope": 0,
+    "outOfScopeRefused": 0
+  }
+}

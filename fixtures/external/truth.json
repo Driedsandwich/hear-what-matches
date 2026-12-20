@@ -1,0 +1,2973 @@
+[
+ {
+  "id": "chartjs-hbar-01",
+  "file": "chartjs-hbar-01.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Water stored by district",
+  "value_label": "Litres",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 3000
+   },
+   {
+    "value": 4000
+   },
+   {
+    "value": 5000
+   }
+  ],
+  "points": [
+   {
+    "label": "North Basin",
+    "value": 2400
+   },
+   {
+    "label": "Green Valley",
+    "value": 4100
+   },
+   {
+    "label": "South Ridge",
+    "value": 1300
+   },
+   {
+    "label": "Old Station",
+    "value": 3200
+   }
+  ]
+ },
+ {
+  "id": "chartjs-hbar-02",
+  "file": "chartjs-hbar-02.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Drama festival audiences",
+  "value_label": "People",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 90
+   },
+   {
+    "value": 120
+   },
+   {
+    "value": 150
+   }
+  ],
+  "points": [
+   {
+    "label": "Lakeside Theatre",
+    "value": 85
+   },
+   {
+    "label": "Civic Arts Centre",
+    "value": 120
+   },
+   {
+    "label": "School Auditorium",
+    "value": 67
+   }
+  ]
+ },
+ {
+  "id": "chartjs-hbar-03",
+  "file": "chartjs-hbar-03.jpg",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Balance changes for clubs",
+  "value_label": "Dollars",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": -60
+   },
+   {
+    "value": -40
+   },
+   {
+    "value": -20
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   }
+  ],
+  "points": [
+   {
+    "label": "Music",
+    "value": 35
+   },
+   {
+    "label": "Robotics",
+    "value": -48
+   },
+   {
+    "label": "History",
+    "value": 62
+   },
+   {
+    "label": "Debate",
+    "value": -21
+   },
+   {
+    "label": "Film",
+    "value": 14
+   }
+  ]
+ },
+ {
+  "id": "chartjs-hbar-04",
+  "file": "chartjs-hbar-04.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Mean shoot length by tray",
+  "value_label": "cm",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   },
+   {
+    "value": 10
+   }
+  ],
+  "points": [
+   {
+    "label": "101",
+    "value": 2.5
+   },
+   {
+    "label": "102",
+    "value": 4.25
+   },
+   {
+    "label": "103",
+    "value": 6.75
+   },
+   {
+    "label": "104",
+    "value": 5.15
+   },
+   {
+    "label": "105",
+    "value": 8.5
+   },
+   {
+    "label": "106",
+    "value": 3.7
+   }
+  ]
+ },
+ {
+  "id": "chartjs-line-01",
+  "file": "chartjs-line-01.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Height of water in a beaker",
+  "value_label": "cm",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   },
+   {
+    "value": 10
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 2
+   },
+   {
+    "label": "2",
+    "value": 3.7
+   },
+   {
+    "label": "3",
+    "value": 3
+   },
+   {
+    "label": "4",
+    "value": 5.4
+   },
+   {
+    "label": "5",
+    "value": 5.8
+   },
+   {
+    "label": "6",
+    "value": 7.5
+   },
+   {
+    "label": "7",
+    "value": 9
+   }
+  ]
+ },
+ {
+  "id": "chartjs-line-02",
+  "file": "chartjs-line-02.jpg",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "After-school attendance",
+  "value_label": "Students",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 50
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 70
+   }
+  ],
+  "points": [
+   {
+    "label": "Sep",
+    "value": 22
+   },
+   {
+    "label": "Oct",
+    "value": 35
+   },
+   {
+    "label": "Nov",
+    "value": 31
+   },
+   {
+    "label": "Dec",
+    "value": 47
+   },
+   {
+    "label": "Jan",
+    "value": 39
+   },
+   {
+    "label": "Feb",
+    "value": 50
+   },
+   {
+    "label": "Mar",
+    "value": 44
+   },
+   {
+    "label": "Apr",
+    "value": 59
+   }
+  ]
+ },
+ {
+  "id": "chartjs-line-03",
+  "file": "chartjs-line-03.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Solar panel output at noon",
+  "value_label": "Watts",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 50
+   },
+   {
+    "value": 100
+   },
+   {
+    "value": 150
+   },
+   {
+    "value": 200
+   },
+   {
+    "value": 250
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 105
+   },
+   {
+    "label": "Tue",
+    "value": 125
+   },
+   {
+    "label": "Wed",
+    "value": 75
+   },
+   {
+    "label": "Thu",
+    "value": 180
+   },
+   {
+    "label": "Fri",
+    "value": 150
+   },
+   {
+    "label": "Sat",
+    "value": 195
+   },
+   {
+    "label": "Sun",
+    "value": 130
+   }
+  ]
+ },
+ {
+  "id": "chartjs-line-04",
+  "file": "chartjs-line-04.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Temperature during a cold spell",
+  "value_label": "°C",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": -6
+   },
+   {
+    "value": -4
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   }
+  ],
+  "points": [
+   {
+    "label": "Dawn",
+    "value": -4
+   },
+   {
+    "label": "Morning",
+    "value": -1
+   },
+   {
+    "label": "Noon",
+    "value": 3
+   },
+   {
+    "label": "Evening",
+    "value": 1
+   },
+   {
+    "label": "Night",
+    "value": -2
+   }
+  ]
+ },
+ {
+  "id": "chartjs-reject-01",
+  "file": "chartjs-reject-01.jpg",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": false,
+  "why": "grouped bars with two series"
+ },
+ {
+  "id": "chartjs-reject-02",
+  "file": "chartjs-reject-02.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": false,
+  "why": "pie chart"
+ },
+ {
+  "id": "chartjs-reject-03",
+  "file": "chartjs-reject-03.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": false,
+  "why": "logarithmic value axis"
+ },
+ {
+  "id": "chartjs-reject-04",
+  "file": "chartjs-reject-04.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": false,
+  "why": "numeric axis labels hidden"
+ },
+ {
+  "id": "chartjs-vbar-01",
+  "file": "chartjs-vbar-01.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Classroom basil seedlings",
+  "value_label": "Seedlings",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   }
+  ],
+  "points": [
+   {
+    "label": "Red pot",
+    "value": 14
+   },
+   {
+    "label": "Blue pot",
+    "value": 25
+   },
+   {
+    "label": "Green pot",
+    "value": 7
+   },
+   {
+    "label": "Clay pot",
+    "value": 33
+   }
+  ]
+ },
+ {
+  "id": "chartjs-vbar-02",
+  "file": "chartjs-vbar-02.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Weekly library loans",
+  "value_label": "Books",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 32
+   },
+   {
+    "label": "Tue",
+    "value": 47
+   },
+   {
+    "label": "Wed",
+    "value": 26
+   },
+   {
+    "label": "Thu",
+    "value": 51
+   },
+   {
+    "label": "Fri",
+    "value": 63
+   },
+   {
+    "label": "Sat",
+    "value": 38
+   }
+  ]
+ },
+ {
+  "id": "chartjs-vbar-03",
+  "file": "chartjs-vbar-03.png",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Change in air temperature at noon",
+  "value_label": "°C",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": -6
+   },
+   {
+    "value": -4
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   }
+  ],
+  "points": [
+   {
+    "label": "North",
+    "value": -3.2
+   },
+   {
+    "label": "East",
+    "value": 4.1
+   },
+   {
+    "label": "South",
+    "value": 1.8
+   },
+   {
+    "label": "West",
+    "value": -1.2
+   },
+   {
+    "label": "Hill",
+    "value": 6.1
+   }
+  ]
+ },
+ {
+  "id": "chartjs-vbar-04",
+  "file": "chartjs-vbar-04.jpg",
+  "tool": "chartjs",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Fraction of seeds germinated",
+  "value_label": "Germination",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 0.2
+   },
+   {
+    "value": 0.4
+   },
+   {
+    "value": 0.6
+   },
+   {
+    "value": 0.8
+   },
+   {
+    "value": 1
+   }
+  ],
+  "points": [
+   {
+    "label": "Pea",
+    "value": 0.78
+   },
+   {
+    "label": "Bean",
+    "value": 0.62
+   },
+   {
+    "label": "Lentil",
+    "value": 0.91
+   },
+   {
+    "label": "Radish",
+    "value": 0.55
+   },
+   {
+    "label": "Oat",
+    "value": 0.72
+   }
+  ]
+ },
+ {
+  "id": "echarts-hbar-01",
+  "file": "echarts-hbar-01.jpg",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Growth in a salt solution",
+  "value_label": "cm",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": -4
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   }
+  ],
+  "points": [
+   {
+    "label": "Zero",
+    "value": 4.1
+   },
+   {
+    "label": "Low",
+    "value": 2.9
+   },
+   {
+    "label": "Medium",
+    "value": 0.6
+   },
+   {
+    "label": "High",
+    "value": -1.8
+   }
+  ]
+ },
+ {
+  "id": "echarts-hbar-02",
+  "file": "echarts-hbar-02.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Energy from a school wind turbine",
+  "value_label": "kWh",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 100
+   },
+   {
+    "value": 200
+   },
+   {
+    "value": 300
+   },
+   {
+    "value": 400
+   },
+   {
+    "value": 500
+   }
+  ],
+  "points": [
+   {
+    "label": "Jan",
+    "value": 310
+   },
+   {
+    "label": "Feb",
+    "value": 380
+   },
+   {
+    "label": "Mar",
+    "value": 280
+   },
+   {
+    "label": "Apr",
+    "value": 270
+   },
+   {
+    "label": "May",
+    "value": 165
+   }
+  ]
+ },
+ {
+  "id": "echarts-hbar-03",
+  "file": "echarts-hbar-03.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Museum visits by school group",
+  "value_label": "Visitors",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   },
+   {
+    "value": 100
+   },
+   {
+    "value": 120
+   }
+  ],
+  "points": [
+   {
+    "label": "Upper Primary",
+    "value": 66
+   },
+   {
+    "label": "Middle School",
+    "value": 89
+   },
+   {
+    "label": "Secondary School",
+    "value": 112
+   },
+   {
+    "label": "Evening Classes",
+    "value": 32
+   }
+  ]
+ },
+ {
+  "id": "echarts-hbar-04",
+  "file": "echarts-hbar-04.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Share of metals recovered",
+  "value_label": "Recovery",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 0.2
+   },
+   {
+    "value": 0.4
+   },
+   {
+    "value": 0.6
+   },
+   {
+    "value": 0.8
+   },
+   {
+    "value": 1
+   }
+  ],
+  "points": [
+   {
+    "label": "Iron",
+    "value": 0.86
+   },
+   {
+    "label": "Copper",
+    "value": 0.58
+   },
+   {
+    "label": "Tin",
+    "value": 0.71
+   },
+   {
+    "label": "Aluminium",
+    "value": 0.45
+   },
+   {
+    "label": "Zinc",
+    "value": 0.66
+   }
+  ]
+ },
+ {
+  "id": "echarts-line-01",
+  "file": "echarts-line-01.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Cooling of a cup of tea",
+  "value_label": "°C",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   },
+   {
+    "value": 100
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 86
+   },
+   {
+    "label": "5",
+    "value": 78
+   },
+   {
+    "label": "10",
+    "value": 69
+   },
+   {
+    "label": "15",
+    "value": 60
+   },
+   {
+    "label": "20",
+    "value": 55
+   },
+   {
+    "label": "25",
+    "value": 48
+   },
+   {
+    "label": "30",
+    "value": 44
+   },
+   {
+    "label": "35",
+    "value": 41
+   },
+   {
+    "label": "40",
+    "value": 38
+   }
+  ]
+ },
+ {
+  "id": "echarts-line-02",
+  "file": "echarts-line-02.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Mass change after drying",
+  "value_label": "Grams",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": -3
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": -1
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 1
+   },
+   {
+    "value": 2
+   }
+  ],
+  "points": [
+   {
+    "label": "A",
+    "value": 1.3
+   },
+   {
+    "label": "B",
+    "value": 0.6
+   },
+   {
+    "label": "C",
+    "value": -0.6
+   },
+   {
+    "label": "D",
+    "value": -0.9
+   },
+   {
+    "label": "E",
+    "value": -1.7
+   },
+   {
+    "label": "F",
+    "value": -2.1
+   }
+  ]
+ },
+ {
+  "id": "echarts-line-03",
+  "file": "echarts-line-03.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Cumulative book fair sales",
+  "value_label": "Dollars",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 500
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 1500
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 2500
+   },
+   {
+    "value": 3000
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 420
+   },
+   {
+    "label": "Tue",
+    "value": 1130
+   },
+   {
+    "label": "Wed",
+    "value": 1920
+   },
+   {
+    "label": "Thu",
+    "value": 2430
+   },
+   {
+    "label": "Fri",
+    "value": 2890
+   }
+  ]
+ },
+ {
+  "id": "echarts-line-04",
+  "file": "echarts-line-04.jpg",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Tide height during the day",
+  "value_label": "Metres",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 1
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 3
+   },
+   {
+    "value": 4
+   }
+  ],
+  "points": [
+   {
+    "label": "07:00",
+    "value": 1.1
+   },
+   {
+    "label": "09:00",
+    "value": 2.5
+   },
+   {
+    "label": "11:00",
+    "value": 3.2
+   },
+   {
+    "label": "13:00",
+    "value": 2.9
+   },
+   {
+    "label": "15:00",
+    "value": 1.8
+   },
+   {
+    "label": "17:00",
+    "value": 0.9
+   }
+  ]
+ },
+ {
+  "id": "echarts-reject-01",
+  "file": "echarts-reject-01.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": false,
+  "why": "pie chart"
+ },
+ {
+  "id": "echarts-reject-02",
+  "file": "echarts-reject-02.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": false,
+  "why": "grouped bars with two series"
+ },
+ {
+  "id": "echarts-reject-03",
+  "file": "echarts-reject-03.jpg",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": false,
+  "why": "numeric axis labels hidden"
+ },
+ {
+  "id": "echarts-reject-04",
+  "file": "echarts-reject-04.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": false,
+  "why": "stacked bars with two series"
+ },
+ {
+  "id": "echarts-vbar-01",
+  "file": "echarts-vbar-01.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Tadpoles counted in pond samples",
+  "value_label": "Tadpoles",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 50
+   },
+   {
+    "value": 60
+   }
+  ],
+  "points": [
+   {
+    "label": "Pond A",
+    "value": 28
+   },
+   {
+    "label": "Pond B",
+    "value": 19
+   },
+   {
+    "label": "Pond C",
+    "value": 34
+   },
+   {
+    "label": "Pond D",
+    "value": 49
+   },
+   {
+    "label": "Pond E",
+    "value": 41
+   }
+  ]
+ },
+ {
+  "id": "echarts-vbar-02",
+  "file": "echarts-vbar-02.jpg",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Plant mass after four weeks",
+  "value_label": "Grams",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 5
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 15
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 25
+   }
+  ],
+  "points": [
+   {
+    "label": "Control",
+    "value": 8.2
+   },
+   {
+    "label": "Compost",
+    "value": 19.7
+   },
+   {
+    "label": "Sand",
+    "value": 4.3
+   },
+   {
+    "label": "Loam",
+    "value": 16.1
+   },
+   {
+    "label": "Clay",
+    "value": 12.6
+   }
+  ]
+ },
+ {
+  "id": "echarts-vbar-03",
+  "file": "echarts-vbar-03.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Average wind speed by station",
+  "value_label": "km/h",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   }
+  ],
+  "points": [
+   {
+    "label": "Main campus",
+    "value": 6
+   },
+   {
+    "label": "River bridge",
+    "value": 17
+   },
+   {
+    "label": "Sports field",
+    "value": 22
+   },
+   {
+    "label": "Glacier hut",
+    "value": 35
+   }
+  ]
+ },
+ {
+  "id": "echarts-vbar-04",
+  "file": "echarts-vbar-04.png",
+  "tool": "echarts",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Population of moth colonies",
+  "value_label": "Moths",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 3000
+   },
+   {
+    "value": 4000
+   },
+   {
+    "value": 5000
+   }
+  ],
+  "points": [
+   {
+    "label": "Site A",
+    "value": 1900
+   },
+   {
+    "label": "Site B",
+    "value": 2200
+   },
+   {
+    "label": "Site C",
+    "value": 4300
+   },
+   {
+    "label": "Site D",
+    "value": 3800
+   },
+   {
+    "label": "Site E",
+    "value": 2750
+   },
+   {
+    "label": "Site F",
+    "value": 1100
+   }
+  ]
+ },
+ {
+  "id": "plotly-hbar-01",
+  "file": "plotly-hbar-01.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Mean daily milk yield",
+  "value_label": "Litres",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   },
+   {
+    "value": 10
+   }
+  ],
+  "points": [
+   {
+    "label": "Barn A",
+    "value": 6.8
+   },
+   {
+    "label": "Barn B",
+    "value": 5.3
+   },
+   {
+    "label": "Barn C",
+    "value": 7.9
+   },
+   {
+    "label": "Barn D",
+    "value": 8.1
+   }
+  ]
+ },
+ {
+  "id": "plotly-hbar-02",
+  "file": "plotly-hbar-02.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Energy sources in a model city",
+  "value_label": "Share",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 0.1
+   },
+   {
+    "value": 0.2
+   },
+   {
+    "value": 0.3
+   },
+   {
+    "value": 0.4
+   },
+   {
+    "value": 0.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Solar",
+    "value": 0.3
+   },
+   {
+    "label": "Wind",
+    "value": 0.2
+   },
+   {
+    "label": "Water",
+    "value": 0.1
+   },
+   {
+    "label": "Gas",
+    "value": 0.4
+   }
+  ]
+ },
+ {
+  "id": "plotly-hbar-03",
+  "file": "plotly-hbar-03.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Materials collected at the school fair",
+  "value_label": "kg",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 15
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 45
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 75
+   },
+   {
+    "value": 90
+   }
+  ],
+  "points": [
+   {
+    "label": "Broken electronics",
+    "value": 17
+   },
+   {
+    "label": "Cardboard boxes",
+    "value": 72
+   },
+   {
+    "label": "Glass bottles",
+    "value": 35
+   },
+   {
+    "label": "Steel cans",
+    "value": 24
+   },
+   {
+    "label": "Mixed paper",
+    "value": 59
+   }
+  ]
+ },
+ {
+  "id": "plotly-hbar-04",
+  "file": "plotly-hbar-04.jpg",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Seed weights by group",
+  "value_label": "mg",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 80
+   },
+   {
+    "value": 120
+   },
+   {
+    "value": 160
+   },
+   {
+    "value": 200
+   }
+  ],
+  "points": [
+   {
+    "label": "101",
+    "value": 121
+   },
+   {
+    "label": "102",
+    "value": 154
+   },
+   {
+    "label": "103",
+    "value": 134
+   },
+   {
+    "label": "104",
+    "value": 106
+   },
+   {
+    "label": "105",
+    "value": 179
+   },
+   {
+    "label": "106",
+    "value": 92
+   },
+   {
+    "label": "107",
+    "value": 160
+   }
+  ]
+ },
+ {
+  "id": "plotly-line-01",
+  "file": "plotly-line-01.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Sound levels along a corridor",
+  "value_label": "dB",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 50
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 70
+   },
+   {
+    "value": 80
+   }
+  ],
+  "points": [
+   {
+    "label": "Door",
+    "value": 54
+   },
+   {
+    "label": "Bench",
+    "value": 37
+   },
+   {
+    "label": "Corner",
+    "value": 71
+   },
+   {
+    "label": "Stairs",
+    "value": 62
+   },
+   {
+    "label": "Exit",
+    "value": 46
+   }
+  ]
+ },
+ {
+  "id": "plotly-line-02",
+  "file": "plotly-line-02.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Glacier surface elevation change",
+  "value_label": "Metres",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": -3
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": -1
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 1
+   },
+   {
+    "value": 2
+   }
+  ],
+  "points": [
+   {
+    "label": "2018",
+    "value": 0.9
+   },
+   {
+    "label": "2019",
+    "value": 0.4
+   },
+   {
+    "label": "2020",
+    "value": 0
+   },
+   {
+    "label": "2021",
+    "value": -0.2
+   },
+   {
+    "label": "2022",
+    "value": -1.2
+   },
+   {
+    "label": "2023",
+    "value": -1.8
+   },
+   {
+    "label": "2024",
+    "value": -2.3
+   }
+  ]
+ },
+ {
+  "id": "plotly-line-03",
+  "file": "plotly-line-03.jpg",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Visitors to the science exhibition",
+  "value_label": "People",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 3000
+   },
+   {
+    "value": 4000
+   },
+   {
+    "value": 5000
+   },
+   {
+    "value": 6000
+   }
+  ],
+  "points": [
+   {
+    "label": "Feb",
+    "value": 1280
+   },
+   {
+    "label": "Mar",
+    "value": 2410
+   },
+   {
+    "label": "Apr",
+    "value": 3990
+   },
+   {
+    "label": "May",
+    "value": 2710
+   },
+   {
+    "label": "Jun",
+    "value": 4980
+   },
+   {
+    "label": "Jul",
+    "value": 3310
+   }
+  ]
+ },
+ {
+  "id": "plotly-line-04",
+  "file": "plotly-line-04.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Battery remaining in the experiment",
+  "value_label": "Charge",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 0.2
+   },
+   {
+    "value": 0.4
+   },
+   {
+    "value": 0.6
+   },
+   {
+    "value": 0.8
+   },
+   {
+    "value": 1
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 0.93
+   },
+   {
+    "label": "1",
+    "value": 0.86
+   },
+   {
+    "label": "2",
+    "value": 0.73
+   },
+   {
+    "label": "3",
+    "value": 0.67
+   },
+   {
+    "label": "4",
+    "value": 0.54
+   },
+   {
+    "label": "5",
+    "value": 0.48
+   },
+   {
+    "label": "6",
+    "value": 0.33
+   },
+   {
+    "label": "7",
+    "value": 0.29
+   }
+  ]
+ },
+ {
+  "id": "plotly-reject-01",
+  "file": "plotly-reject-01.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": false,
+  "why": "logarithmic value axis"
+ },
+ {
+  "id": "plotly-reject-02",
+  "file": "plotly-reject-02.jpg",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": false,
+  "why": "two independent value axes"
+ },
+ {
+  "id": "plotly-reject-03",
+  "file": "plotly-reject-03.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": false,
+  "why": "unconnected scatter points"
+ },
+ {
+  "id": "plotly-reject-04",
+  "file": "plotly-reject-04.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": false,
+  "why": "pie chart"
+ },
+ {
+  "id": "plotly-vbar-01",
+  "file": "plotly-vbar-01.jpg",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Lab reports submitted",
+  "value_label": "Reports",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   }
+  ],
+  "points": [
+   {
+    "label": "Group A",
+    "value": 15
+   },
+   {
+    "label": "Group B",
+    "value": 26
+   },
+   {
+    "label": "Group C",
+    "value": 17
+   },
+   {
+    "label": "Group D",
+    "value": 33
+   },
+   {
+    "label": "Group E",
+    "value": 23
+   }
+  ]
+ },
+ {
+  "id": "plotly-vbar-02",
+  "file": "plotly-vbar-02.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "pH of household liquids",
+  "value_label": "pH",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 12
+   }
+  ],
+  "points": [
+   {
+    "label": "Vinegar",
+    "value": 2.6
+   },
+   {
+    "label": "Lemon juice",
+    "value": 2.2
+   },
+   {
+    "label": "Milk",
+    "value": 6.4
+   },
+   {
+    "label": "Tap water",
+    "value": 7.2
+   },
+   {
+    "label": "Soap",
+    "value": 9.6
+   }
+  ]
+ },
+ {
+  "id": "plotly-vbar-03",
+  "file": "plotly-vbar-03.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Accumulated rainfall by region",
+  "value_label": "mm",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 500
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 1500
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 2500
+   }
+  ],
+  "points": [
+   {
+    "label": "North Coast",
+    "value": 1120
+   },
+   {
+    "label": "Central Hills",
+    "value": 1890
+   },
+   {
+    "label": "Eastern Plateau",
+    "value": 630
+   },
+   {
+    "label": "Western Coast",
+    "value": 2350
+   }
+  ]
+ },
+ {
+  "id": "plotly-vbar-04",
+  "file": "plotly-vbar-04.png",
+  "tool": "plotly",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Change in the number of insects",
+  "value_label": "Insects",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": -40
+   },
+   {
+    "value": -30
+   },
+   {
+    "value": -20
+   },
+   {
+    "value": -10
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   }
+  ],
+  "points": [
+   {
+    "label": "Field",
+    "value": -17
+   },
+   {
+    "label": "Wood",
+    "value": 24
+   },
+   {
+    "label": "Pond",
+    "value": 11
+   },
+   {
+    "label": "Orchard",
+    "value": -31
+   },
+   {
+    "label": "Dunes",
+    "value": 34
+   }
+  ]
+ },
+ {
+  "id": "vega-hbar-01",
+  "file": "vega-hbar-01.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Travel to school",
+  "value_label": "Share of students",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 0.1
+   },
+   {
+    "value": 0.2
+   },
+   {
+    "value": 0.3
+   },
+   {
+    "value": 0.4
+   },
+   {
+    "value": 0.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Walking",
+    "value": 0.34
+   },
+   {
+    "label": "Bicycle",
+    "value": 0.14
+   },
+   {
+    "label": "School bus",
+    "value": 0.38
+   },
+   {
+    "label": "Family car",
+    "value": 0.12
+   }
+  ]
+ },
+ {
+  "id": "vega-hbar-02",
+  "file": "vega-hbar-02.jpg",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Wetland restoration plots",
+  "value_label": "Square metres",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 3000
+   },
+   {
+    "value": 4000
+   },
+   {
+    "value": 5000
+   },
+   {
+    "value": 6000
+   }
+  ],
+  "points": [
+   {
+    "label": "Eastern Reed Beds",
+    "value": 3800
+   },
+   {
+    "label": "Western Footpath",
+    "value": 2900
+   },
+   {
+    "label": "Little Willow Marsh",
+    "value": 4600
+   },
+   {
+    "label": "South Oxbow",
+    "value": 5100
+   }
+  ]
+ },
+ {
+  "id": "vega-hbar-03",
+  "file": "vega-hbar-03.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Change in nest counts",
+  "value_label": "Nests",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": -15
+   },
+   {
+    "value": -10
+   },
+   {
+    "value": -5
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 5
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 15
+   },
+   {
+    "value": 20
+   }
+  ],
+  "points": [
+   {
+    "label": "Beach",
+    "value": -5
+   },
+   {
+    "label": "Cliffs",
+    "value": 11
+   },
+   {
+    "label": "Marsh",
+    "value": 7
+   },
+   {
+    "label": "Field",
+    "value": -9
+   },
+   {
+    "label": "Woods",
+    "value": 14
+   },
+   {
+    "label": "Park",
+    "value": -2
+   }
+  ]
+ },
+ {
+  "id": "vega-hbar-04",
+  "file": "vega-hbar-04.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "hbar",
+  "title": "Time to dissolve a tablet",
+  "value_label": "Seconds",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   },
+   {
+    "value": 100
+   }
+  ],
+  "points": [
+   {
+    "label": "Cold",
+    "value": 86
+   },
+   {
+    "label": "Cool",
+    "value": 67
+   },
+   {
+    "label": "Warm",
+    "value": 44
+   },
+   {
+    "label": "Hot",
+    "value": 32
+   }
+  ]
+ },
+ {
+  "id": "vega-line-01",
+  "file": "vega-line-01.jpg",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Starch remaining in a reaction",
+  "value_label": "mg",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 60
+   },
+   {
+    "value": 80
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 73
+   },
+   {
+    "label": "2",
+    "value": 65
+   },
+   {
+    "label": "4",
+    "value": 58
+   },
+   {
+    "label": "6",
+    "value": 51
+   },
+   {
+    "label": "8",
+    "value": 43
+   },
+   {
+    "label": "10",
+    "value": 38
+   },
+   {
+    "label": "12",
+    "value": 33
+   },
+   {
+    "label": "14",
+    "value": 27
+   },
+   {
+    "label": "16",
+    "value": 25
+   },
+   {
+    "label": "18",
+    "value": 21
+   },
+   {
+    "label": "20",
+    "value": 15
+   },
+   {
+    "label": "22",
+    "value": 12
+   },
+   {
+    "label": "24",
+    "value": 9
+   },
+   {
+    "label": "26",
+    "value": 5
+   }
+  ]
+ },
+ {
+  "id": "vega-line-02",
+  "file": "vega-line-02.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Campus garden watering",
+  "value_label": "Litres",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 500
+   },
+   {
+    "value": 1000
+   },
+   {
+    "value": 1500
+   },
+   {
+    "value": 2000
+   },
+   {
+    "value": 2500
+   },
+   {
+    "value": 3000
+   }
+  ],
+  "points": [
+   {
+    "label": "May",
+    "value": 1210
+   },
+   {
+    "label": "Jun",
+    "value": 2150
+   },
+   {
+    "label": "Jul",
+    "value": 2780
+   },
+   {
+    "label": "Aug",
+    "value": 2490
+   },
+   {
+    "label": "Sep",
+    "value": 1460
+   },
+   {
+    "label": "Oct",
+    "value": 820
+   }
+  ]
+ },
+ {
+  "id": "vega-line-03",
+  "file": "vega-line-03.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Distance of a rolling trolley",
+  "value_label": "Metres",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   }
+  ],
+  "points": [
+   {
+    "label": "Start",
+    "value": 0
+   },
+   {
+    "label": "A",
+    "value": 1.25
+   },
+   {
+    "label": "B",
+    "value": 2.8
+   },
+   {
+    "label": "C",
+    "value": 3.5
+   },
+   {
+    "label": "D",
+    "value": 5.65
+   },
+   {
+    "label": "End",
+    "value": 7.15
+   }
+  ]
+ },
+ {
+  "id": "vega-line-04",
+  "file": "vega-line-04.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "line",
+  "title": "Daily quiz completion",
+  "value_label": "Completion",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0.5
+   },
+   {
+    "value": 0.6
+   },
+   {
+    "value": 0.7
+   },
+   {
+    "value": 0.8
+   },
+   {
+    "value": 0.9
+   },
+   {
+    "value": 1
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 0.75
+   },
+   {
+    "label": "Tue",
+    "value": 0.69
+   },
+   {
+    "label": "Wed",
+    "value": 0.8
+   },
+   {
+    "label": "Thu",
+    "value": 0.91
+   },
+   {
+    "label": "Fri",
+    "value": 0.84
+   }
+  ]
+ },
+ {
+  "id": "vega-reject-01",
+  "file": "vega-reject-01.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": false,
+  "why": "stacked bars with two series"
+ },
+ {
+  "id": "vega-reject-02",
+  "file": "vega-reject-02.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": false,
+  "why": "unconnected scatter points"
+ },
+ {
+  "id": "vega-reject-03",
+  "file": "vega-reject-03.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": false,
+  "why": "two independent value axes"
+ },
+ {
+  "id": "vega-reject-04",
+  "file": "vega-reject-04.jpg",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": false,
+  "why": "numeric axis labels hidden"
+ },
+ {
+  "id": "vega-vbar-01",
+  "file": "vega-vbar-01.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Recycled paper by classroom",
+  "value_label": "kg",
+  "size": [
+   470,
+   330
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 40
+   },
+   {
+    "value": 50
+   }
+  ],
+  "points": [
+   {
+    "label": "6A",
+    "value": 18
+   },
+   {
+    "label": "6B",
+    "value": 27
+   },
+   {
+    "label": "6C",
+    "value": 14
+   },
+   {
+    "label": "7A",
+    "value": 36
+   },
+   {
+    "label": "7B",
+    "value": 22
+   },
+   {
+    "label": "7C",
+    "value": 33
+   },
+   {
+    "label": "8A",
+    "value": 42
+   },
+   {
+    "label": "8B",
+    "value": 29
+   }
+  ]
+ },
+ {
+  "id": "vega-vbar-02",
+  "file": "vega-vbar-02.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Observed birds at the pond",
+  "value_label": "Sightings",
+  "size": [
+   1440,
+   900
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 5
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 15
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 25
+   },
+   {
+    "value": 30
+   },
+   {
+    "value": 35
+   }
+  ],
+  "points": [
+   {
+    "label": "Heron",
+    "value": 3
+   },
+   {
+    "label": "Duck",
+    "value": 28
+   },
+   {
+    "label": "Robin",
+    "value": 18
+   },
+   {
+    "label": "Gull",
+    "value": 20
+   },
+   {
+    "label": "Swan",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "id": "vega-vbar-03",
+  "file": "vega-vbar-03.jpg",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Viscosity of diluted syrup",
+  "value_label": "Pa s",
+  "size": [
+   740,
+   470
+  ],
+  "ticks": [
+   {
+    "value": 0
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 4
+   },
+   {
+    "value": 6
+   },
+   {
+    "value": 8
+   },
+   {
+    "value": 10
+   }
+  ],
+  "points": [
+   {
+    "label": "Pure",
+    "value": 8.1
+   },
+   {
+    "label": "Mix A",
+    "value": 6.7
+   },
+   {
+    "label": "Mix B",
+    "value": 4.4
+   },
+   {
+    "label": "Mix C",
+    "value": 2.8
+   },
+   {
+    "label": "Mix D",
+    "value": 1.3
+   },
+   {
+    "label": "Water",
+    "value": 0.3
+   }
+  ]
+ },
+ {
+  "id": "vega-vbar-04",
+  "file": "vega-vbar-04.png",
+  "tool": "vega",
+  "split": "dev",
+  "in_scope": true,
+  "kind": "vbar",
+  "title": "Greenhouse temperature differences",
+  "value_label": "°C",
+  "size": [
+   710,
+   460
+  ],
+  "ticks": [
+   {
+    "value": -3
+   },
+   {
+    "value": -2
+   },
+   {
+    "value": -1
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 1
+   },
+   {
+    "value": 2
+   },
+   {
+    "value": 3
+   },
+   {
+    "value": 4
+   }
+  ],
+  "points": [
+   {
+    "label": "Glass",
+    "value": 2.7
+   },
+   {
+    "label": "Plastic",
+    "value": 1.9
+   },
+   {
+    "label": "Shade",
+    "value": -0.8
+   },
+   {
+    "label": "Open",
+    "value": -2.3
+   }
+  ]
+ }
+]

@@ -7,9 +7,10 @@ import { createChartOcr } from '../src/ocr/index.js';
 import { loadRaster } from './images.js';
 
 export type Split = 'odd' | 'even' | 'all';
+export type ExternalSplit = 'dev' | 'held-out';
 
 interface TruthPoint extends ClaimRow {
-  px: [number, number];
+  px?: [number, number];
 }
 
 interface SupportedFixture {
@@ -30,6 +31,7 @@ interface UnsupportedFixture {
 }
 
 type Fixture = SupportedFixture | UnsupportedFixture;
+type ExternalFixture = Fixture & { tool: string; split: ExternalSplit };
 
 interface Trial {
   name: string;
@@ -64,14 +66,15 @@ interface OmissionIssue {
 interface Evaluation {
   id: string;
   file: string;
-  split: Exclude<Split, 'all'>;
+  split: Exclude<Split, 'all'> | ExternalSplit;
+  tool?: string;
   supported: boolean;
   refused: boolean;
   reason?: RefusalReason;
   expectedUnsupported?: string;
   ocrMs: number;
   checkMs: number;
-  correct: (CheckedRow & { truePoint: Point })[];
+  correct: (CheckedRow & { truePoint?: Point })[];
   corruption: Record<string, Counts>;
   falseMatches: FalseMatch[];
   deletion: { trials: number; passed: number; failures: OmissionIssue[] };
@@ -116,6 +119,34 @@ function* corruptions(rows: ClaimRow[], span: number): Generator<Trial> {
 export async function scoreFixtures(split: Split = 'all') {
   const dir = new URL('../fixtures/charts/', import.meta.url);
   const fixtures: Fixture[] = JSON.parse(await readFile(new URL('truth.json', dir), 'utf8'));
+  const { charts, ...metadata } = await score(dir, fixtures.filter(fixture =>
+    split === 'all' || split === fixtureSplit(fixture)));
+  return {
+    ...metadata, charts,
+    summary: Object.fromEntries((['odd', 'even', 'all'] as const).map(parity =>
+      [parity, summarize(charts.filter(c => parity === 'all' || c.split === parity))])),
+  };
+}
+
+export async function scoreExternal(split: ExternalSplit) {
+  const dir = new URL('../fixtures/external/', import.meta.url);
+  const fixtures: ExternalFixture[] = JSON.parse(await readFile(new URL('truth.json', dir), 'utf8'));
+  const selected = fixtures.filter(fixture => fixture.split === split);
+  if (!selected.length) throw new Error(`Empty external split: ${split}`);
+  const { charts, ...metadata } = await score(dir, selected);
+  const groups = [...new Set(selected.map(f => f.tool))].map(tool =>
+    [tool, summarize(charts.filter(chart => chart.tool === tool))] as const);
+  return {
+    ...metadata, split, summary: Object.fromEntries([...groups, ['all', summarize(charts)]]),
+    ...(split === 'dev' ? { charts } : {}),
+  };
+}
+
+function fixtureSplit(fixture: Fixture): 'odd' | 'even' {
+  return Number(fixture.id.at(-1)) % 2 ? 'odd' : 'even';
+}
+
+async function score(dir: URL, fixtures: (Fixture | ExternalFixture)[]) {
   const ocrStart = performance.now();
   const worker = await createChartOcr({
     cacheMethod: 'none',
@@ -125,8 +156,6 @@ export async function scoreFixtures(split: Split = 'all') {
   const charts: Evaluation[] = [];
   try {
     for (const fixture of fixtures) {
-      const parity = Number(fixture.id.at(-1)) % 2 ? 'odd' : 'even';
-      if (split !== 'all' && split !== parity) continue;
       const raster = await loadRaster(new URL(fixture.file, dir));
       const ocrStart = performance.now();
       const words = await worker.read(raster);
@@ -139,7 +168,8 @@ export async function scoreFixtures(split: Split = 'all') {
       const initial = check(raster, words, claim);
       const checkMs = performance.now() - start;
       const entry: Evaluation = {
-        id: fixture.id, file: fixture.file, split: parity, supported: fixture.in_scope,
+        id: fixture.id, file: fixture.file, split: 'split' in fixture ? fixture.split : fixtureSplit(fixture),
+        ...('tool' in fixture ? { tool: fixture.tool } : {}), supported: fixture.in_scope,
         refused: initial.status === 'refused', reason: initial.reason, ocrMs, checkMs,
         correct: [], corruption: {}, falseMatches: [],
         deletion: { trials: 0, passed: 0, failures: [] }, addition: null,
@@ -152,9 +182,10 @@ export async function scoreFixtures(split: Split = 'all') {
         }));
         continue;
       }
-      entry.correct = initial.rows.map((row, i) => ({
-        ...row, truePoint: { x: fixture.points[i].px[0], y: fixture.points[i].px[1] },
-      }));
+      entry.correct = initial.rows.map((row, i) => {
+        const px = fixture.points[i].px;
+        return px ? { ...row, truePoint: { x: px[0], y: px[1] } } : row;
+      });
 
       const compare = prepareCheck(raster, words);
       const values = fixture.ticks.map(tick => tick.value);
@@ -208,8 +239,6 @@ export async function scoreFixtures(split: Split = 'all') {
     ocrModel: '@tesseract.js-data/eng@1.0.0/4.0.0_best_int',
     ocrCore: 'tesseract.js-core@6.1.2 (vendored BMP/LSTM build)', matchFraction: MATCH_FRACTION,
     workerStartupMs, charts,
-    summary: Object.fromEntries((['odd', 'even', 'all'] as const).map(parity =>
-      [parity, summarize(charts.filter(c => parity === 'all' || c.split === parity))])),
   };
 }
 
@@ -224,6 +253,7 @@ function timeStats(times: number[]) {
 function summarize(charts: Evaluation[]) {
   const supported = charts.filter(c => c.supported);
   const unsupported = charts.filter(c => !c.supported);
+  const accepted = supported.filter(c => !c.refused);
   const correct = supported.flatMap(c => c.correct);
   const counts: Record<string, Counts> = {};
   for (const chart of supported) for (const [name, count] of Object.entries(chart.corruption)) {
@@ -235,10 +265,23 @@ function summarize(charts: Evaluation[]) {
     total.valueDifferences += count.valueDifferences;
   }
   const major = Object.entries(counts).filter(([name]) => !/[23]%$/.test(name)).map(([, count]) => count);
+  const refusals: Record<string, number> = {};
+  for (const chart of supported) if (chart.refused) {
+    const reason = chart.reason ?? 'unknown';
+    refusals[reason] = (refusals[reason] ?? 0) + 1;
+  }
   return {
     A: {
       falseMatches: major.reduce((sum, count) => sum + count.falseMatches, 0),
-      untrue: major.reduce((sum, count) => sum + count.untrue, 0), counts,
+      untrue: major.reduce((sum, count) => sum + count.untrue, 0),
+      allFalseMatches: Object.values(counts).reduce((sum, count) => sum + count.falseMatches, 0),
+      allUntrue: Object.values(counts).reduce((sum, count) => sum + count.untrue, 0), counts,
+      // A refused chart cannot accept anything, so the charts that were accepted are counted on their own.
+      onAcceptedCharts: {
+        charts: accepted.length,
+        untrue: accepted.reduce((sum, c) => sum + Object.values(c.corruption).reduce((n, v) => n + v.untrue, 0), 0),
+        falseMatches: accepted.reduce((sum, c) => sum + Object.values(c.corruption).reduce((n, v) => n + v.falseMatches, 0), 0),
+      },
     },
     B: { refused: unsupported.filter(c => c.refused && !c.falseMatches.length).length, total: unsupported.length },
     C: {
@@ -246,6 +289,7 @@ function summarize(charts: Evaluation[]) {
       differs: correct.filter(r => r.status === 'differs').length,
       labelDiffers: correct.filter(r => r.status === 'label-differs').length,
       unreadable: correct.filter(r => r.status === 'unreadable').length,
+      supportedCharts: supported.length, refusedCharts: supported.filter(c => c.refused).length, refusals,
     },
     D: {
       deleted: supported.reduce((sum, c) => sum + c.deletion.passed, 0),

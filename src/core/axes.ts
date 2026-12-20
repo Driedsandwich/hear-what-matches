@@ -1,4 +1,4 @@
-import { plotInk, rectangular, substantial } from './ink.js';
+import { barFringe, plotInk, rectangular, substantial } from './ink.js';
 import type { Component, PlotInk } from './ink.js';
 import { findFrame, median } from './raster.js';
 import type { Frame, Side } from './raster.js';
@@ -33,7 +33,7 @@ function sideWords(raster: Raster, frame: Frame, words: Word[], side: Side): Wor
   });
 }
 
-function positionedLabels(raster: Raster, frame: Frame, words: Word[], side: Side): PositionedLabel[] {
+function positionedLabels(raster: Raster, frame: Frame, words: Word[], side: Side, category = false): PositionedLabel[] {
   let candidates = sideWords(raster, frame, words, side);
   const horizontal = alongX(side);
   const center = (w: Word) => horizontal ? (w.x0 + w.x1) / 2 : (w.y0 + w.y1) / 2;
@@ -47,6 +47,31 @@ function positionedLabels(raster: Raster, frame: Frame, words: Word[], side: Sid
   if (!ticks.length) {
     return candidates.map(w => ({ pixel: center(w), text: w.text.trim() }))
       .sort((a, b) => a.pixel - b.pixel);
+  }
+  if (category && ticks.length >= 4) {
+    const start = horizontal ? frame.plot.x0 : frame.plot.y0;
+    const end = horizontal ? frame.plot.x1 : frame.plot.y1;
+    const pitch = (ticks.at(-1)! - ticks[0]) / (ticks.length - 1);
+    const edgeTolerance = Math.max(3, (end - start) * 0.004);
+    if (Math.abs(ticks[0] - start) <= edgeTolerance &&
+        Math.abs(ticks.at(-1)! - end) <= edgeTolerance &&
+        ticks.every((p, i) => i === 0 || Math.abs(p - ticks[i - 1] - pitch) <= edgeTolerance)) {
+      const groups = ticks.slice(1).map(() => [] as Word[]);
+      for (const word of candidates) {
+        const i = Math.floor((center(word) - ticks[0]) / pitch);
+        if (groups[i] && Math.abs(center(word) - (ticks[i] + ticks[i + 1]) / 2) <= pitch * 0.36) {
+          groups[i].push(word);
+        }
+      }
+      // Some category axes draw ticks at band boundaries. Use the midpoint only
+      // when OCR independently locates a label in every band.
+      if (groups.every(group => group.length) && groups.flat().length === candidates.length) {
+        return groups.map((group, i) => ({
+          pixel: (ticks[i] + ticks[i + 1]) / 2,
+          text: group.sort((a, b) => a.x0 - b.x0).map(word => word.text.trim()).join(' '),
+        }));
+      }
+    }
   }
   const groups = ticks.map(() => [] as Word[]);
   for (const w of candidates) {
@@ -143,12 +168,13 @@ export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: Pl
       return refuse('multiple-value-axes');
     }
   }
-  const left = positionedLabels(raster, frame, words, 'left');
-  const bottom = positionedLabels(raster, frame, words, 'bottom');
-  const verticalCategories = bottom.map(l => ({ pixel: l.pixel, label: l.text }));
-  const horizontalCategories = left.map(l => ({ pixel: l.pixel, label: l.text }));
+  const verticalCategories = positionedLabels(raster, frame, words, 'bottom', true)
+    .map(l => ({ pixel: l.pixel, label: l.text }));
+  const horizontalCategories = positionedLabels(raster, frame, words, 'left', true)
+    .map(l => ({ pixel: l.pixel, label: l.text }));
   const rectangles = ink.components.filter(c => rectangular(c, plot));
-  const largeOther = ink.components.filter(c => substantial(c, plot) && !rectangles.includes(c));
+  const largeOther = ink.components.filter(c => substantial(c, plot) && !rectangles.includes(c) &&
+    !rectangles.some(rectangle => barFringe(c, rectangle, raster, frame)));
   let kind: Axes['kind'];
   let baseline: number | null = null;
   if (rectangles.length) {
@@ -169,7 +195,7 @@ export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: Pl
   const isH = kind === 'hbar';
   const side = isH ? 'bottom' : 'left';
   const span = isH ? plot.x1 - plot.x0 : plot.y1 - plot.y0;
-  const value = fit(isH ? bottom : left, span, frame.ticks[side].length >= 3);
+  const value = fit(positionedLabels(raster, frame, words, side), span, frame.ticks[side].length >= 3);
   if ('status' in value) return value;
   const categories = isH ? horizontalCategories : verticalCategories;
   if (!categories.some(c => c.label !== null)) return refuse('no-category-ticks');

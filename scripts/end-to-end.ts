@@ -1,46 +1,113 @@
-// Runs a reader's real tables through the checker and compares the result with the ground truth.
-// The truth file is used only here, for scoring. usage: tsx scripts/end-to-end.ts <charts dir> <tables.json> [--out file]
+// Compares a reader's emitted table with the result of checking the chart raster.
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
 import { prepareCheck } from '../src/core/index.js';
+import type { ClaimRow } from '../src/core/index.js';
 import { createChartOcr } from '../src/ocr/index.js';
 import { loadRaster } from './images.js';
 
-const [dir, tablesPath, flag, outPath] = process.argv.slice(2);
-const truth = JSON.parse(await readFile(join(dir, 'truth.json'), 'utf8'));
-const charts: any[] = Array.isArray(truth) ? truth : truth.charts;
-const tables = new Map<string, any>(JSON.parse(await readFile(tablesPath, 'utf8')).map((t: any) => [t.id, t]));
-const norm = (s: string) => { const t = String(s).normalize('NFC').trim().toLowerCase(); return /^-?\d+(\.\d+)?$/.test(t) ? String(Number(t)) : t; };
-const ocr = await createChartOcr();
-const out: any[] = [];
-const sum = { points: 0, confirmed: 0, readerWrong: 0, wrongCaught: 0, wrongPassed: 0, rightFlagged: 0, refusedInScope: 0, outOfScope: 0, outOfScopeRefused: 0 };
-for (const chart of charts) {
-  const table = tables.get(chart.id);
-  if (!table) { console.log('no table for', chart.id); continue; }
-  const raster = await loadRaster(join(dir, chart.file));
-  const words = await ocr.read(raster);
-  const result = prepareCheck(raster, words)({ title: table.title ?? undefined, rows: table.rows.filter((r: any) => typeof r.value === 'number') });
-  if (!chart.in_scope) {
-    sum.outOfScope++; if (result.status === 'refused') sum.outOfScopeRefused++;
-    out.push({ id: chart.id, status: result.status, reason: result.reason }); continue;
-  }
-  if (result.status === 'refused') sum.refusedInScope++;
-  const ticks = chart.ticks.map((t: any) => t.value); const range = Math.max(...ticks) - Math.min(...ticks);
-  const byLabel = new Map<string, number>(chart.points.map((p: any) => [norm(p.label), p.value]));
-  sum.points += chart.points.length;
-  const confirmed = new Set<string>(); const bad: any[] = [];
-  for (const row of result.rows) {
-    const real = byLabel.get(norm(row.row.label));
-    const right = real !== undefined && Math.abs(row.row.value - real) <= 0.01 * range;
-    const ok = result.status === 'ok' && row.status === 'match';
-    if (right && ok) confirmed.add(norm(row.row.label));
-    if (!right) { sum.readerWrong++; ok ? sum.wrongPassed++ : sum.wrongCaught++; bad.push({ label: row.row.label, read: row.row.value, real, status: row.status, measured: row.measuredValue, errorShare: real === undefined ? null : Math.abs(row.row.value - real) / range }); }
-    else if (!ok) { sum.rightFlagged++; bad.push({ label: row.row.label, read: row.row.value, real, status: row.status, reason: row.reason, measured: row.measuredValue }); }
-  }
-  sum.confirmed += confirmed.size;
-  out.push({ id: chart.id, status: result.status, reason: result.reason, points: chart.points.length, confirmed: confirmed.size, missing: result.missing.map(m => m.category.label), bad });
+interface ReaderTable {
+  id: string;
+  title?: string | null;
+  rows: ClaimRow[];
+  unparsed?: string[];
 }
-await ocr.close();
-for (const r of out) if (r.reason || r.bad?.length || r.missing?.length) console.log(JSON.stringify(r));
+
+type Fixture = { id: string; file: string } & (
+  { in_scope: false } | { in_scope: true; points: ClaimRow[]; ticks: { value: number }[] }
+);
+
+const { positionals: [dir, tablesPath], values: { out: outPath, exact, aggregate } } = parseArgs({
+  allowPositionals: true,
+  options: { out: { type: 'string' }, exact: { type: 'boolean' }, aggregate: { type: 'boolean' } },
+});
+if (!dir || !tablesPath) throw new Error('Usage: end-to-end.ts <charts dir> <tables.json> [--out file] [--exact] [--aggregate]');
+
+const truth: Fixture[] | { charts: Fixture[] } = JSON.parse(await readFile(join(dir, 'truth.json'), 'utf8'));
+const charts = Array.isArray(truth) ? truth : truth.charts;
+const reader: ReaderTable[] = JSON.parse(await readFile(tablesPath, 'utf8'));
+const tables = new Map(reader.map(table => [table.id, table]));
+
+function norm(s: string): string {
+  const text = String(s).normalize('NFC').trim().toLowerCase();
+  return /^-?\d+(\.\d+)?$/.test(text) ? String(Number(text)) : text;
+}
+
+const ocr = await createChartOcr({
+  cacheMethod: 'none',
+  langPath: fileURLToPath(new URL('../node_modules/@tesseract.js-data/eng/4.0.0_best_int', import.meta.url)),
+});
+const out = [];
+const sum = {
+  supportedCharts: 0, points: 0, confirmed: 0, readerWrong: 0, wrongCaught: 0, wrongPassed: 0,
+  rightFlagged: 0, omittedPoints: 0, unparsedRows: 0, refusedInScope: 0, outOfScope: 0, outOfScopeRefused: 0,
+};
+try {
+  for (const chart of charts) {
+    const table = tables.get(chart.id);
+    if (!table) continue;
+    const raster = await loadRaster(join(dir, chart.file));
+    const words = await ocr.read(raster);
+    const result = prepareCheck(raster, words)({
+      title: table.title ?? undefined, rows: table.rows.filter(row => typeof row.value === 'number'),
+    });
+    if (!chart.in_scope) {
+      sum.outOfScope++;
+      if (result.status === 'refused') sum.outOfScopeRefused++;
+      out.push({ id: chart.id, status: result.status, reason: result.reason });
+      continue;
+    }
+    if (result.status === 'refused') sum.refusedInScope++;
+    sum.supportedCharts++;
+    sum.unparsedRows += table.unparsed?.length ?? 0;
+    sum.points += chart.points.length;
+    const ticks = chart.ticks.map(tick => tick.value);
+    const range = Math.max(...ticks) - Math.min(...ticks);
+    const tolerance = exact ? 1e-10 : 0.01 * range;
+    const byLabel = new Map(chart.points.map(point => [norm(point.label), point.value]));
+    const confirmed = new Set<string>();
+    const found = new Set<string>();
+    const bad = [];
+    for (const row of result.rows) {
+      const label = norm(row.row.label);
+      const real = byLabel.get(label);
+      if (real !== undefined) found.add(label);
+      const right = real !== undefined && Math.abs(row.row.value - real) <= tolerance;
+      const ok = result.status === 'ok' && row.status === 'match';
+      if (right && ok) {
+        confirmed.add(label);
+        continue;
+      }
+      if (!right) {
+        sum.readerWrong++;
+        if (ok) sum.wrongPassed++;
+        else sum.wrongCaught++;
+      } else {
+        sum.rightFlagged++;
+      }
+      bad.push({
+        label: row.row.label, read: row.row.value, real, status: row.status, reason: row.reason,
+        measured: row.measuredValue, errorShare: real === undefined ? null : Math.abs(row.row.value - real) / range,
+      });
+    }
+    sum.omittedPoints += byLabel.size - found.size;
+    sum.confirmed += confirmed.size;
+    out.push({
+      id: chart.id, status: result.status, reason: result.reason, points: chart.points.length,
+      confirmed: confirmed.size, missing: result.missing.map(mark => mark.category.label), bad,
+    });
+  }
+} finally {
+  await ocr.close();
+}
+
+if (!aggregate) for (const item of out) {
+  if (item.reason || item.bad?.length || item.missing?.length) console.log(JSON.stringify(item));
+}
 console.log(sum);
-if (flag === '--out' && outPath) await writeFile(outPath, JSON.stringify({ summary: sum, charts: out }, null, 2) + '\n');
+if (outPath) await writeFile(outPath, JSON.stringify({
+  criterion: exact ? 'normalized label and exact value (1e-10 numeric tolerance)' : 'normalized label and within 1% of tick range',
+  summary: sum, ...(aggregate ? {} : { charts: out }),
+}, null, 2) + '\n');

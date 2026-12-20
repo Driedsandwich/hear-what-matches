@@ -1,0 +1,2160 @@
+{
+  "fixtureCount": 64,
+  "splits": {
+    "dev": {
+      "node": "v26.13.0",
+      "platform": "linux",
+      "architecture": "x64",
+      "ocrModel": "@tesseract.js-data/eng@1.0.0/4.0.0_best_int",
+      "ocrCore": "tesseract.js-core@6.1.2 (vendored BMP/LSTM build)",
+      "matchFraction": 0.008,
+      "workerStartupMs": 424.83873399999993,
+      "split": "dev",
+      "summary": {
+        "chartjs": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 467,
+            "allFalseMatches": 0,
+            "allUntrue": 631,
+            "counts": {
+              "-2%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+2%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-3%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+3%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-5%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+5%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-10%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+10%": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "swap-labels": {
+                "untrue": 148,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "shift-values": {
+                "untrue": 64,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 64,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 18,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 18,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 5,
+            "total": 32,
+            "differs": 0,
+            "labelDiffers": 0,
+            "unreadable": 27,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "no-plot-frame": 4,
+              "insufficient-value-ticks": 1
+            }
+          },
+          "D": {
+            "deleted": 5,
+            "deletionTrials": 32,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 3809.086040999995,
+              "median": 6498.1401000000005,
+              "max": 9881.285498
+            },
+            "checkMs": {
+              "min": 2.102400999996462,
+              "median": 52.08478849999983,
+              "max": 212.34663600000204
+            }
+          }
+        },
+        "echarts": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 445,
+            "allFalseMatches": 0,
+            "allUntrue": 601,
+            "counts": {
+              "-2%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+2%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-3%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+3%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-5%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+5%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "-10%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "+10%": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "swap-labels": {
+                "untrue": 148,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 31,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "shift-values": {
+                "untrue": 62,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 62,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 24,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 16,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 16,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 5,
+            "total": 31,
+            "differs": 0,
+            "labelDiffers": 0,
+            "unreadable": 26,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "no-plot-frame": 4,
+              "stacked-or-multiple-series": 1
+            }
+          },
+          "D": {
+            "deleted": 5,
+            "deletionTrials": 31,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 2095.5869479999965,
+              "median": 5174.031152000003,
+              "max": 6918.946961000009
+            },
+            "checkMs": {
+              "min": 2.229525000002468,
+              "median": 8.995499500004371,
+              "max": 124.6705820000061
+            }
+          }
+        },
+        "plotly": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 412,
+            "allFalseMatches": 0,
+            "allUntrue": 564,
+            "counts": {
+              "-2%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+2%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-3%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+3%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-5%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+5%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-10%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+10%": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "swap-labels": {
+                "untrue": 114,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 29,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-values": {
+                "untrue": 58,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 58,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 32,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 18,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 18,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 0,
+            "total": 29,
+            "differs": 0,
+            "labelDiffers": 5,
+            "unreadable": 24,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "no-plot-frame": 5
+            }
+          },
+          "D": {
+            "deleted": 0,
+            "deletionTrials": 29,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 983.3603569999977,
+              "median": 3374.877143000005,
+              "max": 5179.081848000002
+            },
+            "checkMs": {
+              "min": 2.3305969999928493,
+              "median": 5.469890000000305,
+              "max": 285.94818599999417
+            }
+          }
+        },
+        "vega": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 759,
+            "allFalseMatches": 0,
+            "allUntrue": 975,
+            "counts": {
+              "-2%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "+2%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "-3%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "+3%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "-5%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "+5%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "-10%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "+10%": {
+                "untrue": 44,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 15
+              },
+              "swap-labels": {
+                "untrue": 340,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 43,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 14
+              },
+              "shift-values": {
+                "untrue": 88,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 30
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 88,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +2%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -3%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +3%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -5%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +5%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -10%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +10%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up swap-labels": {
+                "untrue": 42,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up scale-10x": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up shift-values": {
+                "untrue": 20,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 20,
+                "stillTrueAccepted": 4,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 15,
+            "total": 44,
+            "differs": 0,
+            "labelDiffers": 4,
+            "unreadable": 25,
+            "supportedCharts": 6,
+            "refusedCharts": 3,
+            "refusals": {
+              "stacked-or-multiple-series": 1,
+              "no-plot-frame": 2
+            }
+          },
+          "D": {
+            "deleted": 7,
+            "deletionTrials": 44,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 703.4202399999922,
+              "median": 2625.668445000003,
+              "max": 4990.338646000004
+            },
+            "checkMs": {
+              "min": 5.220540999987861,
+              "median": 16.385894000020926,
+              "max": 306.32000599999446
+            }
+          }
+        },
+        "all": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 2083,
+            "allFalseMatches": 0,
+            "allUntrue": 2771,
+            "counts": {
+              "-2%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "+2%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "-3%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "+3%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "-5%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "+5%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "-10%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "+10%": {
+                "untrue": 136,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 25
+              },
+              "swap-labels": {
+                "untrue": 750,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 135,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 24
+              },
+              "shift-values": {
+                "untrue": 272,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 50
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 272,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +2%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -3%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +3%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -5%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +5%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up -10%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up +10%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up swap-labels": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up scale-10x": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 5
+              },
+              "bottom-up shift-values": {
+                "untrue": 72,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 72,
+                "stillTrueAccepted": 4,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 8,
+            "total": 8
+          },
+          "C": {
+            "matches": 25,
+            "total": 136,
+            "differs": 0,
+            "labelDiffers": 9,
+            "unreadable": 102,
+            "supportedCharts": 24,
+            "refusedCharts": 18,
+            "refusals": {
+              "no-plot-frame": 15,
+              "insufficient-value-ticks": 1,
+              "stacked-or-multiple-series": 2
+            }
+          },
+          "D": {
+            "deleted": 17,
+            "deletionTrials": 136,
+            "added": 24,
+            "additionTrials": 24
+          },
+          "E": {
+            "ocrMs": {
+              "min": 703.4202399999922,
+              "median": 4787.451023499998,
+              "max": 9881.285498
+            },
+            "checkMs": {
+              "min": 2.102400999996462,
+              "median": 11.522979000001214,
+              "max": 306.32000599999446
+            }
+          }
+        }
+      }
+    },
+    "held-out": {
+      "node": "v26.13.0",
+      "platform": "linux",
+      "architecture": "x64",
+      "ocrModel": "@tesseract.js-data/eng@1.0.0/4.0.0_best_int",
+      "ocrCore": "tesseract.js-core@6.1.2 (vendored BMP/LSTM build)",
+      "matchFraction": 0.008,
+      "workerStartupMs": 427.070075,
+      "split": "held-out",
+      "summary": {
+        "chartjs": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 492,
+            "allFalseMatches": 0,
+            "allUntrue": 660,
+            "counts": {
+              "-2%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+2%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-3%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+3%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-5%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+5%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-10%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+10%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "swap-labels": {
+                "untrue": 162,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-values": {
+                "untrue": 66,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 66,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 9,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 18,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 18,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 0,
+            "total": 33,
+            "differs": 0,
+            "labelDiffers": 0,
+            "unreadable": 33,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "no-plot-frame": 5
+            }
+          },
+          "D": {
+            "deleted": 0,
+            "deletionTrials": 33,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 2037.6611679999987,
+              "median": 4211.324408500001,
+              "max": 5159.122673999998
+            },
+            "checkMs": {
+              "min": 3.5992819999992207,
+              "median": 12.86019099999794,
+              "max": 235.7591850000008
+            }
+          }
+        },
+        "echarts": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 491,
+            "allFalseMatches": 0,
+            "allUntrue": 663,
+            "counts": {
+              "-2%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+2%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-3%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+3%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-5%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+5%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "-10%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "+10%": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "swap-labels": {
+                "untrue": 150,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 33,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-values": {
+                "untrue": 66,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 66,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 40,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 10,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 20,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 20,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 0,
+            "total": 33,
+            "differs": 0,
+            "labelDiffers": 0,
+            "unreadable": 33,
+            "supportedCharts": 6,
+            "refusedCharts": 6,
+            "refusals": {
+              "no-plot-frame": 5,
+              "stacked-or-multiple-series": 1
+            }
+          },
+          "D": {
+            "deleted": 0,
+            "deletionTrials": 33,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 2348.1656770000045,
+              "median": 4333.403584,
+              "max": 4926.004921
+            },
+            "checkMs": {
+              "min": 4.592162000000826,
+              "median": 13.5526260000006,
+              "max": 170.35659899999882
+            }
+          }
+        },
+        "plotly": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 574,
+            "allFalseMatches": 0,
+            "allUntrue": 762,
+            "counts": {
+              "-2%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "+2%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "-3%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "+3%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "-5%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "+5%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "-10%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "+10%": {
+                "untrue": 36,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 7
+              },
+              "swap-labels": {
+                "untrue": 192,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "scale-10x": {
+                "untrue": 35,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 6
+              },
+              "shift-values": {
+                "untrue": 72,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 14
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 72,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +2%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -3%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +3%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -5%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +5%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -10%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up +10%": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up swap-labels": {
+                "untrue": 54,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up scale-10x": {
+                "untrue": 11,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-values": {
+                "untrue": 22,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 22,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 7,
+            "total": 36,
+            "differs": 0,
+            "labelDiffers": 0,
+            "unreadable": 29,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "insufficient-value-ticks": 1,
+              "stacked-or-multiple-series": 2,
+              "no-plot-frame": 2
+            }
+          },
+          "D": {
+            "deleted": 7,
+            "deletionTrials": 36,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 716.023000000001,
+              "median": 3312.1051095000003,
+              "max": 5103.544947000002
+            },
+            "checkMs": {
+              "min": 5.788059999991674,
+              "median": 16.197680000012042,
+              "max": 169.5409609999915
+            }
+          }
+        },
+        "vega": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 382,
+            "allFalseMatches": 0,
+            "allUntrue": 526,
+            "counts": {
+              "-2%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "+2%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "-3%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "+3%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "-5%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "+5%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "-10%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "+10%": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "swap-labels": {
+                "untrue": 106,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 2
+              },
+              "scale-10x": {
+                "untrue": 28,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "shift-values": {
+                "untrue": 56,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 6
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 56,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +2%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -3%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +3%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -5%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +5%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -10%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +10%": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up swap-labels": {
+                "untrue": 24,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 2
+              },
+              "bottom-up scale-10x": {
+                "untrue": 8,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up shift-values": {
+                "untrue": 16,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 6
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 16,
+                "stillTrueAccepted": 3,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 2,
+            "total": 2
+          },
+          "C": {
+            "matches": 3,
+            "total": 28,
+            "differs": 0,
+            "labelDiffers": 1,
+            "unreadable": 24,
+            "supportedCharts": 6,
+            "refusedCharts": 5,
+            "refusals": {
+              "stacked-or-multiple-series": 1,
+              "no-plot-frame": 4
+            }
+          },
+          "D": {
+            "deleted": 1,
+            "deletionTrials": 28,
+            "added": 6,
+            "additionTrials": 6
+          },
+          "E": {
+            "ocrMs": {
+              "min": 429.52393999999913,
+              "median": 2918.174454500004,
+              "max": 4807.76277500001
+            },
+            "checkMs": {
+              "min": 6.0079120000009425,
+              "median": 20.17543750000914,
+              "max": 32.86773899999389
+            }
+          }
+        },
+        "all": {
+          "A": {
+            "falseMatches": 0,
+            "untrue": 1939,
+            "allFalseMatches": 0,
+            "allUntrue": 2611,
+            "counts": {
+              "-2%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "+2%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "-3%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "+3%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "-5%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "+5%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "-10%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "+10%": {
+                "untrue": 130,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 10
+              },
+              "swap-labels": {
+                "untrue": 610,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 2
+              },
+              "scale-10x": {
+                "untrue": 129,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 9
+              },
+              "shift-values": {
+                "untrue": 260,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 20
+              },
+              "shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 260,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 0
+              },
+              "bottom-up -2%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +2%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -3%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +3%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -5%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +5%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up -10%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up +10%": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up swap-labels": {
+                "untrue": 154,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 2
+              },
+              "bottom-up scale-10x": {
+                "untrue": 38,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 3
+              },
+              "bottom-up shift-values": {
+                "untrue": 76,
+                "falseMatches": 0,
+                "stillTrue": 0,
+                "stillTrueAccepted": 0,
+                "valueDifferences": 6
+              },
+              "bottom-up shift-rows": {
+                "untrue": 0,
+                "falseMatches": 0,
+                "stillTrue": 76,
+                "stillTrueAccepted": 3,
+                "valueDifferences": 0
+              }
+            }
+          },
+          "B": {
+            "refused": 8,
+            "total": 8
+          },
+          "C": {
+            "matches": 10,
+            "total": 130,
+            "differs": 0,
+            "labelDiffers": 1,
+            "unreadable": 119,
+            "supportedCharts": 24,
+            "refusedCharts": 21,
+            "refusals": {
+              "no-plot-frame": 16,
+              "stacked-or-multiple-series": 4,
+              "insufficient-value-ticks": 1
+            }
+          },
+          "D": {
+            "deleted": 8,
+            "deletionTrials": 130,
+            "added": 24,
+            "additionTrials": 24
+          },
+          "E": {
+            "ocrMs": {
+              "min": 429.52393999999913,
+              "median": 4244.389666500003,
+              "max": 5159.122673999998
+            },
+            "checkMs": {
+              "min": 3.5992819999992207,
+              "median": 17.81174000000283,
+              "max": 235.7591850000008
+            }
+          }
+        }
+      }
+    }
+  }
+}
