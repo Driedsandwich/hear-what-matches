@@ -1,0 +1,1807 @@
+[
+ {
+  "id": "hidden-d3-01",
+  "raw": "TITLE | Classroom notes / Worked example<0x0A>  | Pebbles sorted by texture<0x0A>Smooth | 12.00<0x0A>Pitted | 19.00<0x0A>Ribbed | 7.00<0x0A>Layered | 16.00<0x0A>Grainy | 23.00",
+  "title": "Classroom notes / Worked example",
+  "rows": [
+   {
+    "label": "Smooth",
+    "value": 12.0
+   },
+   {
+    "label": "Pitted",
+    "value": 19.0
+   },
+   {
+    "label": "Ribbed",
+    "value": 7.0
+   },
+   {
+    "label": "Layered",
+    "value": 16.0
+   },
+   {
+    "label": "Grainy",
+    "value": 23.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Pebbles sorted by texture",
+  "seconds": 4.1
+ },
+ {
+  "id": "hidden-d3-02",
+  "raw": "TITLE | Foam pad rebound<0x0A>cm | Foam pad rebound<0x0A>mm <0x0A> 31 | 2.27 <0x0A> 32 | 3.5 <0x0A> 33 | 1.77 <0x0A> 34 | 4.27 <0x0A> 35 | 3 <0x0A> 36 | 2.77",
+  "title": "Foam pad rebound",
+  "rows": [
+   {
+    "label": "31",
+    "value": 2.27
+   },
+   {
+    "label": "32",
+    "value": 3.5
+   },
+   {
+    "label": "33",
+    "value": 1.77
+   },
+   {
+    "label": "34",
+    "value": 4.27
+   },
+   {
+    "label": "35",
+    "value": 3.0
+   },
+   {
+    "label": "36",
+    "value": 2.77
+   }
+  ],
+  "unparsed": [
+   "mm"
+  ],
+  "header": "cm | Foam pad rebound",
+  "seconds": 3.97
+ },
+ {
+  "id": "hidden-d3-03",
+  "raw": "TITLE | Net change in counter height<0x0A>mm | Net change in counter height<0x0A>mm <0x0A> Tray A | -4.40 <0x0A> Tray B | 4.04 <0x0A> Tray C | -4.40 <0x0A> Tray D | 9.04 <0x0A> Tray E | -10.09 <0x0A> Tray F | 2.07 <0x0A> Tray G | 5.90",
+  "title": "Net change in counter height",
+  "rows": [
+   {
+    "label": "Tray A",
+    "value": -4.4
+   },
+   {
+    "label": "Tray B",
+    "value": 4.04
+   },
+   {
+    "label": "Tray C",
+    "value": -4.4
+   },
+   {
+    "label": "Tray D",
+    "value": 9.04
+   },
+   {
+    "label": "Tray E",
+    "value": -10.09
+   },
+   {
+    "label": "Tray F",
+    "value": 2.07
+   },
+   {
+    "label": "Tray G",
+    "value": 5.9
+   }
+  ],
+  "unparsed": [
+   "mm"
+  ],
+  "header": "mm | Net change in counter height",
+  "seconds": 4.84
+ },
+ {
+  "id": "hidden-d3-04",
+  "raw": "TITLE | Archive scans by school year<0x0A>Pages | Archive scans by school year<0x0A>Pages <0x0A> 2013 | 1255 <0x0A> 2014 | 2301 <0x0A> 2015 | 1895 <0x0A> 2016 | 2830 <0x0A> 2017 | 3123 <0x0A> 2018 | 2670 <0x0A> 2019 | 4172 <0x0A> 2020 | 3741 <0x0A> 2021 | 4601 <0x0A> 2022 | 3409",
+  "title": "Archive scans by school year",
+  "rows": [
+   {
+    "label": "2013",
+    "value": 1255.0
+   },
+   {
+    "label": "2014",
+    "value": 2301.0
+   },
+   {
+    "label": "2015",
+    "value": 1895.0
+   },
+   {
+    "label": "2016",
+    "value": 2830.0
+   },
+   {
+    "label": "2017",
+    "value": 3123.0
+   },
+   {
+    "label": "2018",
+    "value": 2670.0
+   },
+   {
+    "label": "2019",
+    "value": 4172.0
+   },
+   {
+    "label": "2020",
+    "value": 3741.0
+   },
+   {
+    "label": "2021",
+    "value": 4601.0
+   },
+   {
+    "label": "2022",
+    "value": 3409.0
+   }
+  ],
+  "unparsed": [
+   "Pages"
+  ],
+  "header": "Pages | Archive scans by school year",
+  "seconds": 7.2
+ },
+ {
+  "id": "hidden-d3-05",
+  "raw": "TITLE | Absorption by paper backing<0x0A>  | mL<0x0A>Plain cotton sheet | 17.40<0x0A>Thin woven flax | 6.70<0x0A>Reused parcel board | 20<0x0A>Pressed reed fibre | 25",
+  "title": "Absorption by paper backing",
+  "rows": [
+   {
+    "label": "Plain cotton sheet",
+    "value": 17.4
+   },
+   {
+    "label": "Thin woven flax",
+    "value": 6.7
+   },
+   {
+    "label": "Reused parcel board",
+    "value": 20.0
+   },
+   {
+    "label": "Pressed reed fibre",
+    "value": 25.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| mL",
+  "seconds": 2.97
+ },
+ {
+  "id": "hidden-d3-06",
+  "raw": "TITLE | Completed bridge models <0x0A> Arch | 64.7% <0x0A> Truss | 80.1% <0x0A> Beam | 44.9% <0x0A> Frame | 74.7% <0x0A> Cable | 54.9% <0x0A> Fold | 89.2%",
+  "title": "Completed bridge models",
+  "rows": [
+   {
+    "label": "Truss",
+    "value": 0.8009999999999999
+   },
+   {
+    "label": "Beam",
+    "value": 0.449
+   },
+   {
+    "label": "Frame",
+    "value": 0.747
+   },
+   {
+    "label": "Cable",
+    "value": 0.5489999999999999
+   },
+   {
+    "label": "Fold",
+    "value": 0.892
+   }
+  ],
+  "unparsed": [],
+  "header": "Arch | 64.7%",
+  "seconds": 3.57
+ },
+ {
+  "id": "hidden-d3-07",
+  "raw": "TITLE | Sound level above the room baseline<0x0A>  | dB<0x0A>dB <0x0A> 803 | 12.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Sound level above the room baseline",
+  "rows": [
+   {
+    "label": "803",
+    "value": 12.0
+   }
+  ],
+  "unparsed": [
+   "dB"
+  ],
+  "header": "| dB",
+  "seconds": 12.85
+ },
+ {
+  "id": "hidden-d3-08",
+  "raw": "TITLE | Compass deviation during a turn<0x0A>Degrees | <0x0A> 1 | 3.50<0x0A>2 | 3.50<0x0A>3 | 5<0x0A>4 | 4<0x0A>5 | 0<0x0A>6 | 4.50<0x0A>7 | -3.50<0x0A>8 | 5<0x0A>9 | 3<0x0A>10 | 4<0x0A>11 | 3.50",
+  "title": "Compass deviation during a turn",
+  "rows": [
+   {
+    "label": "1",
+    "value": 3.5
+   },
+   {
+    "label": "2",
+    "value": 3.5
+   },
+   {
+    "label": "3",
+    "value": 5.0
+   },
+   {
+    "label": "4",
+    "value": 4.0
+   },
+   {
+    "label": "5",
+    "value": 0.0
+   },
+   {
+    "label": "6",
+    "value": 4.5
+   },
+   {
+    "label": "7",
+    "value": -3.5
+   },
+   {
+    "label": "8",
+    "value": 5.0
+   },
+   {
+    "label": "9",
+    "value": 3.0
+   },
+   {
+    "label": "10",
+    "value": 4.0
+   },
+   {
+    "label": "11",
+    "value": 3.5
+   }
+  ],
+  "unparsed": [],
+  "header": "Degrees |",
+  "seconds": 5.2
+ },
+ {
+  "id": "hidden-d3-09",
+  "raw": "TITLE | Length of the midday shadow<0x0A>Year | Length of the midday shadow<0x0A>Mon | 1.46<0x0A>Tue | 1.85<0x0A>Wed | 1.55<0x0A>Thu | 2.15<0x0A>Fri | 1.95<0x0A>Sat | 1.25<0x0A>Sun | 1.65",
+  "title": "Length of the midday shadow",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 1.46
+   },
+   {
+    "label": "Tue",
+    "value": 1.85
+   },
+   {
+    "label": "Wed",
+    "value": 1.55
+   },
+   {
+    "label": "Thu",
+    "value": 2.15
+   },
+   {
+    "label": "Fri",
+    "value": 1.95
+   },
+   {
+    "label": "Sat",
+    "value": 1.25
+   },
+   {
+    "label": "Sun",
+    "value": 1.65
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Length of the midday shadow",
+  "seconds": 3.91
+ },
+ {
+  "id": "hidden-d3-10",
+  "raw": "TITLE | Recorded seeds in the practice archive<0x0A>Year | Seeded seeds<0x0A>2001 | 1000<0x0A>2002 | 1300<0x0A>2003 | 1700<0x0A>2004 | 1200<0x0A>2005 | 2200<0x0A>2006 | 2500<0x0A>2007 | 2100<0x0A>2008 | 3200<0x0A>2009 | 2750<0x0A>2010 | 3400<0x0A>2011 | 3800<0x0A>2012 | 3000<0x0A>2013 | 4200<0x0A>2014 | 3900",
+  "title": "Recorded seeds in the practice archive",
+  "rows": [
+   {
+    "label": "2001",
+    "value": 1000.0
+   },
+   {
+    "label": "2002",
+    "value": 1300.0
+   },
+   {
+    "label": "2003",
+    "value": 1700.0
+   },
+   {
+    "label": "2004",
+    "value": 1200.0
+   },
+   {
+    "label": "2005",
+    "value": 2200.0
+   },
+   {
+    "label": "2006",
+    "value": 2500.0
+   },
+   {
+    "label": "2007",
+    "value": 2100.0
+   },
+   {
+    "label": "2008",
+    "value": 3200.0
+   },
+   {
+    "label": "2009",
+    "value": 2750.0
+   },
+   {
+    "label": "2010",
+    "value": 3400.0
+   },
+   {
+    "label": "2011",
+    "value": 3800.0
+   },
+   {
+    "label": "2012",
+    "value": 3000.0
+   },
+   {
+    "label": "2013",
+    "value": 4200.0
+   },
+   {
+    "label": "2014",
+    "value": 3900.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Seeded seeds",
+  "seconds": 8.39
+ },
+ {
+  "id": "hidden-billboard-01",
+  "raw": "TITLE | Water drops that crossed each mesh<0x0A>Mesh | Drops<0x0A>Mesh P | 24.10<0x0A>Mesh Q | 39.10<0x0A>Mesh R | 17.00<0x0A>Mesh S | 32",
+  "title": "Water drops that crossed each mesh",
+  "rows": [
+   {
+    "label": "Mesh P",
+    "value": 24.1
+   },
+   {
+    "label": "Mesh Q",
+    "value": 39.1
+   },
+   {
+    "label": "Mesh R",
+    "value": 17.0
+   },
+   {
+    "label": "Mesh S",
+    "value": 32.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Mesh | Drops",
+  "seconds": 3.03
+ },
+ {
+  "id": "hidden-billboard-02",
+  "raw": "TITLE | Number of clay tiles that dried flat<0x0A>Tries | Number of clay tiles<0x0A>401 | 16<0x0A>402 | 8<0x0A>403 | 20<0x0A>404 | 12<0x0A>405 | 24<0x0A>406 | 18<0x0A>407 | 10<0x0A>408 | 22<0x0A>409 | 14",
+  "title": "Number of clay tiles that dried flat",
+  "rows": [
+   {
+    "label": "401",
+    "value": 16.0
+   },
+   {
+    "label": "402",
+    "value": 8.0
+   },
+   {
+    "label": "403",
+    "value": 20.0
+   },
+   {
+    "label": "404",
+    "value": 12.0
+   },
+   {
+    "label": "405",
+    "value": 24.0
+   },
+   {
+    "label": "406",
+    "value": 18.0
+   },
+   {
+    "label": "407",
+    "value": 10.0
+   },
+   {
+    "label": "408",
+    "value": 22.0
+   },
+   {
+    "label": "409",
+    "value": 14.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Tries | Number of clay tiles",
+  "seconds": 4.33
+ },
+ {
+  "id": "hidden-billboard-03",
+  "raw": "TITLE | Charge returned after storage<0x0A>Day 1 | 91.10<0x0A>Day 2 | 83.10<0x0A>Day 3 | 79.10<0x0A>Day 4 | 66.30<0x0A>Day 5 | 63.20<0x0A>Day 6 | 51",
+  "title": "Charge returned after storage",
+  "rows": [
+   {
+    "label": "Day 2",
+    "value": 83.1
+   },
+   {
+    "label": "Day 3",
+    "value": 79.1
+   },
+   {
+    "label": "Day 4",
+    "value": 66.3
+   },
+   {
+    "label": "Day 5",
+    "value": 63.2
+   },
+   {
+    "label": "Day 6",
+    "value": 51.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Day 1 | 91.10",
+  "seconds": 3.68
+ },
+ {
+  "id": "hidden-billboard-04",
+  "raw": "TITLE | Mass changes in drying samples<0x0A>  |  <0x0A> Read the scale before comparing the results. | 0. <0x0A> Rinsed gravel | 4.5 <0x0A> Crushed shell mix | 0.0 <0x0A> Fine river sand | 2.0 <0x0A> Coarse slate chips | 0.0",
+  "title": "Mass changes in drying samples",
+  "rows": [
+   {
+    "label": "Rinsed gravel",
+    "value": 4.5
+   },
+   {
+    "label": "Crushed shell mix",
+    "value": 0.0
+   },
+   {
+    "label": "Fine river sand",
+    "value": 2.0
+   },
+   {
+    "label": "Coarse slate chips",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [
+   "Read the scale before comparing the results. | 0."
+  ],
+  "header": "|",
+  "seconds": 3.87
+ },
+ {
+  "id": "hidden-billboard-05",
+  "raw": "TITLE | Annual visits to the model wetland<0x0A>Year | Visits<0x0A>2017 | 2830<0x0A>2018 | 3230<0x0A>2019 | 4530<0x0A>2018 | 3230<0x0A>2017 | 2830",
+  "title": "Annual visits to the model wetland",
+  "rows": [
+   {
+    "label": "2017",
+    "value": 2830.0
+   },
+   {
+    "label": "2018",
+    "value": 3230.0
+   },
+   {
+    "label": "2019",
+    "value": 4530.0
+   },
+   {
+    "label": "2018",
+    "value": 3230.0
+   },
+   {
+    "label": "2017",
+    "value": 2830.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Visits",
+  "seconds": 3.54
+ },
+ {
+  "id": "hidden-billboard-06",
+  "raw": "TITLE | Fabric stretched by the same load<0x0A>  | mm<0x0A>mm<0x0A>lb | 36<0x0A>Fabric stretched by the same load<0x0A>1<0x0A>Plain linen blend | 12.20<0x0A>Tight rib knit | 33.20<0x0A>Double layered gauze | 25.50<0x0A>Dense basket weave | 8.50<0x0A>Loose diagonal weave | 16.50",
+  "title": "Fabric stretched by the same load",
+  "rows": [
+   {
+    "label": "lb",
+    "value": 36.0
+   },
+   {
+    "label": "Plain linen blend",
+    "value": 12.2
+   },
+   {
+    "label": "Tight rib knit",
+    "value": 33.2
+   },
+   {
+    "label": "Double layered gauze",
+    "value": 25.5
+   },
+   {
+    "label": "Dense basket weave",
+    "value": 8.5
+   },
+   {
+    "label": "Loose diagonal weave",
+    "value": 16.5
+   }
+  ],
+  "unparsed": [
+   "mm",
+   "Fabric stretched by the same load",
+   "1"
+  ],
+  "header": "| mm",
+  "seconds": 4.58
+ },
+ {
+  "id": "hidden-billboard-07",
+  "raw": "TITLE | Tile impressions by pattern <0x0A>  | Impressions <0x0A> Grain | 19 <0x0A> Shell | 11 <0x0A> Knot | 30 <0x0A> Leaf | 22 <0x0A> Fork | 16 <0x0A> Brick | 12 <0x0A> Spiral | 32 <0x0A> Mesh | 25 <0x0A> Fan | 9 <0x0A> Step | 18 <0x0A> Loop | 14",
+  "title": "Tile impressions by pattern",
+  "rows": [
+   {
+    "label": "Grain",
+    "value": 19.0
+   },
+   {
+    "label": "Shell",
+    "value": 11.0
+   },
+   {
+    "label": "Knot",
+    "value": 30.0
+   },
+   {
+    "label": "Leaf",
+    "value": 22.0
+   },
+   {
+    "label": "Fork",
+    "value": 16.0
+   },
+   {
+    "label": "Brick",
+    "value": 12.0
+   },
+   {
+    "label": "Spiral",
+    "value": 32.0
+   },
+   {
+    "label": "Mesh",
+    "value": 25.0
+   },
+   {
+    "label": "Fan",
+    "value": 9.0
+   },
+   {
+    "label": "Step",
+    "value": 18.0
+   },
+   {
+    "label": "Loop",
+    "value": 14.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Impressions",
+  "seconds": 4.96
+ },
+ {
+  "id": "hidden-billboard-08",
+  "raw": "TITLE | Wheel revolutions during the test<0x0A>Renovations | Wheel revolutions<0x0A>11 | 1490<0x0A>12 | 2200<0x0A>13 | 1950<0x0A>14 | 3340<0x0A>15 | 2910<0x0A>16 | 4290<0x0A>17 | 3700",
+  "title": "Wheel revolutions during the test",
+  "rows": [
+   {
+    "label": "11",
+    "value": 1490.0
+   },
+   {
+    "label": "12",
+    "value": 2200.0
+   },
+   {
+    "label": "13",
+    "value": 1950.0
+   },
+   {
+    "label": "14",
+    "value": 3340.0
+   },
+   {
+    "label": "15",
+    "value": 2910.0
+   },
+   {
+    "label": "16",
+    "value": 4290.0
+   },
+   {
+    "label": "17",
+    "value": 3700.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Renovations | Wheel revolutions",
+  "seconds": 4.31
+ },
+ {
+  "id": "hidden-billboard-09",
+  "raw": "TITLE | Liquid temperature relative to freezing<0x0A>Degrees C | Liquid temperature relative to freezing<0x0A>Dawn | 4.49<0x0A>Early | 2.77<0x0A>Midday | 1.77<0x0A>Late | 4.23<0x0A>Dusk | 2.47<0x0A>Night | 1.79",
+  "title": "Liquid temperature relative to freezing",
+  "rows": [
+   {
+    "label": "Dawn",
+    "value": 4.49
+   },
+   {
+    "label": "Early",
+    "value": 2.77
+   },
+   {
+    "label": "Midday",
+    "value": 1.77
+   },
+   {
+    "label": "Late",
+    "value": 4.23
+   },
+   {
+    "label": "Dusk",
+    "value": 2.47
+   },
+   {
+    "label": "Night",
+    "value": 1.79
+   }
+  ],
+  "unparsed": [],
+  "header": "Degrees C | Liquid temperature relative to freezing",
+  "seconds": 4.45
+ },
+ {
+  "id": "hidden-billboard-10",
+  "raw": "TITLE | Rain reaching the collection pan <0x0A> Collected | Rain reaching the collection pan <0x0A> Mar | 35% <0x0A> Apr | 44% <0x0A> May | 68% <0x0A> Jun | 55% <0x0A> Jul | 78% <0x0A> Aug | 86% <0x0A> Sep | 63% <0x0A> Oct | 48%",
+  "title": "Rain reaching the collection pan",
+  "rows": [
+   {
+    "label": "Mar",
+    "value": 0.35
+   },
+   {
+    "label": "Apr",
+    "value": 0.44
+   },
+   {
+    "label": "May",
+    "value": 0.68
+   },
+   {
+    "label": "Jun",
+    "value": 0.55
+   },
+   {
+    "label": "Jul",
+    "value": 0.78
+   },
+   {
+    "label": "Aug",
+    "value": 0.86
+   },
+   {
+    "label": "Sep",
+    "value": 0.63
+   },
+   {
+    "label": "Oct",
+    "value": 0.48
+   }
+  ],
+  "unparsed": [],
+  "header": "Collected | Rain reaching the collection pan",
+  "seconds": 4.46
+ },
+ {
+  "id": "hidden-victory-01",
+  "raw": "TITLE | Model ramps cleared by a rolling ball<0x0A>  | Runs <0x0A> Low | 26 <0x0A> Middle | 18 <0x0A> High | 9",
+  "title": "Model ramps cleared by a rolling ball",
+  "rows": [
+   {
+    "label": "Low",
+    "value": 26.0
+   },
+   {
+    "label": "Middle",
+    "value": 18.0
+   },
+   {
+    "label": "High",
+    "value": 9.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Runs",
+  "seconds": 2.32
+ },
+ {
+  "id": "hidden-victory-02",
+  "raw": "TITLE | Sand bank height relative to its market <0x0A>  | cm <0x0A> 1 | 2.5 <0x0A> 2 | 0.0 <0x0A> 3 | 4.5 <0x0A> 4 | 1.0 <0x0A> 5 | 0.0 <0x0A> 6 | 0.0 <0x0A> 7 | 3.8 <0x0A> 8 | 0.5",
+  "title": "Sand bank height relative to its market",
+  "rows": [
+   {
+    "label": "1",
+    "value": 2.5
+   },
+   {
+    "label": "2",
+    "value": 0.0
+   },
+   {
+    "label": "3",
+    "value": 4.5
+   },
+   {
+    "label": "4",
+    "value": 1.0
+   },
+   {
+    "label": "5",
+    "value": 0.0
+   },
+   {
+    "label": "6",
+    "value": 0.0
+   },
+   {
+    "label": "7",
+    "value": 3.8
+   },
+   {
+    "label": "8",
+    "value": 0.5
+   }
+  ],
+  "unparsed": [],
+  "header": "| cm",
+  "seconds": 4.84
+ },
+ {
+  "id": "hidden-victory-03",
+  "raw": "TITLE | Folded carbons that held their shape<0x0A>Share | Share <0x0A> Fold A | 42.3% <0x0A> Fold B | 75.7% <0x0A> Fold C | 59.7% <0x0A> Fold D | 90.1% <0x0A> Fold E | 57.1%",
+  "title": "Folded carbons that held their shape",
+  "rows": [
+   {
+    "label": "Fold A",
+    "value": 0.423
+   },
+   {
+    "label": "Fold B",
+    "value": 0.757
+   },
+   {
+    "label": "Fold C",
+    "value": 0.597
+   },
+   {
+    "label": "Fold D",
+    "value": 0.9009999999999999
+   },
+   {
+    "label": "Fold E",
+    "value": 0.5710000000000001
+   }
+  ],
+  "unparsed": [],
+  "header": "Share | Share",
+  "seconds": 3.87
+ },
+ {
+  "id": "hidden-victory-04",
+  "raw": "TITLE | Display cards printed for the lab<0x0A>Year | Cards<0x0A>2006 | 1090<0x0A>2007 | 1700<0x0A>2008 | 1440<0x0A>2009 | 2240<0x0A>2010 | 2850<0x0A>2011 | 2040<0x0A>2012 | 3240",
+  "title": "Display cards printed for the lab",
+  "rows": [
+   {
+    "label": "2006",
+    "value": 1090.0
+   },
+   {
+    "label": "2007",
+    "value": 1700.0
+   },
+   {
+    "label": "2008",
+    "value": 1440.0
+   },
+   {
+    "label": "2009",
+    "value": 2240.0
+   },
+   {
+    "label": "2010",
+    "value": 2850.0
+   },
+   {
+    "label": "2011",
+    "value": 2040.0
+   },
+   {
+    "label": "2012",
+    "value": 3240.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Cards",
+  "seconds": 4.91
+ },
+ {
+  "id": "hidden-victory-05",
+  "raw": "TITLE | Distance rolled on different surfaces<0x0A>0 | m<0x0A>Coarse woven mat | 0.70<0x0A>Smooth stone slab | 4.24<0x0A>Flat cork panel | 1.49<0x0A>Brushed wooden board | 2.70",
+  "title": "Distance rolled on different surfaces",
+  "rows": [
+   {
+    "label": "Coarse woven mat",
+    "value": 0.7
+   },
+   {
+    "label": "Smooth stone slab",
+    "value": 4.24
+   },
+   {
+    "label": "Flat cork panel",
+    "value": 1.49
+   },
+   {
+    "label": "Brushed wooden board",
+    "value": 2.7
+   }
+  ],
+  "unparsed": [],
+  "header": "0 | m",
+  "seconds": 3.4
+ },
+ {
+  "id": "hidden-victory-06",
+  "raw": "TITLE | Net change in tray contents<0x0A>Pieces | Net change in tray contents<0x0A>Bench F | -20.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Net change in tray contents",
+  "rows": [
+   {
+    "label": "Bench F",
+    "value": -20.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Pieces | Net change in tray contents",
+  "seconds": 13.46
+ },
+ {
+  "id": "hidden-victory-07",
+  "raw": "TITLE | Hot water left after a transfer<0x0A>Remaining | Remaining <0x0A> 29 | 83 <0x0A> 28 | 55 <0x0A> 27 | 89 <0x0A> 26 | 70 <0x0A> 25 | 57 <0x0A> 24 | 79 <0x0A> 23 | 79 <0x0A> 22 | 72 <0x0A> 21 | 62",
+  "title": "Hot water left after a transfer",
+  "rows": [
+   {
+    "label": "29",
+    "value": 83.0
+   },
+   {
+    "label": "28",
+    "value": 55.0
+   },
+   {
+    "label": "27",
+    "value": 89.0
+   },
+   {
+    "label": "26",
+    "value": 70.0
+   },
+   {
+    "label": "25",
+    "value": 57.0
+   },
+   {
+    "label": "24",
+    "value": 79.0
+   },
+   {
+    "label": "23",
+    "value": 79.0
+   },
+   {
+    "label": "22",
+    "value": 72.0
+   },
+   {
+    "label": "21",
+    "value": 62.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Remaining | Remaining",
+  "seconds": 5.51
+ },
+ {
+  "id": "hidden-victory-08",
+  "raw": "TITLE | Membrane deflection through twelve trials<0x0A>  | mm<0x0A>1 | 3<0x0A>2 | 1.50<0x0A>3 | 2<0x0A>4 | 4.50<0x0A>5 | 3.70<0x0A>6 | 5.20<0x0A>7 | 3.20<0x0A>8 | 2.70<0x0A>9 | 4<0x0A>10 | 5.70<0x0A>11 | 4.70<0x0A>12 | 6.20",
+  "title": "Membrane deflection through twelve trials",
+  "rows": [
+   {
+    "label": "1",
+    "value": 3.0
+   },
+   {
+    "label": "2",
+    "value": 1.5
+   },
+   {
+    "label": "3",
+    "value": 2.0
+   },
+   {
+    "label": "4",
+    "value": 4.5
+   },
+   {
+    "label": "5",
+    "value": 3.7
+   },
+   {
+    "label": "6",
+    "value": 5.2
+   },
+   {
+    "label": "7",
+    "value": 3.2
+   },
+   {
+    "label": "8",
+    "value": 2.7
+   },
+   {
+    "label": "9",
+    "value": 4.0
+   },
+   {
+    "label": "10",
+    "value": 5.7
+   },
+   {
+    "label": "11",
+    "value": 4.7
+   },
+   {
+    "label": "12",
+    "value": 6.2
+   }
+  ],
+  "unparsed": [],
+  "header": "| mm",
+  "seconds": 5.91
+ },
+ {
+  "id": "hidden-victory-09",
+  "raw": "TITLE | Yearly tally of classroom weather notes<0x0A>Yearly tally of classroom weather notes | Notes<0x0A>2011 | 3030.3 <0x0A> 2012 | 1809.4 <0x0A> 2013 | 1932.4 <0x0A> 2014 | 3263.0 <0x0A> 2015 | 3194.0 <0x0A> 2016 | 3397.1 <0x0A> 2017 | 4662.0 <0x0A> 2018 | 4547.0 <0x0A> 2019 | 4464.0",
+  "title": "Yearly tally of classroom weather notes",
+  "rows": [
+   {
+    "label": "2011",
+    "value": 3030.3
+   },
+   {
+    "label": "2012",
+    "value": 1809.4
+   },
+   {
+    "label": "2013",
+    "value": 1932.4
+   },
+   {
+    "label": "2014",
+    "value": 3263.0
+   },
+   {
+    "label": "2015",
+    "value": 3194.0
+   },
+   {
+    "label": "2016",
+    "value": 3397.1
+   },
+   {
+    "label": "2017",
+    "value": 4662.0
+   },
+   {
+    "label": "2018",
+    "value": 4547.0
+   },
+   {
+    "label": "2019",
+    "value": 4464.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Yearly tally of classroom weather notes | Notes",
+  "seconds": 8.42
+ },
+ {
+  "id": "hidden-victory-10",
+  "raw": "TITLE | Float height above the reference mark <0x0A>  | cm <0x0A> Start | 0 <0x0A> Warm | 2 <0x0A> Stir | 5 <0x0A> Rest | 1 <0x0A> Finish | 2",
+  "title": "Float height above the reference mark",
+  "rows": [
+   {
+    "label": "Start",
+    "value": 0.0
+   },
+   {
+    "label": "Warm",
+    "value": 2.0
+   },
+   {
+    "label": "Stir",
+    "value": 5.0
+   },
+   {
+    "label": "Rest",
+    "value": 1.0
+   },
+   {
+    "label": "Finish",
+    "value": 2.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| cm",
+  "seconds": 2.61
+ },
+ {
+  "id": "hidden-pygal-01",
+  "raw": "TITLE | Air pockets found in each clay block <0x0A>  | Pockets <0x0A> Block J | 11 <0x0A> Block K | 19 <0x0A> Block L | 13 <0x0A> Block M | 26 <0x0A> Block N | 15",
+  "title": "Air pockets found in each clay block",
+  "rows": [
+   {
+    "label": "Block J",
+    "value": 11.0
+   },
+   {
+    "label": "Block K",
+    "value": 19.0
+   },
+   {
+    "label": "Block L",
+    "value": 13.0
+   },
+   {
+    "label": "Block M",
+    "value": 26.0
+   },
+   {
+    "label": "Block N",
+    "value": 15.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Pockets",
+  "seconds": 3.24
+ },
+ {
+  "id": "hidden-pygal-02",
+  "raw": "TITLE | Mass change after drying clay <0x0A> Disk P | G1 <0x0A> Disk P | 0 <0x0A> Disk Q | 0 <0x0A> Disk R | 1.25 <0x0A> Disk S | 0 <0x0A> Disk T | 2.5 <0x0A> Disk U | 0",
+  "title": "Mass change after drying clay",
+  "rows": [
+   {
+    "label": "Disk P",
+    "value": 0.0
+   },
+   {
+    "label": "Disk Q",
+    "value": 0.0
+   },
+   {
+    "label": "Disk R",
+    "value": 1.25
+   },
+   {
+    "label": "Disk S",
+    "value": 0.0
+   },
+   {
+    "label": "Disk T",
+    "value": 2.5
+   },
+   {
+    "label": "Disk U",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Disk P | G1",
+  "seconds": 3.47
+ },
+ {
+  "id": "hidden-pygal-03",
+  "raw": "TITLE | Snow grains collected from the sample trays<0x0A>Years | Snow grains<0x0A>2001 | 1759<0x0A>2002 | 2470<0x0A>2003 | 3200<0x0A>2004 | 2750<0x0A>2005 | 4093<0x0A>2006 | 3500<0x0A>2007 | 2260<0x0A>2008 | 3923",
+  "title": "Snow grains collected from the sample trays",
+  "rows": [
+   {
+    "label": "2001",
+    "value": 1759.0
+   },
+   {
+    "label": "2002",
+    "value": 2470.0
+   },
+   {
+    "label": "2003",
+    "value": 3200.0
+   },
+   {
+    "label": "2004",
+    "value": 2750.0
+   },
+   {
+    "label": "2005",
+    "value": 4093.0
+   },
+   {
+    "label": "2006",
+    "value": 3500.0
+   },
+   {
+    "label": "2007",
+    "value": 2260.0
+   },
+   {
+    "label": "2008",
+    "value": 3923.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Years | Snow grains",
+  "seconds": 5.42
+ },
+ {
+  "id": "hidden-pygal-04",
+  "raw": "TITLE | Water collected by gutter shape <0x0A> mL | Water collected by gutter shape <0x0A> Wire mesh sleeve | 9 <0x0A> Narrow wooden trough | 21.3 <0x0A> Wide corrugated trough | 27.4 <0x0A> Rounded clay channel | 15 <0x0A> Shallow folded channel | 18.5",
+  "title": "Water collected by gutter shape",
+  "rows": [
+   {
+    "label": "Wire mesh sleeve",
+    "value": 9.0
+   },
+   {
+    "label": "Narrow wooden trough",
+    "value": 21.3
+   },
+   {
+    "label": "Wide corrugated trough",
+    "value": 27.4
+   },
+   {
+    "label": "Rounded clay channel",
+    "value": 15.0
+   },
+   {
+    "label": "Shallow folded channel",
+    "value": 18.5
+   }
+  ],
+  "unparsed": [],
+  "header": "mL | Water collected by gutter shape",
+  "seconds": 4.4
+ },
+ {
+  "id": "hidden-pygal-05",
+  "raw": "TITLE | Lids sealed after a pressure test <0x0A> Share | 0% <0x0A> Clay | 50% <0x0A> Fibre | 60% <0x0A> Cork | 75% <0x0A> Wax | 70% <0x0A> Glass | 95.3 <0x0A> Tin | 84.7",
+  "title": "Lids sealed after a pressure test",
+  "rows": [
+   {
+    "label": "Clay",
+    "value": 0.5
+   },
+   {
+    "label": "Fibre",
+    "value": 0.6
+   },
+   {
+    "label": "Cork",
+    "value": 0.75
+   },
+   {
+    "label": "Wax",
+    "value": 0.7
+   },
+   {
+    "label": "Glass",
+    "value": 95.3
+   },
+   {
+    "label": "Tin",
+    "value": 84.7
+   }
+  ],
+  "unparsed": [],
+  "header": "Share | 0%",
+  "seconds": 3.53
+ },
+ {
+  "id": "hidden-pygal-06",
+  "raw": "TITLE | Glass beads returned after each exercise<0x0A>Beads | Glass beads returned after each exercise<0x0A>241 | 18.90<0x0A>242 | 23.20<0x0A>243 | 11.00<0x0A>244 | 26.40<0x0A>245 | 20.00<0x0A>246 | 16.20<0x0A>247 | 30.90<0x0A>248 | 21.90<0x0A>249 | 13.90<0x0A>250 | 26.20<0x0A>251 | 34.30<0x0A>252 | 11.90<0x0A>253 | 19.10",
+  "title": "Glass beads returned after each exercise",
+  "rows": [
+   {
+    "label": "241",
+    "value": 18.9
+   },
+   {
+    "label": "242",
+    "value": 23.2
+   },
+   {
+    "label": "243",
+    "value": 11.0
+   },
+   {
+    "label": "244",
+    "value": 26.4
+   },
+   {
+    "label": "245",
+    "value": 20.0
+   },
+   {
+    "label": "246",
+    "value": 16.2
+   },
+   {
+    "label": "247",
+    "value": 30.9
+   },
+   {
+    "label": "248",
+    "value": 21.9
+   },
+   {
+    "label": "249",
+    "value": 13.9
+   },
+   {
+    "label": "250",
+    "value": 26.2
+   },
+   {
+    "label": "251",
+    "value": 34.3
+   },
+   {
+    "label": "252",
+    "value": 11.9
+   },
+   {
+    "label": "253",
+    "value": 19.1
+   }
+  ],
+  "unparsed": [],
+  "header": "Beads | Glass beads returned after each exercise",
+  "seconds": 8.33
+ },
+ {
+  "id": "hidden-pygal-07",
+  "raw": "TITLE | Solution acidity across the workshop <0x0A>  | pH <0x0A> 1 | 6.23 <0x0A> 2 | 6.73 <0x0A> 3 | 7.01 <0x0A> 4 | 7.50 <0x0A> 5 | 7.23 <0x0A> 6 | 6.50 <0x0A> 7 | 6.00 <0x0A> 8 | 6.73 <0x0A> 9 | 7.78",
+  "title": "Solution acidity across the workshop",
+  "rows": [
+   {
+    "label": "1",
+    "value": 6.23
+   },
+   {
+    "label": "2",
+    "value": 6.73
+   },
+   {
+    "label": "3",
+    "value": 7.01
+   },
+   {
+    "label": "4",
+    "value": 7.5
+   },
+   {
+    "label": "5",
+    "value": 7.23
+   },
+   {
+    "label": "6",
+    "value": 6.5
+   },
+   {
+    "label": "7",
+    "value": 6.0
+   },
+   {
+    "label": "8",
+    "value": 6.73
+   },
+   {
+    "label": "9",
+    "value": 7.78
+   }
+  ],
+  "unparsed": [],
+  "header": "| pH",
+  "seconds": 5.47
+ },
+ {
+  "id": "hidden-pygal-08",
+  "raw": "TITLE | Temperature change during the night<0x0A>Degrees C | Temperature change during the night<0x0A>19:00 | 3.37<0x0A>20:00 | 1.51<0x0A>21:00 | 0.23<0x0A>22:00 | -2.23<0x0A>23:00 | 0.70<0x0A>20:00 | 1.20<0x0A>20:00 | 3.79",
+  "title": "Temperature change during the night",
+  "rows": [
+   {
+    "label": "19:00",
+    "value": 3.37
+   },
+   {
+    "label": "20:00",
+    "value": 1.51
+   },
+   {
+    "label": "21:00",
+    "value": 0.23
+   },
+   {
+    "label": "22:00",
+    "value": -2.23
+   },
+   {
+    "label": "23:00",
+    "value": 0.7
+   },
+   {
+    "label": "20:00",
+    "value": 1.2
+   },
+   {
+    "label": "20:00",
+    "value": 3.79
+   }
+  ],
+  "unparsed": [],
+  "header": "Degrees C | Temperature change during the night",
+  "seconds": 5.05
+ },
+ {
+  "id": "hidden-pygal-09",
+  "raw": "TITLE | Practice survey returns by year<0x0A>Year | Practice survey returns by year<0x0A>2003 | 1083<0x0A>2004 | 1842<0x0A>2005 | 2490<0x0A>2006 | 2992<0x0A>2007 | 2544<0x0A>2008 | 3704<0x0A>2009 | 3132<0x0A>2010 | 3993<0x0A>2011 | 3754",
+  "title": "Practice survey returns by year",
+  "rows": [
+   {
+    "label": "2003",
+    "value": 1083.0
+   },
+   {
+    "label": "2004",
+    "value": 1842.0
+   },
+   {
+    "label": "2005",
+    "value": 2490.0
+   },
+   {
+    "label": "2006",
+    "value": 2992.0
+   },
+   {
+    "label": "2007",
+    "value": 2544.0
+   },
+   {
+    "label": "2008",
+    "value": 3704.0
+   },
+   {
+    "label": "2009",
+    "value": 3132.0
+   },
+   {
+    "label": "2010",
+    "value": 3993.0
+   },
+   {
+    "label": "2011",
+    "value": 3754.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Practice survey returns by year",
+  "seconds": 5.57
+ },
+ {
+  "id": "hidden-pygal-10",
+  "raw": "TITLE | Light reaching the back of a model room<0x0A>Light received | Near <0x0A> Near | 90 <0x0A> Centre | 60 <0x0A> Far | 38",
+  "title": "Light reaching the back of a model room",
+  "rows": [
+   {
+    "label": "Near",
+    "value": 90.0
+   },
+   {
+    "label": "Centre",
+    "value": 60.0
+   },
+   {
+    "label": "Far",
+    "value": 38.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Light received | Near",
+  "seconds": 2.47
+ },
+ {
+  "id": "hidden-billboard-r01",
+  "raw": "TITLE | Hand span counts by table<0x0A>Pupils | Left hand | Right hand<0x0A>Table A | 16 | 20<0x0A>Table B | 24 | 12<0x0A>Table C | 13 | 24<0x0A>Table D | 20 | 17",
+  "title": "Hand span counts by table",
+  "rows": [],
+  "unparsed": [
+   "Table A | 16 | 20",
+   "Table B | 24 | 12",
+   "Table C | 13 | 24",
+   "Table D | 20 | 17"
+  ],
+  "header": "Pupils | Left hand | Right hand",
+  "seconds": 3.51
+ },
+ {
+  "id": "hidden-pygal-r02",
+  "raw": "TITLE | Small pieces recovered from sieve trays<0x0A>Pieces | Round | Angular<0x0A>Tray A | 9 | 20<0x0A>Tray B | 18 | 10<0x0A>Tray C | 14 | 6<0x0A>Tray D | 11 | 25",
+  "title": "Small pieces recovered from sieve trays",
+  "rows": [],
+  "unparsed": [
+   "Tray A | 9 | 20",
+   "Tray B | 18 | 10",
+   "Tray C | 14 | 6",
+   "Tray D | 11 | 25"
+  ],
+  "header": "Pieces | Round | Angular",
+  "seconds": 3.53
+ },
+ {
+  "id": "hidden-d3-r03",
+  "raw": "TITLE | Grain count after repeated doubling<0x0A>Grains (log scale) | grains (log scale)<0x0A>A | 1.30<0x0A>B | 7.77<0x0A>C | 12.50<0x0A>D | 0.85<0x0A>E | 14.60<0x0A>F | 0.85",
+  "title": "Grain count after repeated doubling",
+  "rows": [
+   {
+    "label": "A",
+    "value": 1.3
+   },
+   {
+    "label": "B",
+    "value": 7.77
+   },
+   {
+    "label": "C",
+    "value": 12.5
+   },
+   {
+    "label": "D",
+    "value": 0.85
+   },
+   {
+    "label": "E",
+    "value": 14.6
+   },
+   {
+    "label": "F",
+    "value": 0.85
+   }
+  ],
+  "unparsed": [],
+  "header": "Grains (log scale) | grains (log scale)",
+  "seconds": 4.14
+ },
+ {
+  "id": "hidden-billboard-r04",
+  "raw": "TITLE | Light and heat in a covered tray<0x0A>Light (lux) | Light | Temperature<0x0A>09:00 | 109 | 132<0x0A>10:00 | 230 | 200<0x0A>11:00 | 380 | 250<0x0A>12:00 | 450 | 350<0x0A>13:00 | 340 | 380<0x0A>14:00 | 260 | 300",
+  "title": "Light and heat in a covered tray",
+  "rows": [],
+  "unparsed": [
+   "09:00 | 109 | 132",
+   "10:00 | 230 | 200",
+   "11:00 | 380 | 250",
+   "12:00 | 450 | 350",
+   "13:00 | 340 | 380",
+   "14:00 | 260 | 300"
+  ],
+  "header": "Light (lux) | Light | Temperature",
+  "seconds": 5.79
+ },
+ {
+  "id": "hidden-pygal-r05",
+  "raw": "TITLE |  <0x0A> Minerals in a classroom sample | Quartz | Mica | Feldspar | Calcite <0x0A> Quartz | 0.00 | 0.00 | 0.00 | 0.00",
+  "title": "",
+  "rows": [],
+  "unparsed": [
+   "Quartz | 0.00 | 0.00 | 0.00 | 0.00"
+  ],
+  "header": "Minerals in a classroom sample | Quartz | Mica | Feldspar | Calcite",
+  "seconds": 3.24
+ },
+ {
+  "id": "hidden-d3-r06",
+  "raw": "TITLE | Falling distance and impact depth<0x0A>Depth (mm) | Distance (cm)<0x0A>Depth (mm) <0x0A> 0.0 | 0.0 <0x0A> 10 | 0.0 <0x0A> 20 | 0.0 <0x0A> 30 | 0.0 <0x0A> 40 | 0.0 <0x0A> 50 | 0.0 <0x0A> 60 | 0.0 <0x0A> 70 | 0.0 <0x0A> 80 | 0.0 <0x0A> 90 | 0.0 <0x0A> 90 | 0.0 <0x0A> 100 | 0.0",
+  "title": "Falling distance and impact depth",
+  "rows": [
+   {
+    "label": "0.0",
+    "value": 0.0
+   },
+   {
+    "label": "10",
+    "value": 0.0
+   },
+   {
+    "label": "20",
+    "value": 0.0
+   },
+   {
+    "label": "30",
+    "value": 0.0
+   },
+   {
+    "label": "40",
+    "value": 0.0
+   },
+   {
+    "label": "50",
+    "value": 0.0
+   },
+   {
+    "label": "60",
+    "value": 0.0
+   },
+   {
+    "label": "70",
+    "value": 0.0
+   },
+   {
+    "label": "80",
+    "value": 0.0
+   },
+   {
+    "label": "90",
+    "value": 0.0
+   },
+   {
+    "label": "90",
+    "value": 0.0
+   },
+   {
+    "label": "100",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [
+   "Depth (mm)"
+  ],
+  "header": "Depth (mm) | Distance (cm)",
+  "seconds": 7.63
+ },
+ {
+  "id": "hidden-victory-r07",
+  "raw": "TITLE | Cardboard beams that held the load<0x0A>Beams | Cardboard beams<0x0A>Wide | 49.44<0x0A>Narrow | 49.77<0x0A>Boxed | 27.00<0x0A>Ribbed | 37.00",
+  "title": "Cardboard beams that held the load",
+  "rows": [
+   {
+    "label": "Wide",
+    "value": 49.44
+   },
+   {
+    "label": "Narrow",
+    "value": 49.77
+   },
+   {
+    "label": "Boxed",
+    "value": 27.0
+   },
+   {
+    "label": "Ribbed",
+    "value": 37.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Beams | Cardboard beams",
+  "seconds": 3.64
+ },
+ {
+  "id": "hidden-billboard-r08",
+  "raw": "TITLE | Marbles returned to each container<0x0A>Marbles | Marbles<0x0A>Tollier | 23<0x0A>Flat dish | 30<0x0A>Paper box | 14<0x0A>Clay cup | 35",
+  "title": "Marbles returned to each container",
+  "rows": [
+   {
+    "label": "Tollier",
+    "value": 23.0
+   },
+   {
+    "label": "Flat dish",
+    "value": 30.0
+   },
+   {
+    "label": "Paper box",
+    "value": 14.0
+   },
+   {
+    "label": "Clay cup",
+    "value": 35.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Marbles | Marbles",
+  "seconds": 2.72
+ },
+ {
+  "id": "hidden-d3-r09",
+  "raw": "TITLE | Water pooled after each surface test<0x0A>  | mL <0x0A> 2004 Toronto Marl. 30:47.70 | 32.02 <0x0A> 2005 1305 1306 1307.20 | 32.06 <0x0A> 2006 Southborough Vineyard. 30:49.70 | 6.94 <0x0A> 2007 Harborough Snodlaus. 30:49.30 | 7.09 <0x0A> 2008 Harborough Alaison. 30:49.30 | 24.94 <0x0A> 2009 High stone slab | 11.90 <0x0A> 2010 Harborough Alaison. 30:49.30 | 11.90",
+  "title": "Water pooled after each surface test",
+  "rows": [
+   {
+    "label": "2004 Toronto Marl. 30:47.70",
+    "value": 32.02
+   },
+   {
+    "label": "2005 1305 1306 1307.20",
+    "value": 32.06
+   },
+   {
+    "label": "2006 Southborough Vineyard. 30:49.70",
+    "value": 6.94
+   },
+   {
+    "label": "2007 Harborough Snodlaus. 30:49.30",
+    "value": 7.09
+   },
+   {
+    "label": "2008 Harborough Alaison. 30:49.30",
+    "value": 24.94
+   },
+   {
+    "label": "2009 High stone slab",
+    "value": 11.9
+   },
+   {
+    "label": "2010 Harborough Alaison. 30:49.30",
+    "value": 11.9
+   }
+  ],
+  "unparsed": [],
+  "header": "| mL",
+  "seconds": 11.42
+ },
+ {
+  "id": "hidden-victory-r10",
+  "raw": "TITLE |  <0x0A>  | N <0x0A> Start | 11 <0x0A> Lift | 26 <0x0A> Hold | 34 <0x0A> Lower | 22 <0x0A> End | 14",
+  "title": "",
+  "rows": [
+   {
+    "label": "Start",
+    "value": 11.0
+   },
+   {
+    "label": "Lift",
+    "value": 26.0
+   },
+   {
+    "label": "Hold",
+    "value": 34.0
+   },
+   {
+    "label": "Lower",
+    "value": 22.0
+   },
+   {
+    "label": "End",
+    "value": 14.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| N",
+  "seconds": 2.76
+ },
+ {
+  "id": "hidden-pygal-r11",
+  "raw": "TITLE |  <0x0A>  | Tony <0x0A> | 2 <0x0A> | 5 <0x0A> | 3 <0x0A> | 2 <0x0A> | 10 <0x0A> | 5",
+  "title": "",
+  "rows": [],
+  "unparsed": [
+   "| 2",
+   "| 5",
+   "| 3",
+   "| 2",
+   "| 10",
+   "| 5"
+  ],
+  "header": "| Tony",
+  "seconds": 2.83
+ },
+ {
+  "id": "hidden-victory-r12",
+  "raw": "TITLE | Cooling in two check cups<0x0A>Degrees C | Cup A (blue) Cup B (rust)<0x0A>1 min | 29<0x0A>2 min | 24<0x0A>3 min | 25<0x0A>4 min | 19<0x0A>5 min | 16",
+  "title": "Cooling in two check cups",
+  "rows": [
+   {
+    "label": "1 min",
+    "value": 29.0
+   },
+   {
+    "label": "2 min",
+    "value": 24.0
+   },
+   {
+    "label": "3 min",
+    "value": 25.0
+   },
+   {
+    "label": "4 min",
+    "value": 19.0
+   },
+   {
+    "label": "5 min",
+    "value": 16.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Degrees C | Cup A (blue) Cup B (rust)",
+  "seconds": 3.5
+ }
+]

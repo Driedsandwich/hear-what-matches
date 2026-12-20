@@ -1,0 +1,17 @@
+{
+  "criterion": "normalized label and within 1% of tick range",
+  "summary": {
+    "supportedCharts": 40,
+    "points": 283,
+    "confirmed": 128,
+    "readerWrong": 68,
+    "wrongCaught": 68,
+    "wrongPassed": 0,
+    "rightFlagged": 73,
+    "omittedPoints": 27,
+    "unparsedRows": 8,
+    "refusedInScope": 10,
+    "outOfScope": 12,
+    "outOfScopeRefused": 12
+  }
+}
