@@ -83,6 +83,12 @@ export function measureInk(axes: Axes, ink: PlotInk): Mark[] {
     ink.components.filter(c => substantial(c, axes.plot));
   const heights = !bar && relevant.length === 1 ?
     linePositions(relevant[0], ink.width, axes.plot.y1 - axes.plot.y0) : null;
+  const frame = ink.frame?.plot;
+  const clippedColumns = new Set<number>();
+  if (heights && frame) for (const p of relevant[0].pixels) {
+    const y = Math.floor(p / ink.width);
+    if (y === frame.y0 + 1 || y === frame.y1 - 1) clippedColumns.add(p % ink.width);
+  }
   return axes.categories.map(category => {
     let p: number | null = null;
     let ambiguous = false;
@@ -92,10 +98,24 @@ export function measureInk(axes: Axes, ink: PlotInk): Mark[] {
         const center = horizontal ? (c.y0 + c.y1) / 2 : (c.x0 + c.x1) / 2;
         return Math.abs(category.pixel - center) <= Math.max(1.6, span * 0.011);
       });
-      if (candidates.length === 1) p = barEnd(candidates[0], ink.width, horizontal, axes.baseline);
+      if (candidates.length === 1) {
+        const c = candidates[0];
+        p = barEnd(c, ink.width, horizontal, axes.baseline);
+        if (c.x0 === 0 || c.y0 === 0 || c.x1 === ink.width - 1 || c.y1 === ink.height - 1 ||
+            (frame && ((frame.x0 === 0 && c.x0 === 1) || (frame.y0 === 0 && c.y0 === 1) ||
+              (frame.x1 === ink.width - 1 && c.x1 === ink.width - 2) ||
+              (frame.y1 === ink.height - 1 && c.y1 === ink.height - 2))) ||
+            (frame && p !== null && (horizontal ? p <= frame.x0 + 0.5 || p >= frame.x1 - 0.5 :
+              p <= frame.y0 + 0.5 || p >= frame.y1 - 0.5))) {
+          return { category, point: null, value: null, reason: 'clipped-mark' };
+        }
+      }
       ambiguous = candidates.length > 1;
     } else if (heights) {
       const x = Math.max(axes.plot.x0, Math.min(axes.plot.x1, category.pixel));
+      if (clippedColumns.has(Math.floor(x)) || clippedColumns.has(Math.ceil(x))) {
+        return { category, point: null, value: null, reason: 'clipped-mark' };
+      }
       const a = heights.get(Math.floor(x));
       const b = heights.get(Math.ceil(x));
       if (typeof a === 'number' && typeof b === 'number') {
@@ -134,7 +154,7 @@ export function measureMarks(raster: Raster, axes: Axes): Mark[] {
     const components = axes.kind === 'line' ? drawing.components.filter(c =>
       c.x0 === plot.x0 && c.x1 === plot.x1 && c.y0 >= plot.y0 && c.y1 <= plot.y1)
       : barsIn(drawing, raster);
-    return measureInk(axes, { width: raster.width, components });
+    return measureInk(axes, { width: raster.width, height: raster.height, components });
   }
   const frame = findFrame(raster);
   if (!frame || Object.keys(frame.plot).some(key => {

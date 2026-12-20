@@ -194,7 +194,13 @@ export async function createChartOcr(options: ChartOcrOptions = {}, languages = 
         for (let i = 0; i < frame.ticks[side].length; i++) {
           const box = textCell(raster, frame, side, i);
           if (!box) continue;
-          const word = await readCell(worker, raster, box, frame.light);
+          // The atlas already ran OCR at a useful glyph size. Reuse its
+          // reading when the independently scanned cell contains the same ink.
+          const existing = whole.find(w => w.conf >= 94 && !w.numericText &&
+            Math.abs(w.x0 - box.x0) <= 1 && Math.abs(w.x1 - box.x1) <= 1 &&
+            Math.abs(w.y0 - box.y0) <= 1 && Math.abs(w.y1 - box.y1) <= 1);
+          const word = existing ? { ...box, text: existing.text, conf: existing.conf } :
+            await readCell(worker, raster, box, frame.light);
           if (word) labels.push(word);
         }
         const codes = await readCompactCodes(worker, raster, frame, labels);

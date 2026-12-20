@@ -1,11 +1,11 @@
 import { barFringe, plotInk, rectangular, substantial } from './ink.js';
 import type { Component, PlotInk } from './ink.js';
-import { findFrame, median } from './raster.js';
+import { findFrame, median, validRaster } from './raster.js';
 import type { Frame, Side } from './raster.js';
-import { inferLayout } from './layout.js';
+import { inferLayout, unevenCategories } from './layout.js';
 import { regression, validWords } from './calibration.js';
 import { MATCH_FRACTION } from './budget.js';
-import { validRaster } from './raster.js';
+import { addCategoryReadings } from './category-text.js';
 import { parseTick } from './text.js';
 import type { Axes, Category, Raster, Refusal, RefusalReason, Word } from './types.js';
 
@@ -111,7 +111,7 @@ function fit(labels: PositionedLabel[], span: number, registered: boolean): Axes
   if (residual > limit) return refuse('nonlinear-value-axis');
   const uncertainty = residual + (registered ? 0.45 : 0.95);
   if (uncertainty > span * MATCH_FRACTION) return refuse('uncertain-calibration');
-  return { a, b, ticks, uncertainty };
+  return { a, b, ticks, uncertainty, percent: parsed[0]?.percent };
 }
 
 function barBaseline(rectangles: Component[], frame: Frame, horizontal: boolean): number | null {
@@ -151,6 +151,12 @@ function refuse(reason: RefusalReason): Refusal {
   return { status: 'refused', reason };
 }
 
+function croppedCategories(raster: Raster, words: Word[], axes: Axes): boolean {
+  return words.some(w => axes.kind === 'hbar' ?
+    w.x0 === 0 && w.x1 <= axes.plot.x0 && w.y0 >= axes.plot.y0 && w.y1 <= axes.plot.y1 :
+    w.y1 === raster.height && w.y0 >= axes.plot.y1 && w.x0 >= axes.plot.x0 && w.x1 <= axes.plot.x1);
+}
+
 export function readAxes(raster: Raster, words: Word[]): Axes | Refusal {
   const result = analyzeRaster(raster, words);
   return 'axes' in result ? result.axes : result;
@@ -167,14 +173,22 @@ export function analyzeRaster(raster: Raster, words: Word[]): { axes: Axes; ink:
     const ink = plotInk(raster, frame);
     const refined = valid.some(w => w.registered) ? valid.filter(w => w.registered) : valid;
     const axes = analyzeAxes(raster, refined, frame, ink);
-    if (axes.status === 'ok' && axes.categories.every(c => c.label !== null)) return { axes, ink };
+    if (axes.status === 'ok' && croppedCategories(raster, valid, axes)) return refuse('no-category-ticks');
+    if (axes.status === 'ok' && axes.categories.every(c => c.label !== null)) {
+      addCategoryReadings(raster, valid, axes);
+      return { axes, ink };
+    }
     if (axes.status === 'refused') {
-      if (axes.reason === 'multiple-value-axes') return axes;
+      if (axes.reason === 'multiple-value-axes' || axes.reason === 'clipped-mark') return axes;
       registered = axes;
     }
   }
   const layout = inferLayout(raster, valid, frame);
-  if ('axes' in layout) return layout;
+  if ('axes' in layout) {
+    if (croppedCategories(raster, valid, layout.axes)) return refuse('no-category-ticks');
+    addCategoryReadings(raster, valid, layout.axes);
+    return layout;
+  }
   if (registered && (layout.reason === 'unsupported-mark-layout' || layout.reason === 'stacked-or-multiple-series')) {
     return registered;
   }
@@ -214,6 +228,10 @@ export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: Pl
     if (largeOther.length !== 1) return refuse(largeOther.length ? 'stacked-or-multiple-series' : 'unsupported-mark-layout');
     const line = largeOther[0];
     if (line.x1 - line.x0 < (plot.x1 - plot.x0) * 0.35) return refuse('unsupported-mark-layout');
+    if ((plot.x0 === 0 && line.x0 <= 1) || (plot.x1 === raster.width - 1 && line.x1 >= raster.width - 2) ||
+        (plot.y0 === 0 && line.y0 <= 1) || (plot.y1 === raster.height - 1 && line.y1 >= raster.height - 2)) {
+      return refuse('clipped-mark');
+    }
     kind = 'line';
   }
   const isH = kind === 'hbar';
@@ -223,5 +241,5 @@ export function analyzeAxes(raster: Raster, words: Word[], frame: Frame, ink: Pl
   if ('status' in value) return value;
   const categories = isH ? horizontalCategories : verticalCategories;
   if (!categories.some(c => c.label !== null)) return refuse('no-category-ticks');
-  return { status: 'ok', plot, kind, value, categories, baseline };
+  return { status: 'ok', plot, kind, value, categories, baseline, unevenCategories: unevenCategories(categories) };
 }

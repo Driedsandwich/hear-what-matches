@@ -77,8 +77,21 @@ test('checks a horizontal bar against a percentage axis in fractional units', ()
   ] };
   const result = check(d.raster, d.words, claim);
   assert.equal(result.axes?.kind, 'hbar');
+  assert.equal(result.axes.value.percent, true);
   assert.deepEqual(result.rows.map(r => r.status), ['match', 'match', 'match']);
   assert.deepEqual(result.rows[0].measuredPoint, { x: 74.5, y: 38 });
+
+  const percentagePoints = claim.rows.map(row => ({ ...row, value: row.value * 100 }));
+  const whole = check(d.raster, d.words, { rows: percentagePoints });
+  assert.ok(whole.rows.every(row => row.status === 'match'));
+  assert.deepEqual(whole.rows[0].claimedPoint, result.rows[0].claimedPoint);
+  for (const rows of [
+    [percentagePoints[0], ...claim.rows.slice(1)],
+    [claim.rows[0], ...percentagePoints.slice(1)],
+    percentagePoints.map(row => ({ ...row, value: row.value * 10 })),
+  ]) {
+    assert.ok(check(d.raster, d.words, { rows }).rows.every(row => row.status !== 'match'));
+  }
 
   const bottomUp = check(d.raster, d.words, { rows: [...claim.rows].reverse() });
   assert.deepEqual(bottomUp.rows.map(r => [r.index, r.row.label, r.status]), [
@@ -103,8 +116,31 @@ test('samples an unmarked line at the category pixels', () => {
     { label: 'Sun', value: -3 }, { label: 'Moon', value: 4 }, { label: 'Star', value: 7 },
   ] });
   assert.equal(result.axes?.kind, 'line');
+  assert.equal(result.axes.unevenCategories, true);
   assert.deepEqual(result.rows.map(r => r.status), ['match', 'match', 'match']);
   assert.deepEqual(result.rows.map(r => r.measuredPoint?.y), [81, 46, 31]);
+});
+
+test('does not measure the endpoint of a bar at the frame edge', () => {
+  const d = vertical();
+  d.fill(97, 16, 117, 115, [36, 85, 164]);
+  const result = check(d.raster, d.words, {
+    rows: d.claim.rows.map((row, i) => i === 1 ? { ...row, value: 100 } : row),
+  });
+  assert.deepEqual(result.rows.map(r => r.status), ['match', 'unreadable', 'match']);
+  assert.equal(result.rows[1].reason, 'clipped-mark');
+});
+
+test('dark bars can share an axis of the same color', () => {
+  const { raster, words, claim } = frameless(false, false);
+  for (let p = 0; p < raster.data.length; p += 4) {
+    if (raster.data[p] !== 255) raster.data.set([32, 32, 32], p);
+  }
+  for (let x = 55; x < 393; x++) raster.data.set([32, 32, 32], (215 * raster.width + x) * 4);
+  const result = check(raster, words, claim);
+  assert.deepEqual(result.rows.map(r => r.status), ['match', 'match', 'match']);
+  const scaled = { rows: claim.rows.map(row => ({ ...row, value: row.value * 100 })) };
+  assert.ok(check(raster, words, scaled).rows.every(row => row.status === 'differs'));
 });
 
 test('reports swapped names, a missing mark, and a spurious row', () => {

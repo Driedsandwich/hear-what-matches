@@ -36,6 +36,13 @@ export function luminance([r, g, b]: Color): number {
   return 0.299 * r + 0.587 * g + 0.114 * b;
 }
 
+export function luminanceAt(data: Uint8ClampedArray, offset: number): number {
+  const alpha = data[offset + 3] / 255;
+  return 0.299 * (255 + alpha * (data[offset] - 255)) +
+    0.587 * (255 + alpha * (data[offset + 1] - 255)) +
+    0.114 * (255 + alpha * (data[offset + 2] - 255));
+}
+
 export function distance(a: Color, b: Color): number {
   return Math.max(Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1]), Math.abs(a[2] - b[2]));
 }
@@ -84,17 +91,14 @@ export function backgroundColor(raster: Raster): Color {
 
 export function findFrame(raster: Raster): Frame | null {
   if (!validRaster(raster)) return null;
-  const { width, height } = raster;
+  const { width, height, data } = raster;
   const background = backgroundColor(raster);
   const bg = luminance(background);
   const light = bg >= 128;
   const ink = new Uint8Array(width * height);
-  for (let y = 0; y < height; y++) {
-    for (let x = 0; x < width; x++) {
-      const c = colorAt(raster, x, y);
-      const delta = luminance(c) - bg;
-      ink[y * width + x] = Math.max(0, light ? -delta : delta);
-    }
+  for (let p = 0; p < ink.length; p++) {
+    const delta = luminanceAt(data, p * 4) - bg;
+    ink[p] = Math.max(0, light ? -delta : delta);
   }
   const hs = runs(width, height, ink, true);
   const vs = runs(width, height, ink, false);

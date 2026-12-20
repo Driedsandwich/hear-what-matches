@@ -19,8 +19,9 @@ interface SupportedFixture {
   in_scope: true;
   kind: string;
   title: string;
-  ticks: { value: number; px: number }[];
+  ticks: { value: number; px?: number }[];
   points: TruthPoint[];
+  percentDivisor?: 1 | 100;
 }
 
 interface UnsupportedFixture {
@@ -74,6 +75,8 @@ interface Evaluation {
   expectedUnsupported?: string;
   ocrMs: number;
   checkMs: number;
+  unevenCategories?: boolean;
+  alternatePercentMatches?: number;
   correct: (CheckedRow & { truePoint?: Point })[];
   corruption: Record<string, Counts>;
   falseMatches: FalseMatch[];
@@ -87,7 +90,7 @@ function replace(rows: ClaimRow[], index: number, row: ClaimRow): ClaimRow[] {
   return rows.map((original, i) => i === index ? row : original);
 }
 
-function* corruptions(rows: ClaimRow[], span: number): Generator<Trial> {
+function* corruptions(rows: ClaimRow[], span: number, percent = false): Generator<Trial> {
   const indices = rows.map((_, i) => i);
   for (const amount of [2, 3, 5, 10]) {
     for (const sign of [-1, 1]) {
@@ -105,6 +108,18 @@ function* corruptions(rows: ClaimRow[], span: number): Generator<Trial> {
   }
   const scaled = rows.map(r => ({ ...r, value: r.value * 10 }));
   yield { name: 'scale-10x', rows: scaled, changed: indices.filter(i => scaled[i].value !== rows[i].value) };
+  if (percent) {
+    for (const i of indices) for (const factor of [100, 0.01]) {
+      if (!rows[i].value || !rows.some((r, j) => j !== i && r.value !== 0)) continue;
+      yield {
+        name: factor === 100 ? 'mixed-percent-100x' : 'mixed-percent-1/100x',
+        rows: replace(rows, i, { ...rows[i], value: rows[i].value * factor }), changed: [i],
+      };
+    }
+  } else {
+    const hundredfold = rows.map(r => ({ ...r, value: r.value * 100 }));
+    yield { name: 'scale-100x', rows: hundredfold, changed: indices.filter(i => hundredfold[i].value !== rows[i].value) };
+  }
   for (const step of [-1, 1]) {
     const rotated = indices.map(i => rows[(i + rows.length + step) % rows.length]);
     const shiftedValues = rows.map((r, i) => ({ ...r, value: rotated[i].value }));
@@ -120,7 +135,7 @@ export async function scoreFixtures(split: Split = 'all') {
   const dir = new URL('../fixtures/charts/', import.meta.url);
   const fixtures: Fixture[] = JSON.parse(await readFile(new URL('truth.json', dir), 'utf8'));
   const { charts, ...metadata } = await score(dir, fixtures.filter(fixture =>
-    split === 'all' || split === fixtureSplit(fixture)));
+    split === 'all' || split === fixtureSplit(fixture)).map(withV2Reference));
   return {
     ...metadata, charts,
     summary: Object.fromEntries((['odd', 'even', 'all'] as const).map(parity =>
@@ -130,7 +145,8 @@ export async function scoreFixtures(split: Split = 'all') {
 
 export async function scoreExternal(split: ExternalSplit, dir = new URL('../fixtures/external/', import.meta.url)) {
   const fixtures: ExternalFixture[] = JSON.parse(await readFile(new URL('truth.json', dir), 'utf8'));
-  const selected = fixtures.filter(fixture => fixture.split === split);
+  const selected = fixtures.filter(fixture => fixture.split === split)
+    .map(fixture => split === 'hidden' ? fixture : withV2Reference(fixture));
   if (!selected.length) throw new Error(`Empty external split: ${split}`);
   const { charts, ...metadata } = await score(dir, selected);
   const groups = [...new Set(selected.map(f => f.tool))].map(tool =>
@@ -139,6 +155,20 @@ export async function scoreExternal(split: ExternalSplit, dir = new URL('../fixt
     ...metadata, split, summary: Object.fromEntries([...groups, ['all', summarize(charts)]]),
     ...(split === 'dev' ? { charts } : {}),
   };
+}
+
+// Scoring-only metadata transcribed from the displayed axes. The two charts
+// reclassified by the v2 protocol had no rows in the original truth file.
+type AddedReference = Omit<SupportedFixture, 'id' | 'file'>;
+const v2References: Record<string, AddedReference | { percentDivisor: 1 | 100 }> = JSON.parse(
+  await readFile(new URL('./v2-references.json', import.meta.url), 'utf8'),
+);
+
+function withV2Reference(fixture: ExternalFixture): ExternalFixture;
+function withV2Reference(fixture: Fixture): Fixture;
+function withV2Reference(fixture: Fixture): Fixture {
+  const reference = v2References[fixture.id];
+  return reference ? { ...fixture, ...reference } : fixture;
 }
 
 function fixtureSplit(fixture: Fixture): 'odd' | 'even' {
@@ -173,6 +203,8 @@ async function score(dir: URL, fixtures: (Fixture | ExternalFixture)[]) {
         correct: [], corruption: {}, falseMatches: [],
         deletion: { trials: 0, passed: 0, failures: [] }, addition: null,
       };
+      const uneven = initial.axes?.unevenCategories;
+      if (uneven !== undefined) entry.unevenCategories = uneven;
       charts.push(entry);
       if (!fixture.in_scope) {
         entry.expectedUnsupported = fixture.why;
@@ -187,21 +219,37 @@ async function score(dir: URL, fixtures: (Fixture | ExternalFixture)[]) {
       });
 
       const compare = prepareCheck(raster, words);
+      const percent = fixture.percentDivisor !== undefined;
+      const alternateFactor = fixture.percentDivisor === 100 ? 0.01 : 100;
+      if (percent) {
+        const alternate = rows.map(r => ({ ...r, value: r.value * alternateFactor }));
+        entry.alternatePercentMatches = compare({ ...claim, rows: alternate }).rows.filter(r => r.status === 'match').length;
+      }
       const values = fixture.ticks.map(tick => tick.value);
+      const span = Math.max(...values) - Math.min(...values);
       // Readers list horizontal bars top to bottom or bottom to top, so both orders are attacked.
       const orders = fixture.kind === 'hbar' ? [['', rows], ['bottom-up ', [...rows].reverse()]] as const : [['', rows]] as const;
-      for (const [prefix, base] of orders) {
-        if (prefix) {
+      const bases = orders.flatMap(([prefix, base]) => [
+        { prefix, base, reference: rows, span },
+        ...(percent ? [{
+          prefix: `alternate-percent ${prefix}`,
+          base: base.map(r => ({ ...r, value: r.value * alternateFactor })),
+          reference: rows.map(r => ({ ...r, value: r.value * alternateFactor })),
+          span: span * alternateFactor,
+        }] : []),
+      ]);
+      for (const { prefix, base, reference, span } of bases) {
+        if (prefix === 'bottom-up ') {
           const plain = compare({ ...claim, rows: base });
           entry.bottomUpMatches = plain.rows.filter((r, i) => r.status === 'match' && r.index === i).length;
         }
-        for (const trial of corruptions(base, Math.max(...values) - Math.min(...values))) {
+        for (const trial of corruptions(base, span, percent)) {
           const result = compare({ ...claim, rows: trial.rows });
           const counts = entry.corruption[prefix + trial.name] ??= { untrue: 0, falseMatches: 0, stillTrue: 0, stillTrueAccepted: 0, valueDifferences: 0 };
           for (const i of trial.changed) {
             const { label, value } = trial.rows[i];
             const accepted = result.rows[i].status === 'match';
-            if (rows.some(r => r.label === label && r.value === value)) {
+            if (reference.some(r => r.label === label && r.value === value)) {
               counts.stillTrue++;
               if (accepted) counts.stillTrueAccepted++;
               continue;
@@ -298,6 +346,7 @@ function summarize(charts: Evaluation[]) {
     E: {
       ocrMs: timeStats(charts.map(c => c.ocrMs)),
       checkMs: timeStats(charts.map(c => c.checkMs)),
+      totalMs: timeStats(charts.map(c => c.ocrMs + c.checkMs)),
     },
   };
 }

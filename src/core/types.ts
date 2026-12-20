@@ -16,6 +16,8 @@ export interface Word extends Box {
   conf: number;
   /** Reading refined in an independently located tick cell. */
   registered?: boolean;
+  /** Independent readings of the same glyphs, before looking at a claim. */
+  alternatives?: string[];
   /** A second OCR reading constrained to numeric glyphs. */
   numericText?: string;
   numericConfidence?: number;
@@ -47,6 +49,7 @@ export interface Tick {
 export interface Category {
   pixel: number;
   label: string | null;
+  labelAlternatives?: string[];
   /** Half-width of the category position estimate in pixels. */
   uncertainty?: number;
 }
@@ -59,6 +62,8 @@ export interface Axes {
     a: number;
     b: number;
     ticks: Tick[];
+    /** Tick text explicitly uses percent signs. Values are fractions. */
+    percent?: boolean;
     /** Half-width of the value-axis calibration estimate, in pixels. */
     uncertainty?: number;
     excludedTicks?: (Tick & { reason: 'off-axis' | 'low-confidence-ocr' })[];
@@ -66,6 +71,8 @@ export interface Axes {
   categories: Category[];
   /** Shared origin of the bars, in the value-axis pixel coordinate. */
   baseline: number | null;
+  /** Use the measured category positions when assigning timing in sonification. */
+  unevenCategories?: boolean;
   /** Text exclusion boxes for an axis inferred without a registered frame. */
   textMasks?: Box[];
 }
@@ -82,6 +89,7 @@ export type RefusalReason =
   | 'no-category-ticks'
   | 'uncertain-calibration'
   | 'uncertain-marks'
+  | 'clipped-mark'
   | 'category-count-mismatch';
 
 export interface Refusal {
@@ -93,7 +101,7 @@ export interface Mark {
   category: Category;
   point: Point | null;
   value: number | null;
-  reason?: 'ambiguous-mark' | 'mark-not-visible' | 'uncertain-mark';
+  reason?: 'ambiguous-mark' | 'mark-not-visible' | 'uncertain-mark' | 'clipped-mark';
   uncertainty?: number;
 }
 
@@ -107,6 +115,7 @@ export interface CheckedRow {
     | 'unknown-label'
     | 'ambiguous-label'
     | 'invalid-value'
+    | 'mixed-percent-units'
     | 'ambiguous-mark'
     | 'mark-not-visible'
     | 'uncertain-mark'

@@ -1,0 +1,38 @@
+{
+  "chartjs-vbar-04": { "percentDivisor": 1 },
+  "echarts-hbar-04": { "percentDivisor": 1 },
+  "plotly-hbar-02": { "percentDivisor": 1 },
+  "plotly-line-04": { "percentDivisor": 1 },
+  "vega-hbar-01": { "percentDivisor": 1 },
+  "vega-line-04": { "percentDivisor": 1 },
+  "calc-l02": { "percentDivisor": 100 },
+  "gnuplot-h04": { "percentDivisor": 100 },
+  "plot-v02": { "percentDivisor": 100 },
+  "recharts-v04": { "percentDivisor": 100 },
+  "gnuplot-r03": {
+    "in_scope": true,
+    "kind": "vbar",
+    "title": "Sand collected by tray",
+    "ticks": [{ "value": 0 }, { "value": 5 }, { "value": 15 }, { "value": 35 }, { "value": 60 }],
+    "points": [
+      { "label": "A", "value": 12 },
+      { "label": "B", "value": 24 },
+      { "label": "C", "value": 48 },
+      { "label": "D", "value": 29 },
+      { "label": "E", "value": 40 }
+    ]
+  },
+  "recharts-r03": {
+    "in_scope": true,
+    "kind": "line",
+    "title": "Wetland area in survey years",
+    "ticks": [{ "value": 0 }, { "value": 10 }, { "value": 20 }, { "value": 30 }, { "value": 40 }, { "value": 50 }],
+    "points": [
+      { "label": "2000", "value": 25 },
+      { "label": "2002", "value": 30 },
+      { "label": "2009", "value": 15 },
+      { "label": "2012", "value": 20 },
+      { "label": "2022", "value": 40 }
+    ]
+  }
+}

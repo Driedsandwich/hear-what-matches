@@ -19,28 +19,51 @@ export interface Geometry {
   yGuides: Guide[];
 }
 
+function sameShade(rgb: Uint8Array, at: number, r: number, g: number, b: number): boolean {
+  return Math.abs(rgb[at] - r) <= 12 && Math.abs(rgb[at + 1] - g) <= 12 && Math.abs(rgb[at + 2] - b) <= 12;
+}
+
 function guides(width: number, height: number, rgb: Uint8Array, background: Color, alongX: boolean): Guide[] {
   const length = alongX ? width : height;
   const count = alongX ? height : width;
+  const probe = Math.max(3, Math.round(count * 0.006));
+  const stride = alongX ? 3 : width * 3;
+  const across = alongX ? width * 3 : 3;
+  const offset = across * probe;
   const lines: Guide[] = [];
   for (let cross = 0; cross < count; cross++) {
-    const bins = new Map<number, { start: number; end: number; hits: number; color: Color }>();
-    for (let i = 0; i < length; i++) {
-      const p = (alongX ? cross * width + i : i * width + cross) * 3;
+    const bins = new Map<number, {
+      start: number; end: number; hits: number; isolated: number; isolatedStart: number; isolatedEnd: number; color: Color;
+    }>();
+    for (let i = 0, p = cross * across; i < length; i++, p += stride) {
       const r = rgb[p];
       const g = rgb[p + 1];
       const b = rgb[p + 2];
       if (Math.max(r, g, b) - Math.min(r, g, b) > 32 ||
           Math.max(Math.abs(r - background[0]), Math.abs(g - background[1]), Math.abs(b - background[2])) < 7) continue;
       const key = Math.round(r / 8) * 1089 + Math.round(g / 8) * 33 + Math.round(b / 8);
+      // A guide is a long, thin stroke. Pixels in a filled bar aren't evidence
+      // for a guide even if many bars happen to share the same color.
+      const isolated = Number(!(cross >= probe && sameShade(rgb, p - offset, r, g, b)) &&
+        !(cross + probe < count && sameShade(rgb, p + offset, r, g, b)));
       const bin = bins.get(key);
       if (bin) {
         bin.end = i;
         bin.hits++;
-      } else bins.set(key, { start: i, end: i, hits: 1, color: [r, g, b] });
+        bin.isolated += isolated;
+        if (isolated) {
+          bin.isolatedStart = Math.min(bin.isolatedStart, i);
+          bin.isolatedEnd = i;
+        }
+      } else bins.set(key, {
+        start: i, end: i, hits: 1, isolated, isolatedStart: isolated ? i : Infinity,
+        isolatedEnd: isolated ? i : -Infinity, color: [r, g, b],
+      });
     }
-    const wins = [...bins.values()].filter(b => b.end - b.start >= length * 0.46 && b.hits >= length * 0.31)
-      .sort((a, b) => b.hits - a.hits);
+    const wins = [...bins.values()].filter(b => b.end - b.start >= length * 0.46 &&
+        (b.hits >= length * 0.31 || b.isolated >= length * 0.24) &&
+        b.isolated >= length * 0.065 && b.isolatedEnd - b.isolatedStart >= length * 0.43)
+      .sort((a, b) => b.isolated - a.isolated || b.hits - a.hits);
     if (!wins.length) continue;
     const { start, end, color } = wins[0];
     lines.push({ pixel: cross, from: cross, to: cross, start, end, color });
@@ -48,7 +71,7 @@ function guides(width: number, height: number, rgb: Uint8Array, background: Colo
   const merged: Guide[] = [];
   for (const line of lines) {
     const prev = merged.at(-1);
-    if (prev && line.from === prev.to + 1 &&
+    if (prev && line.from === prev.to + 1 && distance(line.color, prev.color) <= 28 &&
         Math.abs(line.start - prev.start) < length * 0.08 && Math.abs(line.end - prev.end) < length * 0.08) {
       if (distance(line.color, background) > distance(prev.color, background)) prev.color = line.color;
       prev.to = line.to;
@@ -61,31 +84,38 @@ function guides(width: number, height: number, rgb: Uint8Array, background: Colo
 }
 
 export function geometry(raster: Raster, words: Box[]): Geometry {
-  const { width, height } = raster;
+  const { width, height, data } = raster;
   const background = backgroundColor(raster);
   const rgb = new Uint8Array(width * height * 3);
   const mask = new Uint8Array(width * height);
-  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
-    const color = colorAt(raster, x, y);
-    const p = y * width + x;
-    rgb.set(color, p * 3);
-    const delta = distance(color, background);
-    const spread = Math.max(...color) - Math.min(...color);
+  for (let p = 0, i = 0, j = 0; p < mask.length; p++, i += 4, j += 3) {
+    const alpha = data[i + 3] / 255;
+    const r = 255 + alpha * (data[i] - 255);
+    const g = 255 + alpha * (data[i + 1] - 255);
+    const b = 255 + alpha * (data[i + 2] - 255);
+    rgb[j] = r;
+    rgb[j + 1] = g;
+    rgb[j + 2] = b;
+    const delta = Math.max(Math.abs(r - background[0]), Math.abs(g - background[1]), Math.abs(b - background[2]));
+    const spread = Math.max(r, g, b) - Math.min(r, g, b);
     if (delta >= 23 && spread >= 27) mask[p] = 2;
     else if (delta >= 43) mask[p] = 1;
   }
   const yGuides = guides(width, height, rgb, background, true);
   const xGuides = guides(width, height, rgb, background, false);
   for (const [axis, found] of [[true, yGuides], [false, xGuides]] as const) {
-    for (const guide of found) {
+    for (const [index, guide] of found.entries()) {
+      const adjacent = [found[index - 1], found[index + 1]].filter(g => g &&
+        Math.max(g.from, guide.from) - Math.min(g.to, guide.to) === 1 &&
+        Math.min(g.end, guide.end) - Math.max(g.start, guide.start) >= (guide.end - guide.start) * 0.75);
       for (let cross = guide.from; cross <= guide.to; cross++) {
         for (let n = guide.start; n <= guide.end; n++) {
           const p = axis ? cross * width + n : n * width + cross;
           if (mask[p] !== 1) continue;
           const i = p * 3;
           const sample: Color = [rgb[i], rgb[i + 1], rgb[i + 2]];
-          if (distance(sample, guide.color) <= 22 || (mask[p] === 1 && guide.from === guide.to &&
-              distance(sample, guide.color) <= 60)) mask[p] = 0;
+          if (distance(sample, guide.color) <= 22 ||
+              adjacent.some(g => n >= g.start && n <= g.end && distance(sample, g.color) <= 22)) mask[p] = 0;
         }
       }
     }
@@ -119,7 +149,8 @@ export function geometry(raster: Raster, words: Box[]): Geometry {
         const next = q + dy * width + dx;
         if (x + dx < 0 || x + dx >= width || mask[next] !== mode) continue;
         if (Math.max(Math.abs(rgb[3 * q] - rgb[3 * next]),
-          Math.abs(rgb[3 * q + 1] - rgb[3 * next + 1]), Math.abs(rgb[3 * q + 2] - rgb[3 * next + 2])) > 65) continue;
+          Math.abs(rgb[3 * q + 1] - rgb[3 * next + 1]), Math.abs(rgb[3 * q + 2] - rgb[3 * next + 2])) >
+            (mode === 1 ? 115 : 65)) continue;
         mask[next] = 0;
         pixels.push(next);
       }

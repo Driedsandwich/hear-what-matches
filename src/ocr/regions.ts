@@ -1,4 +1,4 @@
-import { backgroundColor, colorAt, luminance, median } from '../core/raster.js';
+import { backgroundColor, luminance, luminanceAt, median } from '../core/raster.js';
 import type { Box, Raster } from '../core/types.js';
 
 interface Glyph extends Box {
@@ -11,9 +11,8 @@ export function textRegions(raster: Raster): Box[] {
   const size = Math.min(width, height);
   const background = luminance(backgroundColor(raster));
   const mask = new Uint8Array(width * height);
-  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
-    const color = colorAt(raster, x, y);
-    if (Math.abs(luminance(color) - background) >= 52) mask[y * width + x] = 1;
+  for (let p = 0; p < mask.length; p++) {
+    if (Math.abs(luminanceAt(raster.data, p * 4) - background) >= 52) mask[p] = 1;
   }
   const glyphs: Glyph[] = [];
   for (let i = 0; i < mask.length; i++) {

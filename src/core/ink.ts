@@ -9,9 +9,12 @@ export interface Component extends Box {
 export interface PlotInk {
   components: Component[];
   width: number;
+  height: number;
+  frame?: Frame;
 }
 
-export function plotInk(raster: Raster, { plot, background, light }: Frame): PlotInk {
+export function plotInk(raster: Raster, frame: Frame): PlotInk {
+  const { plot, background, light } = frame;
   const { width, height } = raster;
   const mask = new Uint8Array(width * height);
   const rgb = new Uint8Array(mask.length * 3);
@@ -72,7 +75,7 @@ export function plotInk(raster: Raster, { plot, background, light }: Frame): Plo
     }
     if (queue.length >= 4) components.push(component);
   }
-  return { components, width };
+  return { components, width, height, frame };
 }
 
 export function rectangular(component: Component, plot: Box): boolean {

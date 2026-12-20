@@ -1,6 +1,6 @@
 import Tesseract from 'tesseract.js';
 import type { Worker } from 'tesseract.js';
-import { backgroundColor, colorAt, luminance } from '../core/raster.js';
+import { backgroundColor, luminance, luminanceAt } from '../core/raster.js';
 import type { Box, Raster, Word } from '../core/types.js';
 import { bitmap, imageInput } from './bitmap.js';
 import { parseTick } from '../core/text.js';
@@ -46,7 +46,7 @@ async function readAtlas(worker: Worker, raster: Raster, boxes: Box[], numeric =
       const fx = sx - left;
       const fy = sy - top;
       const sample = (x: number, y: number) => x < box.x0 || x >= box.x1 || y < box.y0 || y >= box.y1
-        ? bg : luminance(colorAt(raster, x, y));
+        ? bg : luminanceAt(raster.data, (y * raster.width + x) * 4);
       const original = (1 - fy) * ((1 - fx) * sample(left, top) + fx * sample(left + 1, top)) +
         fy * ((1 - fx) * sample(left, top + 1) + fx * sample(left + 1, top + 1));
       const ink = (bg - original) * (light ? 1 : -1);
