@@ -1,0 +1,3654 @@
+[
+ {
+  "id": "chartjs-hbar-01",
+  "raw": "TITLE | Water stored by district <0x0A> Water stored by district | Water stored by district <0x0A> Old Station | 32002 <0x0A> South Ridge | 12707 <0x0A> Green Valley | 40902 <0x0A> North Basin | 23907",
+  "title": "Water stored by district",
+  "rows": [
+   {
+    "label": "Old Station",
+    "value": 32002.0
+   },
+   {
+    "label": "South Ridge",
+    "value": 12707.0
+   },
+   {
+    "label": "Green Valley",
+    "value": 40902.0
+   },
+   {
+    "label": "North Basin",
+    "value": 23907.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Water stored by district | Water stored by district",
+  "seconds": 3.26
+ },
+ {
+  "id": "chartjs-hbar-02",
+  "raw": "TITLE | Drama festival audiences <0x0A> School Auditorium | Drama festival audiences <0x0A> School Auditorium | 62 <0x0A> Civic Arts Centre | 120 <0x0A> Lakeside Theatre | 29",
+  "title": "Drama festival audiences",
+  "rows": [
+   {
+    "label": "School Auditorium",
+    "value": 62.0
+   },
+   {
+    "label": "Civic Arts Centre",
+    "value": 120.0
+   },
+   {
+    "label": "Lakeside Theatre",
+    "value": 29.0
+   }
+  ],
+  "unparsed": [],
+  "header": "School Auditorium | Drama festival audiences",
+  "seconds": 2.76
+ },
+ {
+  "id": "chartjs-hbar-03",
+  "raw": "TITLE | Balance changes for clubs <0x0A>  | Balance changes for clubs <0x0A> Film | 14 <0x0A> Debate | -21 <0x0A> History | 62 <0x0A> Robotics | -48 <0x0A> Music | 35",
+  "title": "Balance changes for clubs",
+  "rows": [
+   {
+    "label": "Film",
+    "value": 14.0
+   },
+   {
+    "label": "Debate",
+    "value": -21.0
+   },
+   {
+    "label": "History",
+    "value": 62.0
+   },
+   {
+    "label": "Robotics",
+    "value": -48.0
+   },
+   {
+    "label": "Music",
+    "value": 35.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Balance changes for clubs",
+  "seconds": 2.77
+ },
+ {
+  "id": "chartjs-hbar-04",
+  "raw": "TITLE | Mean shoot length by tray<0x0A>  | Mean shoot length by tray<0x0A>106 | 3.70<0x0A>105 | 8.50<0x0A>104 | 5.10<0x0A>103 | 6.75<0x0A>102 | 4.25<0x0A>101 | 2.50",
+  "title": "Mean shoot length by tray",
+  "rows": [
+   {
+    "label": "106",
+    "value": 3.7
+   },
+   {
+    "label": "105",
+    "value": 8.5
+   },
+   {
+    "label": "104",
+    "value": 5.1
+   },
+   {
+    "label": "103",
+    "value": 6.75
+   },
+   {
+    "label": "102",
+    "value": 4.25
+   },
+   {
+    "label": "101",
+    "value": 2.5
+   }
+  ],
+  "unparsed": [],
+  "header": "| Mean shoot length by tray",
+  "seconds": 4.38
+ },
+ {
+  "id": "chartjs-line-01",
+  "raw": "TITLE | Height of water in a beaker <0x0A>  | Height of water in a beaker <0x0A> 1 | 2 <0x0A> 2 | 3.70 <0x0A> 3 | 3 <0x0A> 4 | 5.40 <0x0A> 5 | 5.80 <0x0A> 6 | 7.50 <0x0A> 7 | 9",
+  "title": "Height of water in a beaker",
+  "rows": [
+   {
+    "label": "1",
+    "value": 2.0
+   },
+   {
+    "label": "2",
+    "value": 3.7
+   },
+   {
+    "label": "3",
+    "value": 3.0
+   },
+   {
+    "label": "4",
+    "value": 5.4
+   },
+   {
+    "label": "5",
+    "value": 5.8
+   },
+   {
+    "label": "6",
+    "value": 7.5
+   },
+   {
+    "label": "7",
+    "value": 9.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Height of water in a beaker",
+  "seconds": 4.61
+ },
+ {
+  "id": "chartjs-line-02",
+  "raw": "TITLE | After-school attendance <0x0A> After-school attendance | After-school attendance <0x0A> Sep | 22 <0x0A> Oct | 35 <0x0A> Nov | 30 <0x0A> Dec | 47 <0x0A> Jan | 39 <0x0A> Feb | 50 <0x0A> Mar | 44 <0x0A> Apr | 59",
+  "title": "After-school attendance",
+  "rows": [
+   {
+    "label": "Sep",
+    "value": 22.0
+   },
+   {
+    "label": "Oct",
+    "value": 35.0
+   },
+   {
+    "label": "Nov",
+    "value": 30.0
+   },
+   {
+    "label": "Dec",
+    "value": 47.0
+   },
+   {
+    "label": "Jan",
+    "value": 39.0
+   },
+   {
+    "label": "Feb",
+    "value": 50.0
+   },
+   {
+    "label": "Mar",
+    "value": 44.0
+   },
+   {
+    "label": "Apr",
+    "value": 59.0
+   }
+  ],
+  "unparsed": [],
+  "header": "After-school attendance | After-school attendance",
+  "seconds": 4.27
+ },
+ {
+  "id": "chartjs-line-03",
+  "raw": "TITLE | Solar panel output at noon <0x0A>  | Solar panel output at noon <0x0A> Mon | 104 <0x0A> Tue | 124 <0x0A> Wed | 73 <0x0A> Thu | 179 <0x0A> Fri | 149 <0x0A> Sat | 194 <0x0A> Sun | 129",
+  "title": "Solar panel output at noon",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 104.0
+   },
+   {
+    "label": "Tue",
+    "value": 124.0
+   },
+   {
+    "label": "Wed",
+    "value": 73.0
+   },
+   {
+    "label": "Thu",
+    "value": 179.0
+   },
+   {
+    "label": "Fri",
+    "value": 149.0
+   },
+   {
+    "label": "Sat",
+    "value": 194.0
+   },
+   {
+    "label": "Sun",
+    "value": 129.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Solar panel output at noon",
+  "seconds": 3.83
+ },
+ {
+  "id": "chartjs-line-04",
+  "raw": "TITLE | Temperature during a cold spell<0x0A>Temperature during a cold spell | Season of night<0x0A>Dawn | -4<0x0A>Morning | 0.9<0x0A>Noon | 2.9<0x0A>Evening | 0.9<0x0A>Night | 1.9",
+  "title": "Temperature during a cold spell",
+  "rows": [
+   {
+    "label": "Dawn",
+    "value": -4.0
+   },
+   {
+    "label": "Morning",
+    "value": 0.9
+   },
+   {
+    "label": "Noon",
+    "value": 2.9
+   },
+   {
+    "label": "Evening",
+    "value": 0.9
+   },
+   {
+    "label": "Night",
+    "value": 1.9
+   }
+  ],
+  "unparsed": [],
+  "header": "Temperature during a cold spell | Season of night",
+  "seconds": 3.26
+ },
+ {
+  "id": "chartjs-reject-01",
+  "raw": "TITLE |  <0x0A> Field survey: Pond A | Morning | Afternoon <0x0A> A | 5 | 10 <0x0A> B | 12 | 26 <0x0A> C | 30 | 15 <0x0A> D | 21 | 6 <0x0A> E | 37 | 16",
+  "title": "",
+  "rows": [],
+  "unparsed": [
+   "A | 5 | 10",
+   "B | 12 | 26",
+   "C | 30 | 15",
+   "D | 21 | 6",
+   "E | 37 | 16"
+  ],
+  "header": "Field survey: Pond A | Morning | Afternoon",
+  "seconds": 3.68
+ },
+ {
+  "id": "chartjs-reject-02",
+  "raw": "TITLE |  <0x0A> Field survey: Pond B | A | B | C | D | E <0x0A> Field survey: Pond B | 13 | 13 | 13 | 1 | 0 <0x0A> Field survey: Pond B | 13 | 13 | 13 | 0 | 0",
+  "title": "",
+  "rows": [],
+  "unparsed": [
+   "Field survey: Pond B | 13 | 13 | 13 | 1 | 0",
+   "Field survey: Pond B | 13 | 13 | 13 | 0 | 0"
+  ],
+  "header": "Field survey: Pond B | A | B | C | D | E",
+  "seconds": 3.75
+ },
+ {
+  "id": "chartjs-reject-03",
+  "raw": "TITLE | Field survey: Pond C <0x0A> A | 3.4 <0x0A> B | 10.2 <0x0A> C | 24.4 <0x0A> D | 20.1 <0x0A> E | 38.8",
+  "title": "Field survey: Pond C",
+  "rows": [
+   {
+    "label": "B",
+    "value": 10.2
+   },
+   {
+    "label": "C",
+    "value": 24.4
+   },
+   {
+    "label": "D",
+    "value": 20.1
+   },
+   {
+    "label": "E",
+    "value": 38.8
+   }
+  ],
+  "unparsed": [],
+  "header": "A | 3.4",
+  "seconds": 2.9
+ },
+ {
+  "id": "chartjs-reject-04",
+  "raw": "TITLE | Field survey: Pond D <0x0A> A |  <0x0A> B | 3.3 <0x0A> C | 3.9 <0x0A> D | 1.2 <0x0A> E | 20.8",
+  "title": "Field survey: Pond D",
+  "rows": [
+   {
+    "label": "B",
+    "value": 3.3
+   },
+   {
+    "label": "C",
+    "value": 3.9
+   },
+   {
+    "label": "D",
+    "value": 1.2
+   },
+   {
+    "label": "E",
+    "value": 20.8
+   }
+  ],
+  "unparsed": [],
+  "header": "A |",
+  "seconds": 2.83
+ },
+ {
+  "id": "chartjs-vbar-01",
+  "raw": "TITLE | Classroom Basil seedlings <0x0A>  | Classroom Basil seedlings<0x0A>Red pot | 14 <0x0A> Blue pot | 25 <0x0A> Green pot | 7 <0x0A> Clay pot | 33",
+  "title": "Classroom Basil seedlings",
+  "rows": [
+   {
+    "label": "Red pot",
+    "value": 14.0
+   },
+   {
+    "label": "Blue pot",
+    "value": 25.0
+   },
+   {
+    "label": "Green pot",
+    "value": 7.0
+   },
+   {
+    "label": "Clay pot",
+    "value": 33.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Classroom Basil seedlings",
+  "seconds": 2.59
+ },
+ {
+  "id": "chartjs-vbar-02",
+  "raw": "TITLE | Weekly library loans <0x0A>  | Weekly library loans <0x0A> Mon | 32 <0x0A> Tue | 47 <0x0A> Wed | 26 <0x0A> Thu | 51 <0x0A> Fri | 63 <0x0A> Sat | 38",
+  "title": "Weekly library loans",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 32.0
+   },
+   {
+    "label": "Tue",
+    "value": 47.0
+   },
+   {
+    "label": "Wed",
+    "value": 26.0
+   },
+   {
+    "label": "Thu",
+    "value": 51.0
+   },
+   {
+    "label": "Fri",
+    "value": 63.0
+   },
+   {
+    "label": "Sat",
+    "value": 38.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Weekly library loans",
+  "seconds": 3.09
+ },
+ {
+  "id": "chartjs-vbar-03",
+  "raw": "TITLE | Change in air temperature at noon <0x0A>  | Change in air temperature at noon <0x0A> North | 0 <0x0A> East | 4.1 <0x0A> South | 1.8 <0x0A> West | 0 <0x0A> Hill | 6.1",
+  "title": "Change in air temperature at noon",
+  "rows": [
+   {
+    "label": "North",
+    "value": 0.0
+   },
+   {
+    "label": "East",
+    "value": 4.1
+   },
+   {
+    "label": "South",
+    "value": 1.8
+   },
+   {
+    "label": "West",
+    "value": 0.0
+   },
+   {
+    "label": "Hill",
+    "value": 6.1
+   }
+  ],
+  "unparsed": [],
+  "header": "| Change in air temperature at noon",
+  "seconds": 3.51
+ },
+ {
+  "id": "chartjs-vbar-04",
+  "raw": "TITLE | Fraction of seeds germinated <0x0A> Pea | 78% <0x0A> Bean | 62% <0x0A> Lentil | 91% <0x0A> Radish | 55% <0x0A> Oat | 72%",
+  "title": "Fraction of seeds germinated",
+  "rows": [
+   {
+    "label": "Bean",
+    "value": 0.62
+   },
+   {
+    "label": "Lentil",
+    "value": 0.91
+   },
+   {
+    "label": "Radish",
+    "value": 0.55
+   },
+   {
+    "label": "Oat",
+    "value": 0.72
+   }
+  ],
+  "unparsed": [],
+  "header": "Pea | 78%",
+  "seconds": 3.11
+ },
+ {
+  "id": "echarts-hbar-01",
+  "raw": "TITLE |  <0x0A>  | cm <0x0A> High | 0.0 <0x0A> Medium | 0.0 <0x0A> Low | 0.0 <0x0A> Zero | 0.1",
+  "title": "",
+  "rows": [
+   {
+    "label": "High",
+    "value": 0.0
+   },
+   {
+    "label": "Medium",
+    "value": 0.0
+   },
+   {
+    "label": "Low",
+    "value": 0.0
+   },
+   {
+    "label": "Zero",
+    "value": 0.1
+   }
+  ],
+  "unparsed": [],
+  "header": "| cm",
+  "seconds": 2.58
+ },
+ {
+  "id": "echarts-hbar-02",
+  "raw": "TITLE | Energy from a school wind turbine <0x0A>  | kWh <0x0A> May | 164 <0x0A> Apr | 270 <0x0A> Mar | 279 <0x0A> Feb | 380 <0x0A> Jan | 309",
+  "title": "Energy from a school wind turbine",
+  "rows": [
+   {
+    "label": "May",
+    "value": 164.0
+   },
+   {
+    "label": "Apr",
+    "value": 270.0
+   },
+   {
+    "label": "Mar",
+    "value": 279.0
+   },
+   {
+    "label": "Feb",
+    "value": 380.0
+   },
+   {
+    "label": "Jan",
+    "value": 309.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| kWh",
+  "seconds": 3.06
+ },
+ {
+  "id": "echarts-hbar-03",
+  "raw": "TITLE | Museum visits by school group<0x0A>  | Visitors<0x0A>Upper Primary | 67<0x0A>Middle School | 90<0x0A>Upper Primary | 67",
+  "title": "Museum visits by school group",
+  "rows": [
+   {
+    "label": "Upper Primary",
+    "value": 67.0
+   },
+   {
+    "label": "Middle School",
+    "value": 90.0
+   },
+   {
+    "label": "Upper Primary",
+    "value": 67.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Visitors",
+  "seconds": 2.31
+ },
+ {
+  "id": "echarts-hbar-04",
+  "raw": "TITLE | Share of metals recovered <0x0A> Recovery |% <0x0A> Zinc | 66.3% <0x0A> Aluminium | 44.7% <0x0A> Tin | 70.9% <0x0A> Copper | 58.3% <0x0A> Iron | 86.4%",
+  "title": "Share of metals recovered",
+  "rows": [
+   {
+    "label": "Zinc",
+    "value": 0.6629999999999999
+   },
+   {
+    "label": "Aluminium",
+    "value": 0.447
+   },
+   {
+    "label": "Tin",
+    "value": 0.7090000000000001
+   },
+   {
+    "label": "Copper",
+    "value": 0.583
+   },
+   {
+    "label": "Iron",
+    "value": 0.8640000000000001
+   }
+  ],
+  "unparsed": [],
+  "header": "Recovery |%",
+  "seconds": 4.05
+ },
+ {
+  "id": "echarts-line-01",
+  "raw": "TITLE |  <0x0A>  | °C <0x0A> Cooling of a cup of tea | 86 <0x0A> 5 | 78 <0x0A> 10 | 69 <0x0A> 15 | 60 <0x0A> 20 | 57 <0x0A> 25 | 48 <0x0A> 30 | 44 <0x0A> 35 | 41 <0x0A> 40 | 38",
+  "title": "",
+  "rows": [
+   {
+    "label": "Cooling of a cup of tea",
+    "value": 86.0
+   },
+   {
+    "label": "5",
+    "value": 78.0
+   },
+   {
+    "label": "10",
+    "value": 69.0
+   },
+   {
+    "label": "15",
+    "value": 60.0
+   },
+   {
+    "label": "20",
+    "value": 57.0
+   },
+   {
+    "label": "25",
+    "value": 48.0
+   },
+   {
+    "label": "30",
+    "value": 44.0
+   },
+   {
+    "label": "35",
+    "value": 41.0
+   },
+   {
+    "label": "40",
+    "value": 38.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| °C",
+  "seconds": 4.62
+ },
+ {
+  "id": "echarts-line-02",
+  "raw": "TITLE | Grams <0x0A> A | B | C <0x0A> B | 1.23 | 0.0077 <0x0A> A | 0.90 | 0.0033 <0x0A> B | 0.55 | 0.0037 <0x0A> C | 0.42 | 0.0034 <0x0A> D | 0.10 | 0.0030 <0x0A> E | 0.23 | 0.0023 <0x0A> F | 0.10 | 0.0020",
+  "title": "Grams",
+  "rows": [],
+  "unparsed": [
+   "B | 1.23 | 0.0077",
+   "A | 0.90 | 0.0033",
+   "B | 0.55 | 0.0037",
+   "C | 0.42 | 0.0034",
+   "D | 0.10 | 0.0030",
+   "E | 0.23 | 0.0023",
+   "F | 0.10 | 0.0020"
+  ],
+  "header": "A | B | C",
+  "seconds": 6.1
+ },
+ {
+  "id": "echarts-line-03",
+  "raw": "TITLE | Dollars <0x0A>  | Dollars <0x0A> Mon | 400 <0x0A> Tue | 1119 <0x0A> Wed | 1920 <0x0A> Thu | 2420 <0x0A> Fri | 2900",
+  "title": "Dollars",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 400.0
+   },
+   {
+    "label": "Tue",
+    "value": 1119.0
+   },
+   {
+    "label": "Wed",
+    "value": 1920.0
+   },
+   {
+    "label": "Thu",
+    "value": 2420.0
+   },
+   {
+    "label": "Fri",
+    "value": 2900.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Dollars",
+  "seconds": 3.37
+ },
+ {
+  "id": "echarts-line-04",
+  "raw": "TITLE |  <0x0A>  | Metros<0x0A>metres <0x0A> 07:00 | 1.10 <0x0A> 09:00 | 2.50 <0x0A> 11:00 | 3.20 <0x0A> 13:00 | 2.90 <0x0A> 15:00 | 1.80 <0x0A> 17:00 | 0.90",
+  "title": "",
+  "rows": [
+   {
+    "label": "07:00",
+    "value": 1.1
+   },
+   {
+    "label": "09:00",
+    "value": 2.5
+   },
+   {
+    "label": "11:00",
+    "value": 3.2
+   },
+   {
+    "label": "13:00",
+    "value": 2.9
+   },
+   {
+    "label": "15:00",
+    "value": 1.8
+   },
+   {
+    "label": "17:00",
+    "value": 0.9
+   }
+  ],
+  "unparsed": [
+   "metres"
+  ],
+  "header": "| Metros",
+  "seconds": 5.09
+ },
+ {
+  "id": "echarts-reject-01",
+  "raw": "TITLE |  <0x0A> A |  <0x0A> E | 0 <0x0A> D | 0 <0x0A> C | 0 <0x0A> B | 0",
+  "title": "",
+  "rows": [
+   {
+    "label": "E",
+    "value": 0.0
+   },
+   {
+    "label": "D",
+    "value": 0.0
+   },
+   {
+    "label": "C",
+    "value": 0.0
+   },
+   {
+    "label": "B",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "A |",
+  "seconds": 2.2
+ },
+ {
+  "id": "echarts-reject-02",
+  "raw": "TITLE | Observations <0x0A> A | Morning | Afternoon <0x0A> A | 5 | 10 <0x0A> B | 12 | 26 <0x0A> C | 30 | 15 <0x0A> D | 21 | 6 <0x0A> E | 37 | 9",
+  "title": "Observations",
+  "rows": [],
+  "unparsed": [
+   "A | 5 | 10",
+   "B | 12 | 26",
+   "C | 30 | 15",
+   "D | 21 | 6",
+   "E | 37 | 9"
+  ],
+  "header": "A | Morning | Afternoon",
+  "seconds": 4.17
+ },
+ {
+  "id": "echarts-reject-03",
+  "raw": "TITLE |  <0x0A> Observations | Field survey: Pond C<0x0A>Observations <0x0A> A | 4 <0x0A> B | 11 <0x0A> C | 12 <0x0A> D | 11 <0x0A> E | 17",
+  "title": "",
+  "rows": [
+   {
+    "label": "A",
+    "value": 4.0
+   },
+   {
+    "label": "B",
+    "value": 11.0
+   },
+   {
+    "label": "C",
+    "value": 12.0
+   },
+   {
+    "label": "D",
+    "value": 11.0
+   },
+   {
+    "label": "E",
+    "value": 17.0
+   }
+  ],
+  "unparsed": [
+   "Observations"
+  ],
+  "header": "Observations | Field survey: Pond C",
+  "seconds": 2.88
+ },
+ {
+  "id": "echarts-reject-04",
+  "raw": "TITLE | Observations <0x0A> A | Morning | Afternoon <0x0A> A | 5 | 10 <0x0A> B | 12 | 24 <0x0A> C | 30 | 14 <0x0A> D | 21 | 6 <0x0A> E | 37 | 9",
+  "title": "Observations",
+  "rows": [],
+  "unparsed": [
+   "A | 5 | 10",
+   "B | 12 | 24",
+   "C | 30 | 14",
+   "D | 21 | 6",
+   "E | 37 | 9"
+  ],
+  "header": "A | Morning | Afternoon",
+  "seconds": 3.38
+ },
+ {
+  "id": "echarts-vbar-01",
+  "raw": "TITLE | Tadpoles counted in pond samples<0x0A>Tadpoles | Ladpoles<0x0A>Pond A | 28<0x0A>Pond B | 19.10<0x0A>Pond C | 34.00<0x0A>Pond D | 49.00<0x0A>Pond E | 40.90",
+  "title": "Tadpoles counted in pond samples",
+  "rows": [
+   {
+    "label": "Pond A",
+    "value": 28.0
+   },
+   {
+    "label": "Pond B",
+    "value": 19.1
+   },
+   {
+    "label": "Pond C",
+    "value": 34.0
+   },
+   {
+    "label": "Pond D",
+    "value": 49.0
+   },
+   {
+    "label": "Pond E",
+    "value": 40.9
+   }
+  ],
+  "unparsed": [],
+  "header": "Tadpoles | Ladpoles",
+  "seconds": 3.89
+ },
+ {
+  "id": "echarts-vbar-02",
+  "raw": "TITLE | Grams <0x0A>  | Plant mass after four weeks <0x0A> Control | 8.2 <0x0A> Compost | 19.7 <0x0A> Sand | 4.3 <0x0A> Loam | 16.1 <0x0A> Clay | 12.6",
+  "title": "Grams",
+  "rows": [
+   {
+    "label": "Control",
+    "value": 8.2
+   },
+   {
+    "label": "Compost",
+    "value": 19.7
+   },
+   {
+    "label": "Sand",
+    "value": 4.3
+   },
+   {
+    "label": "Loam",
+    "value": 16.1
+   },
+   {
+    "label": "Clay",
+    "value": 12.6
+   }
+  ],
+  "unparsed": [],
+  "header": "| Plant mass after four weeks",
+  "seconds": 3.01
+ },
+ {
+  "id": "echarts-vbar-03",
+  "raw": "TITLE | km/h <0x0A>  | Km/h <0x0A> Main campus | 6 <0x0A> River bridge | 17 <0x0A> Sports field | 22 <0x0A> Glacier hut | 35",
+  "title": "km/h",
+  "rows": [
+   {
+    "label": "Main campus",
+    "value": 6.0
+   },
+   {
+    "label": "River bridge",
+    "value": 17.0
+   },
+   {
+    "label": "Sports field",
+    "value": 22.0
+   },
+   {
+    "label": "Glacier hut",
+    "value": 35.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Km/h",
+  "seconds": 2.43
+ },
+ {
+  "id": "echarts-vbar-04",
+  "raw": "TITLE | Moths <0x0A>  | Moths <0x0A> Site A | 1920 <0x0A> Site B | 2220 <0x0A> Site C | 4324 <0x0A> Site D | 3793 <0x0A> Site E | 2741 <0x0A> Site F | 1070",
+  "title": "Moths",
+  "rows": [
+   {
+    "label": "Site A",
+    "value": 1920.0
+   },
+   {
+    "label": "Site B",
+    "value": 2220.0
+   },
+   {
+    "label": "Site C",
+    "value": 4324.0
+   },
+   {
+    "label": "Site D",
+    "value": 3793.0
+   },
+   {
+    "label": "Site E",
+    "value": 2741.0
+   },
+   {
+    "label": "Site F",
+    "value": 1070.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Moths",
+  "seconds": 3.76
+ },
+ {
+  "id": "plotly-hbar-01",
+  "raw": "TITLE | Mean daily milk yield <0x0A> Litres | Litres <0x0A> Barn D | 8.07 <0x0A> Barn C | 7.90 <0x0A> Barn B | 5.33 <0x0A> Barn A | 6.80",
+  "title": "Mean daily milk yield",
+  "rows": [
+   {
+    "label": "Barn D",
+    "value": 8.07
+   },
+   {
+    "label": "Barn C",
+    "value": 7.9
+   },
+   {
+    "label": "Barn B",
+    "value": 5.33
+   },
+   {
+    "label": "Barn A",
+    "value": 6.8
+   }
+  ],
+  "unparsed": [],
+  "header": "Litres | Litres",
+  "seconds": 2.97
+ },
+ {
+  "id": "plotly-hbar-02",
+  "raw": "TITLE | Energy sources in a model city<0x0A>Share | Energy sources in a model city<0x0A>Gas | 40% <0x0A> Water | 10% <0x0A> Wind | 20% <0x0A> Solar | 30%",
+  "title": "Energy sources in a model city",
+  "rows": [
+   {
+    "label": "Gas",
+    "value": 0.4
+   },
+   {
+    "label": "Water",
+    "value": 0.1
+   },
+   {
+    "label": "Wind",
+    "value": 0.2
+   },
+   {
+    "label": "Solar",
+    "value": 0.3
+   }
+  ],
+  "unparsed": [],
+  "header": "Share | Energy sources in a model city",
+  "seconds": 2.69
+ },
+ {
+  "id": "plotly-hbar-03",
+  "raw": "TITLE | Materials collected at the school fair<0x0A>  | kg <0x0A> Mixed paper | 59.7 <0x0A> Steel cans | 28.0 <0x0A> Glass bottles | 31.7 <0x0A> Cardboard boxes | 74 <0x0A> Broken electronics | 15.7",
+  "title": "Materials collected at the school fair",
+  "rows": [
+   {
+    "label": "Mixed paper",
+    "value": 59.7
+   },
+   {
+    "label": "Steel cans",
+    "value": 28.0
+   },
+   {
+    "label": "Glass bottles",
+    "value": 31.7
+   },
+   {
+    "label": "Cardboard boxes",
+    "value": 74.0
+   },
+   {
+    "label": "Broken electronics",
+    "value": 15.7
+   }
+  ],
+  "unparsed": [],
+  "header": "| kg",
+  "seconds": 3.76
+ },
+ {
+  "id": "plotly-hbar-04",
+  "raw": "TITLE | Seed weights by group <0x0A>  | mg <0x0A> 107 | 160 <0x0A> 106 | 92 <0x0A> 105 | 179 <0x0A> 104 | 106 <0x0A> 103 | 134 <0x0A> 102 | 154 <0x0A> 101 | 121",
+  "title": "Seed weights by group",
+  "rows": [
+   {
+    "label": "107",
+    "value": 160.0
+   },
+   {
+    "label": "106",
+    "value": 92.0
+   },
+   {
+    "label": "105",
+    "value": 179.0
+   },
+   {
+    "label": "104",
+    "value": 106.0
+   },
+   {
+    "label": "103",
+    "value": 134.0
+   },
+   {
+    "label": "102",
+    "value": 154.0
+   },
+   {
+    "label": "101",
+    "value": 121.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| mg",
+  "seconds": 4.53
+ },
+ {
+  "id": "plotly-line-01",
+  "raw": "TITLE | Sound levels along a corridor <0x0A>  | dB <0x0A> Door | 53.9 <0x0A> Bench | 37.0 <0x0A> Corner | 70.9 <0x0A> Stairs | 62.1 <0x0A> Exit | 45.7",
+  "title": "Sound levels along a corridor",
+  "rows": [
+   {
+    "label": "Door",
+    "value": 53.9
+   },
+   {
+    "label": "Bench",
+    "value": 37.0
+   },
+   {
+    "label": "Corner",
+    "value": 70.9
+   },
+   {
+    "label": "Stairs",
+    "value": 62.1
+   },
+   {
+    "label": "Exit",
+    "value": 45.7
+   }
+  ],
+  "unparsed": [],
+  "header": "| dB",
+  "seconds": 3.27
+ },
+ {
+  "id": "plotly-line-02",
+  "raw": "TITLE | Glacier surface elevation change <0x0A> Year | <0x0A> 2018 | 0.9 <0x0A> 2019 | 0.4 <0x0A> 2020 | 0.0 <0x0A> 2021 | 0.8 <0x0A> 2022 | 0.8 <0x0A> 2023 | 2.2 <0x0A> 2024 | 1.7",
+  "title": "Glacier surface elevation change",
+  "rows": [
+   {
+    "label": "2018",
+    "value": 0.9
+   },
+   {
+    "label": "2019",
+    "value": 0.4
+   },
+   {
+    "label": "2020",
+    "value": 0.0
+   },
+   {
+    "label": "2021",
+    "value": 0.8
+   },
+   {
+    "label": "2022",
+    "value": 0.8
+   },
+   {
+    "label": "2023",
+    "value": 2.2
+   },
+   {
+    "label": "2024",
+    "value": 1.7
+   }
+  ],
+  "unparsed": [],
+  "header": "Year |",
+  "seconds": 5.02
+ },
+ {
+  "id": "plotly-line-03",
+  "raw": "TITLE | Visitors to the science exhibition<0x0A>Year | People <0x0A> Feb | 1270 <0x0A> Mar | 2400 <0x0A> Apr | 3990 <0x0A> May | 2700 <0x0A> Jun | 4988 <0x0A> Jul | 3312",
+  "title": "Visitors to the science exhibition",
+  "rows": [
+   {
+    "label": "Feb",
+    "value": 1270.0
+   },
+   {
+    "label": "Mar",
+    "value": 2400.0
+   },
+   {
+    "label": "Apr",
+    "value": 3990.0
+   },
+   {
+    "label": "May",
+    "value": 2700.0
+   },
+   {
+    "label": "Jun",
+    "value": 4988.0
+   },
+   {
+    "label": "Jul",
+    "value": 3312.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | People",
+  "seconds": 3.65
+ },
+ {
+  "id": "plotly-line-04",
+  "raw": "TITLE | Battery remaining in the experiment <0x0A> Charge | Characteristic | Battery remaining in the experiment <0x0A> 0 | 92.9% <0x0A> 1 | 85.9% <0x0A> 2 | 73.2% <0x0A> 3 | 66.7% <0x0A> 4 | 54.2% <0x0A> 5 | 47.9% <0x0A> 6 | 33.1% <0x0A> 7 | 29%",
+  "title": "Battery remaining in the experiment",
+  "rows": [
+   {
+    "label": "0",
+    "value": 0.929
+   },
+   {
+    "label": "1",
+    "value": 0.8590000000000001
+   },
+   {
+    "label": "2",
+    "value": 0.732
+   },
+   {
+    "label": "3",
+    "value": 0.667
+   },
+   {
+    "label": "4",
+    "value": 0.542
+   },
+   {
+    "label": "5",
+    "value": 0.479
+   },
+   {
+    "label": "6",
+    "value": 0.331
+   },
+   {
+    "label": "7",
+    "value": 0.29
+   }
+  ],
+  "unparsed": [],
+  "header": "Charge | Characteristic | Battery remaining in the experiment",
+  "seconds": 5.21
+ },
+ {
+  "id": "plotly-reject-01",
+  "raw": "TITLE | Field survey: Pond A <0x0A>  | Observations <0x0A> A | 5 <0x0A> B | 11 <0x0A> C | 30 <0x0A> D | 20 <0x0A> E | 35",
+  "title": "Field survey: Pond A",
+  "rows": [
+   {
+    "label": "A",
+    "value": 5.0
+   },
+   {
+    "label": "B",
+    "value": 11.0
+   },
+   {
+    "label": "C",
+    "value": 30.0
+   },
+   {
+    "label": "D",
+    "value": 20.0
+   },
+   {
+    "label": "E",
+    "value": 35.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Observations",
+  "seconds": 2.92
+ },
+ {
+  "id": "plotly-reject-02",
+  "raw": "TITLE | Field survey: Pond B<0x0A>Observations | Morning | Afternoon<0x0A>A | 9.3 | 11.10<0x0A>B | 11.4 | 47.0<0x0A>C | 30 | 22.40<0x0A>D | 20.70 | 2.90<0x0A>E | 36.9 | 153.20",
+  "title": "Field survey: Pond B",
+  "rows": [],
+  "unparsed": [
+   "A | 9.3 | 11.10",
+   "B | 11.4 | 47.0",
+   "C | 30 | 22.40",
+   "D | 20.70 | 2.90",
+   "E | 36.9 | 153.20"
+  ],
+  "header": "Observations | Morning | Afternoon",
+  "seconds": 4.36
+ },
+ {
+  "id": "plotly-reject-03",
+  "raw": "TITLE | Field survey: Pond C <0x0A>  | Observations <0x0A> 2 | 05 <0x0A> 4 | 03 <0x0A> 6 | 06 <0x0A> 8 | 12 <0x0A> 10 | 01 <0x0A> 12 | 04 <0x0A> 14 | 021",
+  "title": "Field survey: Pond C",
+  "rows": [
+   {
+    "label": "2",
+    "value": 5.0
+   },
+   {
+    "label": "4",
+    "value": 3.0
+   },
+   {
+    "label": "6",
+    "value": 6.0
+   },
+   {
+    "label": "8",
+    "value": 12.0
+   },
+   {
+    "label": "10",
+    "value": 1.0
+   },
+   {
+    "label": "12",
+    "value": 4.0
+   },
+   {
+    "label": "14",
+    "value": 21.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Observations",
+  "seconds": 3.77
+ },
+ {
+  "id": "plotly-reject-04",
+  "raw": "TITLE | Field survey: Pond D <0x0A> E | E | C | D | B | A <0x0A> Field survey: Pond D | 35.2% | 28.6% | 20% | 11.4% | 7.3% <0x0A> A | 35.2% | 28.6% | 20% | 11.4% | 7.3%",
+  "title": "Field survey: Pond D",
+  "rows": [],
+  "unparsed": [
+   "Field survey: Pond D | 35.2% | 28.6% | 20% | 11.4% | 7.3%",
+   "A | 35.2% | 28.6% | 20% | 11.4% | 7.3%"
+  ],
+  "header": "E | E | C | D | B | A",
+  "seconds": 4.65
+ },
+ {
+  "id": "plotly-vbar-01",
+  "raw": "TITLE | Lab reports submitted <0x0A> Group A | Reports <0x0A> Group A | 15 <0x0A> Group B | 26 <0x0A> Group C | 17 <0x0A> Group D | 33 <0x0A> Group E | 23",
+  "title": "Lab reports submitted",
+  "rows": [
+   {
+    "label": "Group A",
+    "value": 15.0
+   },
+   {
+    "label": "Group B",
+    "value": 26.0
+   },
+   {
+    "label": "Group C",
+    "value": 17.0
+   },
+   {
+    "label": "Group D",
+    "value": 33.0
+   },
+   {
+    "label": "Group E",
+    "value": 23.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Group A | Reports",
+  "seconds": 2.92
+ },
+ {
+  "id": "plotly-vbar-02",
+  "raw": "TITLE | pH of household liquids <0x0A>  | pH <0x0A> Vinegar | 2.6 <0x0A> Lemon juice | 2.2 <0x0A> Milk | 6.4 <0x0A> Tap water | 7.2 <0x0A> Soap | 9.6",
+  "title": "pH of household liquids",
+  "rows": [
+   {
+    "label": "Vinegar",
+    "value": 2.6
+   },
+   {
+    "label": "Lemon juice",
+    "value": 2.2
+   },
+   {
+    "label": "Milk",
+    "value": 6.4
+   },
+   {
+    "label": "Tap water",
+    "value": 7.2
+   },
+   {
+    "label": "Soap",
+    "value": 9.6
+   }
+  ],
+  "unparsed": [],
+  "header": "| pH",
+  "seconds": 2.99
+ },
+ {
+  "id": "plotly-vbar-03",
+  "raw": "TITLE | Accumulated rainfall by region <0x0A>  | mm <0x0A> North Coast | 1123 <0x0A> Central Hills | 1890 <0x0A> Eastern Plateau | 623 <0x0A> Western Coast | 2340",
+  "title": "Accumulated rainfall by region",
+  "rows": [
+   {
+    "label": "North Coast",
+    "value": 1123.0
+   },
+   {
+    "label": "Central Hills",
+    "value": 1890.0
+   },
+   {
+    "label": "Eastern Plateau",
+    "value": 623.0
+   },
+   {
+    "label": "Western Coast",
+    "value": 2340.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| mm",
+  "seconds": 2.96
+ },
+ {
+  "id": "plotly-vbar-04",
+  "raw": "TITLE | Change in the number of insects <0x0A>  | Insects <0x0A> Field | 0 <0x0A> Wood | 24 <0x0A> Pond | 11 <0x0A> Orchard | 0 <0x0A> Dunes | 34",
+  "title": "Change in the number of insects",
+  "rows": [
+   {
+    "label": "Field",
+    "value": 0.0
+   },
+   {
+    "label": "Wood",
+    "value": 24.0
+   },
+   {
+    "label": "Pond",
+    "value": 11.0
+   },
+   {
+    "label": "Orchard",
+    "value": 0.0
+   },
+   {
+    "label": "Dunes",
+    "value": 34.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Insects",
+  "seconds": 2.97
+ },
+ {
+  "id": "vega-hbar-01",
+  "raw": "TITLE | Travel to school<0x0A>Travel to school | Share of students <0x0A> Family car | 11.91% <0x0A> School bus | 37.90% <0x0A> Bicycle | 13.79% <0x0A> Walking | 33.73%",
+  "title": "Travel to school",
+  "rows": [
+   {
+    "label": "Family car",
+    "value": 0.1191
+   },
+   {
+    "label": "School bus",
+    "value": 0.379
+   },
+   {
+    "label": "Bicycle",
+    "value": 0.1379
+   },
+   {
+    "label": "Walking",
+    "value": 0.3373
+   }
+  ],
+  "unparsed": [],
+  "header": "Travel to school | Share of students",
+  "seconds": 3.85
+ },
+ {
+  "id": "vega-hbar-02",
+  "raw": "TITLE | Wetland restoration plots <0x0A>  | Square metres <0x0A> South Oxbow | 5100 <0x0A> Little Willow Marsh | 4600 <0x0A> Western Footpath | 2900 <0x0A> Eastern Reed Beds | 3800",
+  "title": "Wetland restoration plots",
+  "rows": [
+   {
+    "label": "South Oxbow",
+    "value": 5100.0
+   },
+   {
+    "label": "Little Willow Marsh",
+    "value": 4600.0
+   },
+   {
+    "label": "Western Footpath",
+    "value": 2900.0
+   },
+   {
+    "label": "Eastern Reed Beds",
+    "value": 3800.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Square metres",
+  "seconds": 3.18
+ },
+ {
+  "id": "vega-hbar-03",
+  "raw": "TITLE | Change in nest counts <0x0A> Nests | Change in nest counts <0x0A> Park | 0 <0x0A> Park | 0 <0x0A> Woods | 14 <0x0A> Field | 0 <0x0A> Marsh | 7 <0x0A> Cliffs | 11 <0x0A> Beach | 0",
+  "title": "Change in nest counts",
+  "rows": [
+   {
+    "label": "Park",
+    "value": 0.0
+   },
+   {
+    "label": "Park",
+    "value": 0.0
+   },
+   {
+    "label": "Woods",
+    "value": 14.0
+   },
+   {
+    "label": "Field",
+    "value": 0.0
+   },
+   {
+    "label": "Marsh",
+    "value": 7.0
+   },
+   {
+    "label": "Cliffs",
+    "value": 11.0
+   },
+   {
+    "label": "Beach",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Nests | Change in nest counts",
+  "seconds": 3.16
+ },
+ {
+  "id": "vega-hbar-04",
+  "raw": "TITLE | Time to dissolve a tablet<0x0A>  | Seconds<0x0A>Hot | 32<0x0A>Warm | 44<0x0A>Cool | 67<0x0A>Cold | 86",
+  "title": "Time to dissolve a tablet",
+  "rows": [
+   {
+    "label": "Hot",
+    "value": 32.0
+   },
+   {
+    "label": "Warm",
+    "value": 44.0
+   },
+   {
+    "label": "Cool",
+    "value": 67.0
+   },
+   {
+    "label": "Cold",
+    "value": 86.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Seconds",
+  "seconds": 2.16
+ },
+ {
+  "id": "vega-line-01",
+  "raw": "TITLE | Starch remaining in a reaction<0x0A>Starch remaining | mol<0x0A>mG | 73.0<0x0A>mS | 73.0<0x0A>mT | 73.0<0x0A>ch | 72.0<0x0A>ch | 72.0<0x0A>z | 72.0<0x0A>z1 | 72.0<0x0A>z4 | 71.0<0x0A>z3 | 71.0<0x0A>z2 | 72.0<0x0A>z1 | 71.0<0x0A>z4 | 70.0<0x0A>z3 | 70.0<0x0A>z2 | 73.3<0x0A>z1 | 73.3<0x0A>z4 | 70.0<0x0A>z3 | 70.0<0x0A>z2 | 73.3<0x0A>z3 | 70.0",
+  "title": "Starch remaining in a reaction",
+  "rows": [
+   {
+    "label": "mG",
+    "value": 73.0
+   },
+   {
+    "label": "mS",
+    "value": 73.0
+   },
+   {
+    "label": "mT",
+    "value": 73.0
+   },
+   {
+    "label": "ch",
+    "value": 72.0
+   },
+   {
+    "label": "ch",
+    "value": 72.0
+   },
+   {
+    "label": "z",
+    "value": 72.0
+   },
+   {
+    "label": "z1",
+    "value": 72.0
+   },
+   {
+    "label": "z4",
+    "value": 71.0
+   },
+   {
+    "label": "z3",
+    "value": 71.0
+   },
+   {
+    "label": "z2",
+    "value": 72.0
+   },
+   {
+    "label": "z1",
+    "value": 71.0
+   },
+   {
+    "label": "z4",
+    "value": 70.0
+   },
+   {
+    "label": "z3",
+    "value": 70.0
+   },
+   {
+    "label": "z2",
+    "value": 73.3
+   },
+   {
+    "label": "z1",
+    "value": 73.3
+   },
+   {
+    "label": "z4",
+    "value": 70.0
+   },
+   {
+    "label": "z3",
+    "value": 70.0
+   },
+   {
+    "label": "z2",
+    "value": 73.3
+   },
+   {
+    "label": "z3",
+    "value": 70.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Starch remaining | mol",
+  "seconds": 8.8
+ },
+ {
+  "id": "vega-line-02",
+  "raw": "TITLE | Campus garden watering <0x0A>  | Litres <0x0A> May | 1219 <0x0A> Jun | 2147 <0x0A> Jul | 2784 <0x0A> Aug | 2477 <0x0A> Sep | 1452 <0x0A> Oct | 816",
+  "title": "Campus garden watering",
+  "rows": [
+   {
+    "label": "May",
+    "value": 1219.0
+   },
+   {
+    "label": "Jun",
+    "value": 2147.0
+   },
+   {
+    "label": "Jul",
+    "value": 2784.0
+   },
+   {
+    "label": "Aug",
+    "value": 2477.0
+   },
+   {
+    "label": "Sep",
+    "value": 1452.0
+   },
+   {
+    "label": "Oct",
+    "value": 816.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Litres",
+  "seconds": 3.75
+ },
+ {
+  "id": "vega-line-03",
+  "raw": "TITLE | Distance of a rolling trolley<0x0A>Start |  <0x0A> Start | 0 <0x0A> A | 1.3 <0x0A> B | 2.8 <0x0A> C | 3.5 <0x0A> D | 5.7 <0x0A> End | 7.1",
+  "title": "Distance of a rolling trolley",
+  "rows": [
+   {
+    "label": "Start",
+    "value": 0.0
+   },
+   {
+    "label": "A",
+    "value": 1.3
+   },
+   {
+    "label": "B",
+    "value": 2.8
+   },
+   {
+    "label": "C",
+    "value": 3.5
+   },
+   {
+    "label": "D",
+    "value": 5.7
+   },
+   {
+    "label": "End",
+    "value": 7.1
+   }
+  ],
+  "unparsed": [],
+  "header": "Start |",
+  "seconds": 2.91
+ },
+ {
+  "id": "vega-line-04",
+  "raw": "TITLE | Daily quiz completion <0x0A> Completion | Daily quiz completion <0x0A> Mon | 75 <0x0A> Tue | 69 <0x0A> Wed | 80 <0x0A> Thu | 91 <0x0A> Fri | 84",
+  "title": "Daily quiz completion",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 75.0
+   },
+   {
+    "label": "Tue",
+    "value": 69.0
+   },
+   {
+    "label": "Wed",
+    "value": 80.0
+   },
+   {
+    "label": "Thu",
+    "value": 91.0
+   },
+   {
+    "label": "Fri",
+    "value": 84.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Completion | Daily quiz completion",
+  "seconds": 3.09
+ },
+ {
+  "id": "vega-reject-01",
+  "raw": "TITLE | Field survey: Pond A <0x0A> Observations | series | Afternoon | Morning <0x0A> A | 0 | 15 | 0 <0x0A> B | 0 | 30 | 12 <0x0A> C | 0 | 39 | 0 <0x0A> D | 0 | 27 | 0 <0x0A> E | 0 | 46 | 0",
+  "title": "Field survey: Pond A",
+  "rows": [],
+  "unparsed": [
+   "A | 0 | 15 | 0",
+   "B | 0 | 30 | 12",
+   "C | 0 | 39 | 0",
+   "D | 0 | 27 | 0",
+   "E | 0 | 46 | 0"
+  ],
+  "header": "Observations | series | Afternoon | Morning",
+  "seconds": 4.17
+ },
+ {
+  "id": "vega-reject-02",
+  "raw": "TITLE | Field survey: Pond B<0x0A>x | Observations<0x0A>30<0x0A>2 | 5<0x0A>2 | 4<0x0A>2 | 30<0x0A>2 | 30<0x0A>2 | 4<0x0A>2 | 30",
+  "title": "Field survey: Pond B",
+  "rows": [
+   {
+    "label": "2",
+    "value": 5.0
+   },
+   {
+    "label": "2",
+    "value": 4.0
+   },
+   {
+    "label": "2",
+    "value": 30.0
+   },
+   {
+    "label": "2",
+    "value": 30.0
+   },
+   {
+    "label": "2",
+    "value": 4.0
+   },
+   {
+    "label": "2",
+    "value": 30.0
+   }
+  ],
+  "unparsed": [
+   "30"
+  ],
+  "header": "x | Observations",
+  "seconds": 2.61
+ },
+ {
+  "id": "vega-reject-03",
+  "raw": "TITLE | Field survey: Pond C <0x0A> Observations | Field survey: Pond C <0x0A> A | 19.3 <0x0A> B | 49.9 <0x0A> C | 29.9 <0x0A> D | 11.7 <0x0A> E | 37.0",
+  "title": "Field survey: Pond C",
+  "rows": [
+   {
+    "label": "A",
+    "value": 19.3
+   },
+   {
+    "label": "B",
+    "value": 49.9
+   },
+   {
+    "label": "C",
+    "value": 29.9
+   },
+   {
+    "label": "D",
+    "value": 11.7
+   },
+   {
+    "label": "E",
+    "value": 37.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Observations | Field survey: Pond C",
+  "seconds": 3.57
+ },
+ {
+  "id": "vega-reject-04",
+  "raw": "TITLE | Field survey: Pond D <0x0A> Observations | Field survey: Pond D <0x0A> A | 5 <0x0A> B | 12 <0x0A> C | 30 <0x0A> D | 21 <0x0A> E | 37",
+  "title": "Field survey: Pond D",
+  "rows": [
+   {
+    "label": "A",
+    "value": 5.0
+   },
+   {
+    "label": "B",
+    "value": 12.0
+   },
+   {
+    "label": "C",
+    "value": 30.0
+   },
+   {
+    "label": "D",
+    "value": 21.0
+   },
+   {
+    "label": "E",
+    "value": 37.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Observations | Field survey: Pond D",
+  "seconds": 2.92
+ },
+ {
+  "id": "vega-vbar-01",
+  "raw": "TITLE | Recycled paper by classroom<0x0A>Recycled paper by classroom | kg<0x0A>6A | 18.11<0x0A>6B | 27.12<0x0A>6C | 14.14<0x0A>7A | 36.12<0x0A>7B | 22.14<0x0A>7C | 33.07<0x0A>8A | 42.01<0x0A>8B | 29.14",
+  "title": "Recycled paper by classroom",
+  "rows": [
+   {
+    "label": "6A",
+    "value": 18.11
+   },
+   {
+    "label": "6B",
+    "value": 27.12
+   },
+   {
+    "label": "6C",
+    "value": 14.14
+   },
+   {
+    "label": "7A",
+    "value": 36.12
+   },
+   {
+    "label": "7B",
+    "value": 22.14
+   },
+   {
+    "label": "7C",
+    "value": 33.07
+   },
+   {
+    "label": "8A",
+    "value": 42.01
+   },
+   {
+    "label": "8B",
+    "value": 29.14
+   }
+  ],
+  "unparsed": [],
+  "header": "Recycled paper by classroom | kg",
+  "seconds": 5.33
+ },
+ {
+  "id": "vega-vbar-02",
+  "raw": "TITLE | Observed birds at the pond<0x0A>  | Sightings<0x0A>Heron | 3<0x0A>Duck | 28<0x0A>Robin | 18<0x0A>Gull | 20<0x0A>Swan | 8",
+  "title": "Observed birds at the pond",
+  "rows": [
+   {
+    "label": "Heron",
+    "value": 3.0
+   },
+   {
+    "label": "Duck",
+    "value": 28.0
+   },
+   {
+    "label": "Robin",
+    "value": 18.0
+   },
+   {
+    "label": "Gull",
+    "value": 20.0
+   },
+   {
+    "label": "Swan",
+    "value": 8.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Sightings",
+  "seconds": 3.12
+ },
+ {
+  "id": "vega-vbar-03",
+  "raw": "TITLE |viscosity of diluted syrup<0x0A>Viscosity of diluted syrup | Pals<0x0A>Pum | 8.10<0x0A>Mix A | 6.70<0x0A>Mix B | 4.40<0x0A>Mix C | 2.80<0x0A>Mix D | 1.30<0x0A>Water | 0.30",
+  "title": "viscosity of diluted syrup",
+  "rows": [
+   {
+    "label": "Pum",
+    "value": 8.1
+   },
+   {
+    "label": "Mix A",
+    "value": 6.7
+   },
+   {
+    "label": "Mix B",
+    "value": 4.4
+   },
+   {
+    "label": "Mix C",
+    "value": 2.8
+   },
+   {
+    "label": "Mix D",
+    "value": 1.3
+   },
+   {
+    "label": "Water",
+    "value": 0.3
+   }
+  ],
+  "unparsed": [],
+  "header": "Viscosity of diluted syrup | Pals",
+  "seconds": 3.99
+ },
+ {
+  "id": "vega-vbar-04",
+  "raw": "TITLE | Greenhouse temperature differences <0x0A>  | C <0x0A> Glass | 2.70 <0x0A> Plastic | 1.90 <0x0A> Shade | 0.00 <0x0A> Open | 0.00",
+  "title": "Greenhouse temperature differences",
+  "rows": [
+   {
+    "label": "Glass",
+    "value": 2.7
+   },
+   {
+    "label": "Plastic",
+    "value": 1.9
+   },
+   {
+    "label": "Shade",
+    "value": 0.0
+   },
+   {
+    "label": "Open",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| C",
+  "seconds": 3.02
+ },
+ {
+  "id": "calc-v01",
+  "raw": "TITLE | Seedlings beside the classroom<0x0A>Seedlings | Seedlings <0x0A> Alder | 13 <0x0A> Pine | 8 <0x0A> Beech | 17 <0x0A> Fir | 9 <0x0A> Larch | 5",
+  "title": "Seedlings beside the classroom",
+  "rows": [
+   {
+    "label": "Alder",
+    "value": 13.0
+   },
+   {
+    "label": "Pine",
+    "value": 8.0
+   },
+   {
+    "label": "Beech",
+    "value": 17.0
+   },
+   {
+    "label": "Fir",
+    "value": 9.0
+   },
+   {
+    "label": "Larch",
+    "value": 5.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Seedlings | Seedlings",
+  "seconds": 2.93
+ },
+ {
+  "id": "calc-v02",
+  "raw": "TITLE | Changes in water level<0x0A>Gentimetres | Class investigation <0x0A> Mon | 0 <0x0A> Tue | 2 <0x0A> Wed | 0 <0x0A> Thu | 4 <0x0A> Fri | 0 <0x0A> Sat | 3",
+  "title": "Changes in water level",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 0.0
+   },
+   {
+    "label": "Tue",
+    "value": 2.0
+   },
+   {
+    "label": "Wed",
+    "value": 0.0
+   },
+   {
+    "label": "Thu",
+    "value": 4.0
+   },
+   {
+    "label": "Fri",
+    "value": 0.0
+   },
+   {
+    "label": "Sat",
+    "value": 3.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Gentimetres | Class investigation",
+  "seconds": 2.77
+ },
+ {
+  "id": "calc-v03",
+  "raw": "TITLE | Footsteps during a field survey<0x0A>Firms | Steps<0x0A>11 | 1515<0x0A>12 | 3515<0x0A>13 | 2510<0x0A>14 | 4510",
+  "title": "Footsteps during a field survey",
+  "rows": [
+   {
+    "label": "11",
+    "value": 1515.0
+   },
+   {
+    "label": "12",
+    "value": 3515.0
+   },
+   {
+    "label": "13",
+    "value": 2510.0
+   },
+   {
+    "label": "14",
+    "value": 4510.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Firms | Steps",
+  "seconds": 2.98
+ },
+ {
+  "id": "calc-v04",
+  "raw": "TITLE | Rinse water by test <0x0A>  | Litres <0x0A> 1 | 1 <0x0A> 2 | 2.50 <0x0A> 3 | 1.50 <0x0A> 4 | 3 <0x0A> 5 | 2 <0x0A> 6 | 1 <0x0A> 7 | 3.50 <0x0A> 8 | 1.50 <0x0A> 9 | 2.50",
+  "title": "Rinse water by test",
+  "rows": [
+   {
+    "label": "1",
+    "value": 1.0
+   },
+   {
+    "label": "2",
+    "value": 2.5
+   },
+   {
+    "label": "3",
+    "value": 1.5
+   },
+   {
+    "label": "4",
+    "value": 3.0
+   },
+   {
+    "label": "5",
+    "value": 2.0
+   },
+   {
+    "label": "6",
+    "value": 1.0
+   },
+   {
+    "label": "7",
+    "value": 3.5
+   },
+   {
+    "label": "8",
+    "value": 1.5
+   },
+   {
+    "label": "9",
+    "value": 2.5
+   }
+  ],
+  "unparsed": [],
+  "header": "| Litres",
+  "seconds": 4.53
+ },
+ {
+  "id": "calc-h01",
+  "raw": "TITLE | Time to sort mineral samples<0x0A>Minutes | Time to sort mineral samples<0x0A>Minutes | 0 <0x0A> Large crystal tray | 6 <0x0A> Mixed pepble tray | 15 <0x0A> Fine sediment tray | 9",
+  "title": "Time to sort mineral samples",
+  "rows": [
+   {
+    "label": "Minutes",
+    "value": 0.0
+   },
+   {
+    "label": "Large crystal tray",
+    "value": 6.0
+   },
+   {
+    "label": "Mixed pepble tray",
+    "value": 15.0
+   },
+   {
+    "label": "Fine sediment tray",
+    "value": 9.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Minutes | Time to sort mineral samples",
+  "seconds": 2.69
+ },
+ {
+  "id": "calc-h02",
+  "raw": "TITLE | Model bridge load tests <0x0A> Newtons | Model bridge load tests <0x0A> Newtons | 0 <0x0A> Fold | 58 <0x0A> Frame | 32 <0x0A> Truss | 62 <0x0A> Arch | 45 <0x0A> Beam | 30",
+  "title": "Model bridge load tests",
+  "rows": [
+   {
+    "label": "Newtons",
+    "value": 0.0
+   },
+   {
+    "label": "Fold",
+    "value": 58.0
+   },
+   {
+    "label": "Frame",
+    "value": 32.0
+   },
+   {
+    "label": "Truss",
+    "value": 62.0
+   },
+   {
+    "label": "Arch",
+    "value": 45.0
+   },
+   {
+    "label": "Beam",
+    "value": 30.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Newtons | Model bridge load tests",
+  "seconds": 3.02
+ },
+ {
+  "id": "calc-h03",
+  "raw": "TITLE | Winter reading log <0x0A> Pages | Winter reading log <0x0A> Dunes | 20 <0x0A> Tides | 55 <0x0A> Seeds | 60 <0x0A> Soil | 75 <0x0A> Clouds | 35 <0x0A> Bogs | 65 <0x0A> Rocks | 40",
+  "title": "Winter reading log",
+  "rows": [
+   {
+    "label": "Dunes",
+    "value": 20.0
+   },
+   {
+    "label": "Tides",
+    "value": 55.0
+   },
+   {
+    "label": "Seeds",
+    "value": 60.0
+   },
+   {
+    "label": "Soil",
+    "value": 75.0
+   },
+   {
+    "label": "Clouds",
+    "value": 35.0
+   },
+   {
+    "label": "Bogs",
+    "value": 65.0
+   },
+   {
+    "label": "Rocks",
+    "value": 40.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Pages | Winter reading log",
+  "seconds": 3.45
+ },
+ {
+  "id": "calc-l01",
+  "raw": "TITLE | Visitors to the classroom exhibit<0x0A>Years | Visitors <0x0A>2016 | 20 <0x0A> 2017 | 30 <0x0A> 2018 | 25 <0x0A> 2019 | 45 <0x0A> 2020 | 35 <0x0A> 2021 | 60 <0x0A> 2022 | 50 <0x0A> 2023 | 65",
+  "title": "Visitors to the classroom exhibit",
+  "rows": [
+   {
+    "label": "2016",
+    "value": 20.0
+   },
+   {
+    "label": "2017",
+    "value": 30.0
+   },
+   {
+    "label": "2018",
+    "value": 25.0
+   },
+   {
+    "label": "2019",
+    "value": 45.0
+   },
+   {
+    "label": "2020",
+    "value": 35.0
+   },
+   {
+    "label": "2021",
+    "value": 60.0
+   },
+   {
+    "label": "2022",
+    "value": 50.0
+   },
+   {
+    "label": "2023",
+    "value": 65.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Years | Visitors",
+  "seconds": 4.83
+ },
+ {
+  "id": "calc-l02",
+  "raw": "TITLE | Soil moisture after watering<0x0A>Moisture | Day <0x0A> 0 | 85 <0x0A> 1 | 70 <0x0A> 2 | 65 <0x0A> 3 | 50 <0x0A> 4 | 40 <0x0A> 5 | 35 <0x0A> 6 | 30",
+  "title": "Soil moisture after watering",
+  "rows": [
+   {
+    "label": "0",
+    "value": 85.0
+   },
+   {
+    "label": "1",
+    "value": 70.0
+   },
+   {
+    "label": "2",
+    "value": 65.0
+   },
+   {
+    "label": "3",
+    "value": 50.0
+   },
+   {
+    "label": "4",
+    "value": 40.0
+   },
+   {
+    "label": "5",
+    "value": 35.0
+   },
+   {
+    "label": "6",
+    "value": 30.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Moisture | Day",
+  "seconds": 3.86
+ },
+ {
+  "id": "calc-l03",
+  "raw": "TITLE | Mass lost as clay dries<0x0A>Grams | Grams <0x0A> 1 | 0.5 <0x0A> 2 | 2 <0x0A> 3 | 3.5 <0x0A> 4 | 4 <0x0A> 5 | 4.5 <0x0A> 6 | 5",
+  "title": "Mass lost as clay dries",
+  "rows": [
+   {
+    "label": "1",
+    "value": 0.5
+   },
+   {
+    "label": "2",
+    "value": 2.0
+   },
+   {
+    "label": "3",
+    "value": 3.5
+   },
+   {
+    "label": "4",
+    "value": 4.0
+   },
+   {
+    "label": "5",
+    "value": 4.5
+   },
+   {
+    "label": "6",
+    "value": 5.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Grams | Grams",
+  "seconds": 3.72
+ },
+ {
+  "id": "calc-r01",
+  "raw": "TITLE | Paper use by project<0x0A>Sheets | Draft | Final <0x0A> Models | 20 | 35 <0x0A> Notes | 35 | 25 <0x0A> Maps | 15 | 40 <0x0A> Cards | 30 | 20",
+  "title": "Paper use by project",
+  "rows": [],
+  "unparsed": [
+   "Models | 20 | 35",
+   "Notes | 35 | 25",
+   "Maps | 15 | 40",
+   "Cards | 30 | 20"
+  ],
+  "header": "Sheets | Draft | Final",
+  "seconds": 3.11
+ },
+ {
+  "id": "calc-r02",
+  "raw": "TITLE | Material in sample boxes<0x0A>Grams | Sand | Clay<0x0A>Box C | 20 | 24<0x0A>Box B | 34.33 | 27.70<0x0A>Box A | 29.70 | 15.10",
+  "title": "Material in sample boxes",
+  "rows": [],
+  "unparsed": [
+   "Box C | 20 | 24",
+   "Box B | 34.33 | 27.70",
+   "Box A | 29.70 | 15.10"
+  ],
+  "header": "Grams | Sand | Clay",
+  "seconds": 3.38
+ },
+ {
+  "id": "calc-r03",
+  "raw": "TITLE | Materials in a model landscape<0x0A>Materials | Clay | Sand | Gravel | Slit<0x0A>Sand | 3.70 | 3.01 | 2.91 | 3.01<0x0A>Gravel | 3.80 | 2.27 | 1.17 | 3.09",
+  "title": "Materials in a model landscape",
+  "rows": [],
+  "unparsed": [
+   "Sand | 3.70 | 3.01 | 2.91 | 3.01",
+   "Gravel | 3.80 | 2.27 | 1.17 | 3.09"
+  ],
+  "header": "Materials | Clay | Sand | Gravel | Slit",
+  "seconds": 3.75
+ },
+ {
+  "id": "gnuplot-v01",
+  "raw": "TITLE | Ice melted on four surfaces <0x0A>  | Grams <0x0A> Slate | 44.9 <0x0A> Cork | 24.6 <0x0A> Glass | 55.3 <0x0A> Foll | 35.4",
+  "title": "Ice melted on four surfaces",
+  "rows": [
+   {
+    "label": "Slate",
+    "value": 44.9
+   },
+   {
+    "label": "Cork",
+    "value": 24.6
+   },
+   {
+    "label": "Glass",
+    "value": 55.3
+   },
+   {
+    "label": "Foll",
+    "value": 35.4
+   }
+  ],
+  "unparsed": [],
+  "header": "| Grams",
+  "seconds": 2.68
+ },
+ {
+  "id": "gnuplot-v02",
+  "raw": "TITLE | Pocket compass offsets <0x0A> Degrees | Pocket compass offsets <0x0A> A | 2 <0x0A> B | 0 <0x0A> C | 3 <0x0A> D | 0 <0x0A> E | 0 <0x0A> F | 1 <0x0A> G | 4 <0x0A> H | 0 <0x0A> I | 2 <0x0A> J | 0",
+  "title": "Pocket compass offsets",
+  "rows": [
+   {
+    "label": "A",
+    "value": 2.0
+   },
+   {
+    "label": "B",
+    "value": 0.0
+   },
+   {
+    "label": "C",
+    "value": 3.0
+   },
+   {
+    "label": "D",
+    "value": 0.0
+   },
+   {
+    "label": "E",
+    "value": 0.0
+   },
+   {
+    "label": "F",
+    "value": 1.0
+   },
+   {
+    "label": "G",
+    "value": 4.0
+   },
+   {
+    "label": "H",
+    "value": 0.0
+   },
+   {
+    "label": "I",
+    "value": 2.0
+   },
+   {
+    "label": "J",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Degrees | Pocket compass offsets",
+  "seconds": 3.95
+ },
+ {
+  "id": "gnuplot-v03",
+  "raw": "TITLE | Water saved by garden groups <0x0A>  | Litres <0x0A> Sun Bed | 2128 <0x0A> Stone Bed | 3012 <0x0A> Shade Bed | 1729 <0x0A> West Bed | 2607 <0x0A> Wall Bed | 3901",
+  "title": "Water saved by garden groups",
+  "rows": [
+   {
+    "label": "Sun Bed",
+    "value": 2128.0
+   },
+   {
+    "label": "Stone Bed",
+    "value": 3012.0
+   },
+   {
+    "label": "Shade Bed",
+    "value": 1729.0
+   },
+   {
+    "label": "West Bed",
+    "value": 2607.0
+   },
+   {
+    "label": "Wall Bed",
+    "value": 3901.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Litres",
+  "seconds": 3.22
+ },
+ {
+  "id": "gnuplot-h01",
+  "raw": "TITLE | Wind vane readings by station <0x0A>  | Degrees <0x0A> Path below the garden | 60 <0x0A> Gate beside the play area | 128 <0x0A> Low courtyard wall | 90 <0x0A> North classroom window | 52",
+  "title": "Wind vane readings by station",
+  "rows": [
+   {
+    "label": "Path below the garden",
+    "value": 60.0
+   },
+   {
+    "label": "Gate beside the play area",
+    "value": 128.0
+   },
+   {
+    "label": "Low courtyard wall",
+    "value": 90.0
+   },
+   {
+    "label": "North classroom window",
+    "value": 52.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Degrees",
+  "seconds": 3.45
+ },
+ {
+  "id": "gnuplot-h02",
+  "raw": "TITLE | Volume displaced by model boats <0x0A>  | millilitres <0x0A> H2 | 25.00 <0x0A> G2 | 54.70 <0x0A> F2 | 34.70 <0x0A> E2 | 45.20 <0x0A> D2 | 65.20 <0x0A> C2 | 40.00 <0x0A> B2 | 50.00 <0x0A> A2 | 30.00",
+  "title": "Volume displaced by model boats",
+  "rows": [
+   {
+    "label": "H2",
+    "value": 25.0
+   },
+   {
+    "label": "G2",
+    "value": 54.7
+   },
+   {
+    "label": "F2",
+    "value": 34.7
+   },
+   {
+    "label": "E2",
+    "value": 45.2
+   },
+   {
+    "label": "D2",
+    "value": 65.2
+   },
+   {
+    "label": "C2",
+    "value": 40.0
+   },
+   {
+    "label": "B2",
+    "value": 50.0
+   },
+   {
+    "label": "A2",
+    "value": 30.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| millilitres",
+  "seconds": 5.42
+ },
+ {
+  "id": "gnuplot-h03",
+  "raw": "TITLE | Temperature change from noon <0x0A>  | Degrees C <0x0A> Wall | 2 <0x0A> Deck | 3.5 <0x0A> Lawn | 0 <0x0A> Path | 1.5 <0x0A> Pond | 0",
+  "title": "Temperature change from noon",
+  "rows": [
+   {
+    "label": "Wall",
+    "value": 2.0
+   },
+   {
+    "label": "Deck",
+    "value": 3.5
+   },
+   {
+    "label": "Lawn",
+    "value": 0.0
+   },
+   {
+    "label": "Path",
+    "value": 1.5
+   },
+   {
+    "label": "Pond",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Degrees C",
+  "seconds": 3.07
+ },
+ {
+  "id": "gnuplot-h04",
+  "raw": "TITLE | Fraction passing each sieve <0x0A> Mesh 1 | 90.0% <0x0A> Mesh 1 | 90.0% <0x0A> Mesh 2 | 70.0% <0x0A> Mesh 3 | 50.0% <0x0A> Mesh 2 | 70.0% <0x0A> Mesh 1 | 90.0%",
+  "title": "Fraction passing each sieve",
+  "rows": [
+   {
+    "label": "Mesh 1",
+    "value": 0.9
+   },
+   {
+    "label": "Mesh 2",
+    "value": 0.7
+   },
+   {
+    "label": "Mesh 3",
+    "value": 0.5
+   },
+   {
+    "label": "Mesh 2",
+    "value": 0.7
+   },
+   {
+    "label": "Mesh 1",
+    "value": 0.9
+   }
+  ],
+  "unparsed": [],
+  "header": "Mesh 1 | 90.0%",
+  "seconds": 4.32
+ },
+ {
+  "id": "gnuplot-l01",
+  "raw": "TITLE | Spring pond depth <0x0A> Year | Games <0x0A> 2007 | 1 <0x0A> 2008 | 1.5 <0x0A> 2009 | 2.5 <0x0A> 2010 | 2 <0x0A> 2011 | 3.5 <0x0A> 2012 | 3 <0x0A> 2013 | 2 <0x0A> 2014 | 1.5 <0x0A> 2015 | 2.5",
+  "title": "Spring pond depth",
+  "rows": [
+   {
+    "label": "2007",
+    "value": 1.0
+   },
+   {
+    "label": "2008",
+    "value": 1.5
+   },
+   {
+    "label": "2009",
+    "value": 2.5
+   },
+   {
+    "label": "2010",
+    "value": 2.0
+   },
+   {
+    "label": "2011",
+    "value": 3.5
+   },
+   {
+    "label": "2012",
+    "value": 3.0
+   },
+   {
+    "label": "2013",
+    "value": 2.0
+   },
+   {
+    "label": "2014",
+    "value": 1.5
+   },
+   {
+    "label": "2015",
+    "value": 2.5
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Games",
+  "seconds": 9.85
+ },
+ {
+  "id": "gnuplot-l02",
+  "raw": "TITLE | Length of a noon shadow <0x0A>  | Centimetres <0x0A> Sep | 65 <0x0A> Oct | 80 <0x0A> Nov | 100 <0x0A> Dec | 115 <0x0A> Jan | 110 <0x0A> Feb | 90 <0x0A> Mar | 70",
+  "title": "Length of a noon shadow",
+  "rows": [
+   {
+    "label": "Sep",
+    "value": 65.0
+   },
+   {
+    "label": "Oct",
+    "value": 80.0
+   },
+   {
+    "label": "Nov",
+    "value": 100.0
+   },
+   {
+    "label": "Dec",
+    "value": 115.0
+   },
+   {
+    "label": "Jan",
+    "value": 110.0
+   },
+   {
+    "label": "Feb",
+    "value": 90.0
+   },
+   {
+    "label": "Mar",
+    "value": 70.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Centimetres",
+  "seconds": 4.12
+ },
+ {
+  "id": "gnuplot-l03",
+  "raw": "TITLE | Bubbles counted each minute <0x0A>  | Bubbles <0x0A> 1 | 6 <0x0A> 2 | 10 <0x0A> 3 | 8 <0x0A> 4 | 14 <0x0A> 5 | 12 <0x0A> 6 | 18 <0x0A> 7 | 16 <0x0A> 8 | 22 <0x0A> 9 | 20 <0x0A> 10 | 18 <0x0A> 11 | 24 <0x0A> 12 | 22 <0x0A> 13 | 26 <0x0A> 14 | 20",
+  "title": "Bubbles counted each minute",
+  "rows": [
+   {
+    "label": "1",
+    "value": 6.0
+   },
+   {
+    "label": "2",
+    "value": 10.0
+   },
+   {
+    "label": "3",
+    "value": 8.0
+   },
+   {
+    "label": "4",
+    "value": 14.0
+   },
+   {
+    "label": "5",
+    "value": 12.0
+   },
+   {
+    "label": "6",
+    "value": 18.0
+   },
+   {
+    "label": "7",
+    "value": 16.0
+   },
+   {
+    "label": "8",
+    "value": 22.0
+   },
+   {
+    "label": "9",
+    "value": 20.0
+   },
+   {
+    "label": "10",
+    "value": 18.0
+   },
+   {
+    "label": "11",
+    "value": 24.0
+   },
+   {
+    "label": "12",
+    "value": 22.0
+   },
+   {
+    "label": "13",
+    "value": 26.0
+   },
+   {
+    "label": "14",
+    "value": 20.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Bubbles",
+  "seconds": 7.84
+ },
+ {
+  "id": "gnuplot-r01",
+  "raw": "TITLE | Doubling in a cell model <0x0A> Model cells | Doubling in a cell model <0x0A> 1 | 1 <0x0A> 2 | 0.6 <0x0A> 3 | 10 <0x0A> 4 | 14.7 <0x0A> 5 | 100 <0x0A> 6 | 160",
+  "title": "Doubling in a cell model",
+  "rows": [
+   {
+    "label": "1",
+    "value": 1.0
+   },
+   {
+    "label": "2",
+    "value": 0.6
+   },
+   {
+    "label": "3",
+    "value": 10.0
+   },
+   {
+    "label": "4",
+    "value": 14.7
+   },
+   {
+    "label": "5",
+    "value": 100.0
+   },
+   {
+    "label": "6",
+    "value": 160.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Model cells | Doubling in a cell model",
+  "seconds": 4.92
+ },
+ {
+  "id": "gnuplot-r02",
+  "raw": "TITLE | Air and surface readings <0x0A> Air / degrees C | Air / degrees C <0x0A> Mon | 10 <0x0A> Tue | 17 <0x0A> Wed | 14 <0x0A> Thu | 22 <0x0A> Fri | 478",
+  "title": "Air and surface readings",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 10.0
+   },
+   {
+    "label": "Tue",
+    "value": 17.0
+   },
+   {
+    "label": "Wed",
+    "value": 14.0
+   },
+   {
+    "label": "Thu",
+    "value": 22.0
+   },
+   {
+    "label": "Fri",
+    "value": 478.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Air / degrees C | Air / degrees C",
+  "seconds": 3.53
+ },
+ {
+  "id": "gnuplot-r03",
+  "raw": "TITLE | Sand collected by tray <0x0A>  | Grams <0x0A> A | 14.33 <0x0A> B | 12.22 <0x0A> C | 37.72 <0x0A> D | 13.59 <0x0A> E | 36.19",
+  "title": "Sand collected by tray",
+  "rows": [
+   {
+    "label": "A",
+    "value": 14.33
+   },
+   {
+    "label": "B",
+    "value": 12.22
+   },
+   {
+    "label": "C",
+    "value": 37.72
+   },
+   {
+    "label": "D",
+    "value": 13.59
+   },
+   {
+    "label": "E",
+    "value": 36.19
+   }
+  ],
+  "unparsed": [],
+  "header": "| Grams",
+  "seconds": 3.81
+ },
+ {
+  "id": "plot-v01",
+  "raw": "TITLE | Cardboard pieces per design<0x0A>Design | 1 Pieces<0x0A>A | 6 | 14 | 1<0x0A>B | 14 | 14 | 10<0x0A>C | 10 | 10 | 10<0x0A>D | 8 | 8 | 16<0x0A>E | 16 | 16 | 15<0x0A>F | 12 | 12 | 12<0x0A>G | 4 | 4 | 3",
+  "title": "Cardboard pieces per design",
+  "rows": [],
+  "unparsed": [
+   "A | 6 | 14 | 1",
+   "B | 14 | 14 | 10",
+   "C | 10 | 10 | 10",
+   "D | 8 | 8 | 16",
+   "E | 16 | 16 | 15",
+   "F | 12 | 12 | 12",
+   "G | 4 | 4 | 3"
+  ],
+  "header": "Design | 1 Pieces",
+  "seconds": 5.82
+ },
+ {
+  "id": "plot-v02",
+  "raw": "TITLE | Germination in each tray<0x0A>Germination | 1 Germination<0x0A>100% <0x0A> Blue | 0.93020302202 <0x0A> Amber | 0.94970302103 <0x0A> Slate | 0.57042002011 <0x0A> Cream | 0.53730010132 <0x0A> Moss | 0.40180000000 <0x0A> Plum | 0.0907030101",
+  "title": "Germination in each tray",
+  "rows": [
+   {
+    "label": "Blue",
+    "value": 0.93020302202
+   },
+   {
+    "label": "Amber",
+    "value": 0.94970302103
+   },
+   {
+    "label": "Slate",
+    "value": 0.57042002011
+   },
+   {
+    "label": "Cream",
+    "value": 0.53730010132
+   },
+   {
+    "label": "Moss",
+    "value": 0.4018
+   },
+   {
+    "label": "Plum",
+    "value": 0.0907030101
+   }
+  ],
+  "unparsed": [
+   "100%"
+  ],
+  "header": "Germination | 1 Germination",
+  "seconds": 7.21
+ },
+ {
+  "id": "plot-v03",
+  "raw": "TITLE | Drops collected in a rain test<0x0A>  | 1 Drops<0x0A>% <0x0A> 21 | 20 <0x0A> 22 | 35 <0x0A> 23 | 45 <0x0A> 24 | 50 <0x0A> 25 | 30 <0x0A> 26 | 25 <0x0A> 27 | 45 <0x0A> 28 | 60 <0x0A> 29 | 55 <0x0A> 30 | 40 <0x0A> 31 | 30",
+  "title": "Drops collected in a rain test",
+  "rows": [
+   {
+    "label": "21",
+    "value": 20.0
+   },
+   {
+    "label": "22",
+    "value": 35.0
+   },
+   {
+    "label": "23",
+    "value": 45.0
+   },
+   {
+    "label": "24",
+    "value": 50.0
+   },
+   {
+    "label": "25",
+    "value": 30.0
+   },
+   {
+    "label": "26",
+    "value": 25.0
+   },
+   {
+    "label": "27",
+    "value": 45.0
+   },
+   {
+    "label": "28",
+    "value": 60.0
+   },
+   {
+    "label": "29",
+    "value": 55.0
+   },
+   {
+    "label": "30",
+    "value": 40.0
+   },
+   {
+    "label": "31",
+    "value": 30.0
+   }
+  ],
+  "unparsed": [
+   "%"
+  ],
+  "header": "| 1 Drops",
+  "seconds": 6.93
+ },
+ {
+  "id": "plot-h01",
+  "raw": "TITLE | Erosion in model channels<0x0A>  | Millimetres → <0x0A> Bare clay channel | 4.5 <0x0A> Mixed gravel channel | 1.5 <0x0A> Coarse sand channel | 2.0 <0x0A> Fine sand channel | 3.5",
+  "title": "Erosion in model channels",
+  "rows": [
+   {
+    "label": "Bare clay channel",
+    "value": 4.5
+   },
+   {
+    "label": "Mixed gravel channel",
+    "value": 1.5
+   },
+   {
+    "label": "Coarse sand channel",
+    "value": 2.0
+   },
+   {
+    "label": "Fine sand channel",
+    "value": 3.5
+   }
+  ],
+  "unparsed": [],
+  "header": "| Millimetres →",
+  "seconds": 3.6
+ },
+ {
+  "id": "plot-h02",
+  "raw": "TITLE | Seed bank counts <0x0A>  | Seeds <0x0A> Millet | 2000 <0x0A> Oat | 2781 <0x0A> Flax | 1700 <0x0A> Radish | 2290 <0x0A> Cress | 1200",
+  "title": "Seed bank counts",
+  "rows": [
+   {
+    "label": "Millet",
+    "value": 2000.0
+   },
+   {
+    "label": "Oat",
+    "value": 2781.0
+   },
+   {
+    "label": "Flax",
+    "value": 1700.0
+   },
+   {
+    "label": "Radish",
+    "value": 2290.0
+   },
+   {
+    "label": "Cress",
+    "value": 1200.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Seeds",
+  "seconds": 3.57
+ },
+ {
+  "id": "plot-h03",
+  "raw": "TITLE | Minutes gained on a practice route<0x0A>  | Minutes → <0x0A> Lap 6 | 2<0x0A>Lap 5 | 5<0x0A>Lap 4 | 0<0x0A>Lap 3 | 3<0x0A>Lap 2 | 1<0x0A>Lap 1 | 0",
+  "title": "Minutes gained on a practice route",
+  "rows": [
+   {
+    "label": "Lap 6",
+    "value": 2.0
+   },
+   {
+    "label": "Lap 5",
+    "value": 5.0
+   },
+   {
+    "label": "Lap 4",
+    "value": 0.0
+   },
+   {
+    "label": "Lap 3",
+    "value": 3.0
+   },
+   {
+    "label": "Lap 2",
+    "value": 1.0
+   },
+   {
+    "label": "Lap 1",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Minutes →",
+  "seconds": 3.85
+ },
+ {
+  "id": "plot-l01",
+  "raw": "TITLE | Yeast foam height<0x0A>  | 1 Centimetres<0x0A>Ratio <0x0A> 0 | 0.472 <0x0A> 1 | 1.000 <0x0A> 2 | 2.000 <0x0A> 3 | 3.472 <0x0A> 4 | 3.991 <0x0A> 5 | 4.500 <0x0A> 6 | 4.000 <0x0A> 7 | 3.000 <0x0A> 8 | 2.500 <0x0A> 9 | 2.000 <0x0A> 10 | 1.472 <0x0A> 11 | 1.000",
+  "title": "Yeast foam height",
+  "rows": [
+   {
+    "label": "0",
+    "value": 0.472
+   },
+   {
+    "label": "1",
+    "value": 1.0
+   },
+   {
+    "label": "2",
+    "value": 2.0
+   },
+   {
+    "label": "3",
+    "value": 3.472
+   },
+   {
+    "label": "4",
+    "value": 3.991
+   },
+   {
+    "label": "5",
+    "value": 4.5
+   },
+   {
+    "label": "6",
+    "value": 4.0
+   },
+   {
+    "label": "7",
+    "value": 3.0
+   },
+   {
+    "label": "8",
+    "value": 2.5
+   },
+   {
+    "label": "9",
+    "value": 2.0
+   },
+   {
+    "label": "10",
+    "value": 1.472
+   },
+   {
+    "label": "11",
+    "value": 1.0
+   }
+  ],
+  "unparsed": [
+   "Ratio"
+  ],
+  "header": "| 1 Centimetres",
+  "seconds": 7.87
+ },
+ {
+  "id": "plot-l02",
+  "raw": "TITLE | Notebook pages recycled by year<0x0A>Year | Notebook pages recycled by year<0x0A>2013 | 900<0x0A>2014 | 1500<0x0A>2015 | 1200<0x0A>2016 | 2090<0x0A>2017 | 1800<0x0A>2018 | 2400",
+  "title": "Notebook pages recycled by year",
+  "rows": [
+   {
+    "label": "2013",
+    "value": 900.0
+   },
+   {
+    "label": "2014",
+    "value": 1500.0
+   },
+   {
+    "label": "2015",
+    "value": 1200.0
+   },
+   {
+    "label": "2016",
+    "value": 2090.0
+   },
+   {
+    "label": "2017",
+    "value": 1800.0
+   },
+   {
+    "label": "2018",
+    "value": 2400.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Notebook pages recycled by year",
+  "seconds": 4.36
+ },
+ {
+  "id": "plot-l03",
+  "raw": "TITLE | Change in tank level <0x0A>  | 1 Centretres <0x0A> I | 1 <0x0A> II | 3 <0x0A> III | 2 <0x0A> IV | 4 <0x0A> V | 1 <0x0A> VI | 2 <0x0A> VII | 0 <0x0A> VIII | 3",
+  "title": "Change in tank level",
+  "rows": [
+   {
+    "label": "I",
+    "value": 1.0
+   },
+   {
+    "label": "II",
+    "value": 3.0
+   },
+   {
+    "label": "III",
+    "value": 2.0
+   },
+   {
+    "label": "IV",
+    "value": 4.0
+   },
+   {
+    "label": "V",
+    "value": 1.0
+   },
+   {
+    "label": "VI",
+    "value": 2.0
+   },
+   {
+    "label": "VII",
+    "value": 0.0
+   },
+   {
+    "label": "VIII",
+    "value": 3.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| 1 Centretres",
+  "seconds": 3.45
+ },
+ {
+  "id": "plot-l04",
+  "raw": "TITLE | Leaf litter along a transport <0x0A>  | 1 Grams<0x0A>20 | Leaf litter along a transport <0x0A> 1 | 6 | 1 <0x0A> 2 | 9 | 8 <0x0A> 3 | 12 | 12 <0x0A> 4 | 15 | 15 <0x0A> 5 | 11 | 11 <0x0A> 6 | 7 | 7 <0x0A> 7 | 8 | 8 <0x0A> 8 | 14 | 14 <0x0A> 9 | 16 | 16 <0x0A> 10 | 12 | 12 <0x0A> 11 | 9 | 9 <0x0A> 12 | 10 | 10 <0x0A> 13 | 13 | 13",
+  "title": "Leaf litter along a transport",
+  "rows": [],
+  "unparsed": [
+   "20 | Leaf litter along a transport",
+   "1 | 6 | 1",
+   "2 | 9 | 8",
+   "3 | 12 | 12",
+   "4 | 15 | 15",
+   "5 | 11 | 11",
+   "6 | 7 | 7",
+   "7 | 8 | 8",
+   "8 | 14 | 14",
+   "9 | 16 | 16",
+   "10 | 12 | 12",
+   "11 | 9 | 9",
+   "12 | 10 | 10",
+   "13 | 13 | 13"
+  ],
+  "header": "| 1 Grams",
+  "seconds": 8.61
+ },
+ {
+  "id": "plot-r01",
+  "raw": "TITLE | Seed mass and root length <0x0A> 1 Root length (mm) | Seed mass (mg) → OD <0x0A> 0 | 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Seed mass and root length",
+  "rows": [
+   {
+    "label": "0",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "1 Root length (mm) | Seed mass (mg) → OD",
+  "seconds": 13.48
+ },
+ {
+  "id": "plot-r02",
+  "raw": "TITLE | Salt left after evaporation<0x0A>Year | Salt left after evaporation<0x0A>2007 | 3<0x0A>2008 | 7<0x0A>2010 | 5<0x0A>2012 | 4",
+  "title": "Salt left after evaporation",
+  "rows": [
+   {
+    "label": "2007",
+    "value": 3.0
+   },
+   {
+    "label": "2008",
+    "value": 7.0
+   },
+   {
+    "label": "2010",
+    "value": 5.0
+   },
+   {
+    "label": "2012",
+    "value": 4.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | Salt left after evaporation",
+  "seconds": 3.0
+ },
+ {
+  "id": "plot-r03",
+  "raw": "TITLE | Water drawn at each stop<0x0A>  | Water drawn at each stop<0x0A>A | 0.00<0x0A>B | 0.67<0x0A>C | 0.00<0x0A>D | 0.70<0x0A>E | 1.00<0x0A>F | 0.00",
+  "title": "Water drawn at each stop",
+  "rows": [
+   {
+    "label": "A",
+    "value": 0.0
+   },
+   {
+    "label": "B",
+    "value": 0.67
+   },
+   {
+    "label": "C",
+    "value": 0.0
+   },
+   {
+    "label": "D",
+    "value": 0.7
+   },
+   {
+    "label": "E",
+    "value": 1.0
+   },
+   {
+    "label": "F",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Water drawn at each stop",
+  "seconds": 3.7
+ },
+ {
+  "id": "recharts-v01",
+  "raw": "TITLE | Folded paper spans <0x0A>  | Centretres <0x0A> I | 12 <0x0A> II | 18 <0x0A> III | 13 <0x0A> IV | 24 <0x0A> V | 25 <0x0A> VI | 19 <0x0A> VII | 7 <0x0A> VIII | 13",
+  "title": "Folded paper spans",
+  "rows": [
+   {
+    "label": "I",
+    "value": 12.0
+   },
+   {
+    "label": "II",
+    "value": 18.0
+   },
+   {
+    "label": "III",
+    "value": 13.0
+   },
+   {
+    "label": "IV",
+    "value": 24.0
+   },
+   {
+    "label": "V",
+    "value": 25.0
+   },
+   {
+    "label": "VI",
+    "value": 19.0
+   },
+   {
+    "label": "VII",
+    "value": 7.0
+   },
+   {
+    "label": "VIII",
+    "value": 13.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Centretres",
+  "seconds": 4.01
+ },
+ {
+  "id": "recharts-v02",
+  "raw": "TITLE | Pupil model sizes by lens<0x0A>Lens | Millimetres<0x0A>A | 3<0x0A>Lens B | 1.50<0x0A>Lens C | 4<0x0A>Lens D | 3.50<0x0A>Lens E | 0",
+  "title": "Pupil model sizes by lens",
+  "rows": [
+   {
+    "label": "A",
+    "value": 3.0
+   },
+   {
+    "label": "Lens B",
+    "value": 1.5
+   },
+   {
+    "label": "Lens C",
+    "value": 4.0
+   },
+   {
+    "label": "Lens D",
+    "value": 3.5
+   },
+   {
+    "label": "Lens E",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Lens | Millimetres",
+  "seconds": 3.44
+ },
+ {
+  "id": "recharts-v03",
+  "raw": "TITLE | Difference from planned mass <0x0A>  | Grams <0x0A> 31 | 0.003 <0x0A> 32 | 0.001 <0x0A> 33 | 0.000 <0x0A> 34 | 0.021 <0x0A> 35 | 0.000 <0x0A> 36 | 0.000",
+  "title": "Difference from planned mass",
+  "rows": [
+   {
+    "label": "31",
+    "value": 0.003
+   },
+   {
+    "label": "32",
+    "value": 0.001
+   },
+   {
+    "label": "33",
+    "value": 0.0
+   },
+   {
+    "label": "34",
+    "value": 0.021
+   },
+   {
+    "label": "35",
+    "value": 0.0
+   },
+   {
+    "label": "36",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Grams",
+  "seconds": 4.81
+ },
+ {
+  "id": "recharts-v04",
+  "raw": "TITLE | Renewed trays in the school garden<0x0A>Share | Share<0x0A>2020 | 30.4% <0x0A> 2021 | 40.2% <0x0A> 2022 | 55.1% <0x0A> 2023 | 50.3% <0x0A> 2024 | 70.1% <0x0A> 2025 | 85.3%",
+  "title": "Renewed trays in the school garden",
+  "rows": [
+   {
+    "label": "2020",
+    "value": 0.304
+   },
+   {
+    "label": "2021",
+    "value": 0.402
+   },
+   {
+    "label": "2022",
+    "value": 0.551
+   },
+   {
+    "label": "2023",
+    "value": 0.503
+   },
+   {
+    "label": "2024",
+    "value": 0.701
+   },
+   {
+    "label": "2025",
+    "value": 0.853
+   }
+  ],
+  "unparsed": [],
+  "header": "Share | Share",
+  "seconds": 5.41
+ },
+ {
+  "id": "recharts-h01",
+  "raw": "TITLE | Materials gathered for a model<0x0A>Grams | Materials gathered for a model<0x0A>Grams <0x0A> Broken clay pieces | 3302 <0x0A> Dry grass cuttings | 2097 <0x0A> Shredded cork pieces | 2703 <0x0A> Pressed paper strips | 1491",
+  "title": "Materials gathered for a model",
+  "rows": [
+   {
+    "label": "Broken clay pieces",
+    "value": 3302.0
+   },
+   {
+    "label": "Dry grass cuttings",
+    "value": 2097.0
+   },
+   {
+    "label": "Shredded cork pieces",
+    "value": 2703.0
+   },
+   {
+    "label": "Pressed paper strips",
+    "value": 1491.0
+   }
+  ],
+  "unparsed": [
+   "Grams"
+  ],
+  "header": "Grams | Materials gathered for a model",
+  "seconds": 4.46
+ },
+ {
+  "id": "recharts-h02",
+  "raw": "TITLE | Time for each water filter<0x0A>Minutes | Time for each water filter<0x0A>F10 | 4<0x0A>F9 | 8<0x0A>F8 | 7<0x0A>F7 | 5<0x0A>F5 | 8<0x0A>F4 | 9<0x0A>F3 | 5<0x0A>F2 | 7<0x0A>F1 | 4",
+  "title": "Time for each water filter",
+  "rows": [
+   {
+    "label": "F10",
+    "value": 4.0
+   },
+   {
+    "label": "F9",
+    "value": 8.0
+   },
+   {
+    "label": "F8",
+    "value": 7.0
+   },
+   {
+    "label": "F7",
+    "value": 5.0
+   },
+   {
+    "label": "F5",
+    "value": 8.0
+   },
+   {
+    "label": "F4",
+    "value": 9.0
+   },
+   {
+    "label": "F3",
+    "value": 5.0
+   },
+   {
+    "label": "F2",
+    "value": 7.0
+   },
+   {
+    "label": "F1",
+    "value": 4.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Minutes | Time for each water filter",
+  "seconds": 4.26
+ },
+ {
+  "id": "recharts-h03",
+  "raw": "TITLE | Cooling at test surfaces<0x0A>  | Degrees C<0x0A>Degrees C | 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Cooling at test surfaces",
+  "rows": [
+   {
+    "label": "Degrees C",
+    "value": 0.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Degrees C",
+  "seconds": 13.67
+ },
+ {
+  "id": "recharts-l01",
+  "raw": "TITLE | Stream height after a shower<0x0A>Centimetres | Stream height<0x0A>1 | 10<0x0A>1 | 14.70<0x0A>2 | 25.10<0x0A>3 | 40<0x0A>4 | 35.10<0x0A>5 | 30<0x0A>6 | 25.10<0x0A>7 | 15.10<0x0A>8 | 10",
+  "title": "Stream height after a shower",
+  "rows": [
+   {
+    "label": "1",
+    "value": 10.0
+   },
+   {
+    "label": "1",
+    "value": 14.7
+   },
+   {
+    "label": "2",
+    "value": 25.1
+   },
+   {
+    "label": "3",
+    "value": 40.0
+   },
+   {
+    "label": "4",
+    "value": 35.1
+   },
+   {
+    "label": "5",
+    "value": 30.0
+   },
+   {
+    "label": "6",
+    "value": 25.1
+   },
+   {
+    "label": "7",
+    "value": 15.1
+   },
+   {
+    "label": "8",
+    "value": 10.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Centimetres | Stream height",
+  "seconds": 4.46
+ },
+ {
+  "id": "recharts-l02",
+  "raw": "TITLE | January temperature departures<0x0A>Year | January temperature departures<0x0A>2012 | -2.42<0x0A>2013 | -1.43<0x0A>2014 | 1.00<0x0A>2015 | 0.47<0x0A>2016 | -1.00<0x0A>2017 | -2.00<0x0A>2018 | 0.00<0x0A>2019 | 1.50<0x0A>2020 | 1<0x0A>2021 | 2",
+  "title": "January temperature departures",
+  "rows": [
+   {
+    "label": "2012",
+    "value": -2.42
+   },
+   {
+    "label": "2013",
+    "value": -1.43
+   },
+   {
+    "label": "2014",
+    "value": 1.0
+   },
+   {
+    "label": "2015",
+    "value": 0.47
+   },
+   {
+    "label": "2016",
+    "value": -1.0
+   },
+   {
+    "label": "2017",
+    "value": -2.0
+   },
+   {
+    "label": "2018",
+    "value": 0.0
+   },
+   {
+    "label": "2019",
+    "value": 1.5
+   },
+   {
+    "label": "2020",
+    "value": 1.0
+   },
+   {
+    "label": "2021",
+    "value": 2.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Year | January temperature departures",
+  "seconds": 6.62
+ },
+ {
+  "id": "recharts-l03",
+  "raw": "TITLE | Minutes of a clear sky<0x0A>  | Minutes of a clear sky<0x0A>Mon | 245<0x0A>Tue | 125<0x0A>Wed | 255<0x0A>Thu | 365<0x0A>Fri | 235",
+  "title": "Minutes of a clear sky",
+  "rows": [
+   {
+    "label": "Mon",
+    "value": 245.0
+   },
+   {
+    "label": "Tue",
+    "value": 125.0
+   },
+   {
+    "label": "Wed",
+    "value": 255.0
+   },
+   {
+    "label": "Thu",
+    "value": 365.0
+   },
+   {
+    "label": "Fri",
+    "value": 235.0
+   }
+  ],
+  "unparsed": [],
+  "header": "| Minutes of a clear sky",
+  "seconds": 3.11
+ },
+ {
+  "id": "recharts-r01",
+  "raw": "TITLE | Clay chips recovered by team<0x0A>Team | Clay chips recovered by team<0x0A>L | Clay chips recovered by team<0x0A>W <0x0A> 2nd floor, others to the ground floor, of which were re-used as work. Cosmetically restored and put on the steam train. | 16 | 0 <0x0A> 5th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 016 | 0 <0x0A> 6th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0 <0x0A> 7th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0 <0x0A> 8th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0 <0x0A> 9th floor, others to the ground floor, of which were re-used as work. Cosmet",
+  "title": "Clay chips recovered by team",
+  "rows": [],
+  "unparsed": [
+   "L | Clay chips recovered by team",
+   "W",
+   "2nd floor, others to the ground floor, of which were re-used as work. Cosmetically restored and put on the steam train. | 16 | 0",
+   "5th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 016 | 0",
+   "6th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0",
+   "7th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0",
+   "8th floor, others to the ground floor, of which were re-used as work. Cosmet digitally restored and put on the steam train. | 03 | 0",
+   "9th floor, others to the ground floor, of which were re-used as work. Cosmet"
+  ],
+  "header": "Team | Clay chips recovered by team",
+  "seconds": 12.65
+ },
+ {
+  "id": "recharts-r02",
+  "raw": "TITLE |  <0x0A>  |  <0x0A> A | 10 <0x0A> B | 25 <0x0A> C | 45 <0x0A> D | 15 <0x0A> E | 30 <0x0A> F | 55",
+  "title": "",
+  "rows": [
+   {
+    "label": "A",
+    "value": 10.0
+   },
+   {
+    "label": "B",
+    "value": 25.0
+   },
+   {
+    "label": "C",
+    "value": 45.0
+   },
+   {
+    "label": "D",
+    "value": 15.0
+   },
+   {
+    "label": "E",
+    "value": 30.0
+   },
+   {
+    "label": "F",
+    "value": 55.0
+   }
+  ],
+  "unparsed": [],
+  "header": "|",
+  "seconds": 2.88
+ },
+ {
+  "id": "recharts-r03",
+  "raw": "TITLE | Wetland area in survey years<0x0A>Survey year | Hectares<0x0A>2000 | 25<0x0A>2002 | 30<0x0A>2009 | 15<0x0A>2012 | 20<0x0A>2022 | 40",
+  "title": "Wetland area in survey years",
+  "rows": [
+   {
+    "label": "2000",
+    "value": 25.0
+   },
+   {
+    "label": "2002",
+    "value": 30.0
+   },
+   {
+    "label": "2009",
+    "value": 15.0
+   },
+   {
+    "label": "2012",
+    "value": 20.0
+   },
+   {
+    "label": "2022",
+    "value": 40.0
+   }
+  ],
+  "unparsed": [],
+  "header": "Survey year | Hectares",
+  "seconds": 3.36
+ }
+]

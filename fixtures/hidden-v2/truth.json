@@ -1,0 +1,4321 @@
+[
+ {
+  "id": "hidden-d3-01",
+  "file": "hidden-d3-01.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Pebbles sorted by texture",
+  "value_label": "Pebbles",
+  "size": [
+   790,
+   528
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 433.68
+   },
+   {
+    "value": 5,
+    "px": 373.14
+   },
+   {
+    "value": 10,
+    "px": 312.59
+   },
+   {
+    "value": 15,
+    "px": 252.05
+   },
+   {
+    "value": 20,
+    "px": 191.5
+   },
+   {
+    "value": 25,
+    "px": 130.96
+   }
+  ],
+  "points": [
+   {
+    "label": "Smooth",
+    "value": 12,
+    "px": [
+     182.68,
+     288.37
+    ]
+   },
+   {
+    "label": "Pitted",
+    "value": 19,
+    "px": [
+     299.96,
+     203.61
+    ]
+   },
+   {
+    "label": "Ribbed",
+    "value": 7,
+    "px": [
+     417.24,
+     348.92
+    ]
+   },
+   {
+    "label": "Layered",
+    "value": 16,
+    "px": [
+     534.52,
+     239.94
+    ]
+   },
+   {
+    "label": "Grainy",
+    "value": 23,
+    "px": [
+     651.8,
+     155.18
+    ]
+   }
+  ],
+  "plot_box": [
+   107.04,
+   130.96,
+   727.44,
+   433.68
+  ]
+ },
+ {
+  "id": "hidden-d3-02",
+  "file": "hidden-d3-02.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Foam pad rebound",
+  "value_label": "cm",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 411
+   },
+   {
+    "value": 1,
+    "px": 342.2
+   },
+   {
+    "value": 2,
+    "px": 273.4
+   },
+   {
+    "value": 3,
+    "px": 204.6
+   },
+   {
+    "value": 4,
+    "px": 135.8
+   },
+   {
+    "value": 5,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "31",
+    "value": 2.25,
+    "px": [
+     155.29,
+     256.2
+    ]
+   },
+   {
+    "label": "32",
+    "value": 3.5,
+    "px": [
+     267.38,
+     170.2
+    ]
+   },
+   {
+    "label": "33",
+    "value": 1.75,
+    "px": [
+     379.46,
+     290.6
+    ]
+   },
+   {
+    "label": "34",
+    "value": 4.25,
+    "px": [
+     491.54,
+     118.6
+    ]
+   },
+   {
+    "label": "35",
+    "value": 3,
+    "px": [
+     603.62,
+     204.6
+    ]
+   },
+   {
+    "label": "36",
+    "value": 2.75,
+    "px": [
+     715.71,
+     221.8
+    ]
+   }
+  ],
+  "plot_box": [
+   83,
+   67,
+   788,
+   411
+  ]
+ },
+ {
+  "id": "hidden-d3-03",
+  "file": "hidden-d3-03.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Net change in counter height",
+  "value_label": "mm",
+  "size": [
+   782,
+   485
+  ],
+  "ticks": [
+   {
+    "value": -10,
+    "px": 405.79
+   },
+   {
+    "value": -5,
+    "px": 329.25
+   },
+   {
+    "value": 0,
+    "px": 252.71
+   },
+   {
+    "value": 5,
+    "px": 176.17
+   },
+   {
+    "value": 10,
+    "px": 99.63
+   }
+  ],
+  "points": [
+   {
+    "label": "Tray A",
+    "value": -6,
+    "px": [
+     155.39,
+     344.56
+    ]
+   },
+   {
+    "label": "Tray B",
+    "value": 4,
+    "px": [
+     241.46,
+     191.48
+    ]
+   },
+   {
+    "label": "Tray C",
+    "value": -2,
+    "px": [
+     327.53,
+     283.33
+    ]
+   },
+   {
+    "label": "Tray D",
+    "value": 9,
+    "px": [
+     413.6,
+     114.94
+    ]
+   },
+   {
+    "label": "Tray E",
+    "value": -7,
+    "px": [
+     499.66,
+     359.87
+    ]
+   },
+   {
+    "label": "Tray F",
+    "value": 2,
+    "px": [
+     585.73,
+     222.09
+    ]
+   },
+   {
+    "label": "Tray G",
+    "value": 6,
+    "px": [
+     671.8,
+     160.86
+    ]
+   }
+  ],
+  "plot_box": [
+   99.87,
+   99.63,
+   727.32,
+   405.79
+  ]
+ },
+ {
+  "id": "hidden-d3-04",
+  "file": "hidden-d3-04.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Archive scans by school year",
+  "value_label": "Pages",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 411
+   },
+   {
+    "value": 1000,
+    "px": 342.2
+   },
+   {
+    "value": 2000,
+    "px": 273.4
+   },
+   {
+    "value": 3000,
+    "px": 204.6
+   },
+   {
+    "value": 4000,
+    "px": 135.8
+   },
+   {
+    "value": 5000,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "2013",
+    "value": 1250,
+    "px": [
+     127.19,
+     325
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 2300,
+    "px": [
+     195.7,
+     252.76
+    ]
+   },
+   {
+    "label": "2015",
+    "value": 1875,
+    "px": [
+     264.22,
+     282
+    ]
+   },
+   {
+    "label": "2016",
+    "value": 2825,
+    "px": [
+     332.73,
+     216.64
+    ]
+   },
+   {
+    "label": "2017",
+    "value": 3125,
+    "px": [
+     401.24,
+     196
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 2650,
+    "px": [
+     469.76,
+     228.68
+    ]
+   },
+   {
+    "label": "2019",
+    "value": 4150,
+    "px": [
+     538.27,
+     125.48
+    ]
+   },
+   {
+    "label": "2020",
+    "value": 3725,
+    "px": [
+     606.78,
+     154.72
+    ]
+   },
+   {
+    "label": "2021",
+    "value": 4600,
+    "px": [
+     675.3,
+     94.52
+    ]
+   },
+   {
+    "label": "2022",
+    "value": 3400,
+    "px": [
+     743.81,
+     177.08
+    ]
+   }
+  ],
+  "plot_box": [
+   83,
+   67,
+   788,
+   411
+  ]
+ },
+ {
+  "id": "hidden-d3-05",
+  "file": "hidden-d3-05.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Absorption by paper backing",
+  "value_label": "mL",
+  "size": [
+   757,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 203.4
+   },
+   {
+    "value": 5,
+    "px": 302.68
+   },
+   {
+    "value": 12.5,
+    "px": 451.6
+   },
+   {
+    "value": 20,
+    "px": 600.52
+   },
+   {
+    "value": 25,
+    "px": 699.8
+   }
+  ],
+  "points": [
+   {
+    "label": "Pressed reed fibre",
+    "value": 12.5,
+    "px": [
+     451.6,
+     138.91
+    ]
+   },
+   {
+    "label": "Reused parcel board",
+    "value": 20,
+    "px": [
+     600.52,
+     207.07
+    ]
+   },
+   {
+    "label": "Thin woven flax",
+    "value": 7.5,
+    "px": [
+     352.32,
+     275.23
+    ]
+   },
+   {
+    "label": "Plain cotton sheet",
+    "value": 16.25,
+    "px": [
+     526.06,
+     343.39
+    ]
+   }
+  ],
+  "plot_box": [
+   203.4,
+   94.95,
+   699.8,
+   387.35
+  ]
+ },
+ {
+  "id": "hidden-d3-06",
+  "file": "hidden-d3-06.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Completed bridge models",
+  "value_label": "Share",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 204
+   },
+   {
+    "value": 20,
+    "px": 320.8
+   },
+   {
+    "value": 40,
+    "px": 437.6
+   },
+   {
+    "value": 60,
+    "px": 554.4
+   },
+   {
+    "value": 80,
+    "px": 671.2
+   },
+   {
+    "value": 100,
+    "px": 788
+   }
+  ],
+  "points": [
+   {
+    "label": "Arch",
+    "value": 65,
+    "px": [
+     583.6,
+     102.28
+    ]
+   },
+   {
+    "label": "Truss",
+    "value": 80,
+    "px": [
+     671.2,
+     156.97
+    ]
+   },
+   {
+    "label": "Beam",
+    "value": 45,
+    "px": [
+     466.8,
+     211.66
+    ]
+   },
+   {
+    "label": "Frame",
+    "value": 75,
+    "px": [
+     642,
+     266.34
+    ]
+   },
+   {
+    "label": "Cable",
+    "value": 55,
+    "px": [
+     525.2,
+     321.03
+    ]
+   },
+   {
+    "label": "Fold",
+    "value": 90,
+    "px": [
+     729.6,
+     375.72
+    ]
+   }
+  ],
+  "plot_box": [
+   204,
+   67,
+   788,
+   411
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-d3-07",
+  "file": "hidden-d3-07.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Sound level above the room baseline",
+  "value_label": "dB",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 204
+   },
+   {
+    "value": 5,
+    "px": 350
+   },
+   {
+    "value": 10,
+    "px": 496
+   },
+   {
+    "value": 15,
+    "px": 642
+   },
+   {
+    "value": 20,
+    "px": 788
+   }
+  ],
+  "points": [
+   {
+    "label": "801",
+    "value": 7,
+    "px": [
+     408.4,
+     134.44
+    ]
+   },
+   {
+    "label": "802",
+    "value": 16,
+    "px": [
+     671.2,
+     239
+    ]
+   },
+   {
+    "label": "803",
+    "value": 12,
+    "px": [
+     554.4,
+     343.56
+    ]
+   }
+  ],
+  "plot_box": [
+   204,
+   67,
+   788,
+   411
+  ]
+ },
+ {
+  "id": "hidden-d3-08",
+  "file": "hidden-d3-08.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Compass deviation during a turn",
+  "value_label": "Degrees",
+  "size": [
+   1524,
+   934
+  ],
+  "ticks": [
+   {
+    "value": -8,
+    "px": 778.92
+   },
+   {
+    "value": -4,
+    "px": 631
+   },
+   {
+    "value": 0,
+    "px": 483.08
+   },
+   {
+    "value": 4,
+    "px": 335.16
+   },
+   {
+    "value": 8,
+    "px": 187.24
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 1,
+    "px": [
+     226.53,
+     446.1
+    ]
+   },
+   {
+    "label": "2",
+    "value": 3,
+    "px": [
+     342.24,
+     372.14
+    ]
+   },
+   {
+    "label": "3",
+    "value": 6,
+    "px": [
+     457.94,
+     261.2
+    ]
+   },
+   {
+    "label": "4",
+    "value": 4,
+    "px": [
+     573.65,
+     335.16
+    ]
+   },
+   {
+    "label": "5",
+    "value": 0,
+    "px": [
+     689.35,
+     483.08
+    ]
+   },
+   {
+    "label": "6",
+    "value": -3,
+    "px": [
+     805.06,
+     594.02
+    ]
+   },
+   {
+    "label": "7",
+    "value": -5,
+    "px": [
+     920.77,
+     667.98
+    ]
+   },
+   {
+    "label": "8",
+    "value": -2,
+    "px": [
+     1036.47,
+     557.04
+    ]
+   },
+   {
+    "label": "9",
+    "value": 2,
+    "px": [
+     1152.18,
+     409.12
+    ]
+   },
+   {
+    "label": "10",
+    "value": 4,
+    "px": [
+     1267.88,
+     335.16
+    ]
+   },
+   {
+    "label": "11",
+    "value": 1,
+    "px": [
+     1383.59,
+     446.1
+    ]
+   }
+  ],
+  "plot_box": [
+   198.76,
+   187.24,
+   1411.36,
+   778.92
+  ]
+ },
+ {
+  "id": "hidden-d3-09",
+  "file": "hidden-d3-09.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Length of the midday shadow",
+  "value_label": "m",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0.5,
+    "px": 411
+   },
+   {
+    "value": 1,
+    "px": 325
+   },
+   {
+    "value": 1.5,
+    "px": 239
+   },
+   {
+    "value": 2,
+    "px": 153
+   },
+   {
+    "value": 2.5,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 1.45,
+    "px": [
+     109.11,
+     247.6
+    ]
+   },
+   {
+    "label": "Tue",
+    "value": 1.85,
+    "px": [
+     217.91,
+     178.8
+    ]
+   },
+   {
+    "label": "Wed",
+    "value": 1.55,
+    "px": [
+     326.7,
+     230.4
+    ]
+   },
+   {
+    "label": "Thu",
+    "value": 2.15,
+    "px": [
+     435.5,
+     127.2
+    ]
+   },
+   {
+    "label": "Fri",
+    "value": 1.95,
+    "px": [
+     544.3,
+     161.6
+    ]
+   },
+   {
+    "label": "Sat",
+    "value": 1.25,
+    "px": [
+     653.09,
+     282
+    ]
+   },
+   {
+    "label": "Sun",
+    "value": 1.65,
+    "px": [
+     761.89,
+     213.2
+    ]
+   }
+  ],
+  "plot_box": [
+   83,
+   67,
+   788,
+   411
+  ]
+ },
+ {
+  "id": "hidden-d3-10",
+  "file": "hidden-d3-10.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Recorded seeds in the practice archive",
+  "value_label": "Seeds",
+  "size": [
+   900,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 411
+   },
+   {
+    "value": 1000,
+    "px": 342.2
+   },
+   {
+    "value": 2000,
+    "px": 273.4
+   },
+   {
+    "value": 3000,
+    "px": 204.6
+   },
+   {
+    "value": 4000,
+    "px": 135.8
+   },
+   {
+    "value": 5000,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "2001",
+    "value": 1000,
+    "px": [
+     96.98,
+     342.2
+    ]
+   },
+   {
+    "label": "2002",
+    "value": 1300,
+    "px": [
+     155.21,
+     321.56
+    ]
+   },
+   {
+    "label": "2003",
+    "value": 1700,
+    "px": [
+     213.45,
+     294.04
+    ]
+   },
+   {
+    "label": "2004",
+    "value": 1200,
+    "px": [
+     271.68,
+     328.44
+    ]
+   },
+   {
+    "label": "2005",
+    "value": 2200,
+    "px": [
+     329.91,
+     259.64
+    ]
+   },
+   {
+    "label": "2006",
+    "value": 2500,
+    "px": [
+     388.15,
+     239
+    ]
+   },
+   {
+    "label": "2007",
+    "value": 2100,
+    "px": [
+     446.38,
+     266.52
+    ]
+   },
+   {
+    "label": "2008",
+    "value": 3200,
+    "px": [
+     504.62,
+     190.84
+    ]
+   },
+   {
+    "label": "2009",
+    "value": 2750,
+    "px": [
+     562.85,
+     221.8
+    ]
+   },
+   {
+    "label": "2010",
+    "value": 3400,
+    "px": [
+     621.09,
+     177.08
+    ]
+   },
+   {
+    "label": "2011",
+    "value": 3800,
+    "px": [
+     679.32,
+     149.56
+    ]
+   },
+   {
+    "label": "2012",
+    "value": 3000,
+    "px": [
+     737.55,
+     204.6
+    ]
+   },
+   {
+    "label": "2013",
+    "value": 4200,
+    "px": [
+     795.79,
+     122.04
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 3900,
+    "px": [
+     854.02,
+     142.68
+    ]
+   }
+  ],
+  "plot_box": [
+   83,
+   67,
+   868,
+   411
+  ]
+ },
+ {
+  "id": "hidden-billboard-01",
+  "file": "hidden-billboard-01.jpg",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Water drops that crossed each mesh",
+  "value_label": "Drops",
+  "size": [
+   741,
+   443
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 393.66
+   },
+   {
+    "value": 10,
+    "px": 331.84
+   },
+   {
+    "value": 20,
+    "px": 270.01
+   },
+   {
+    "value": 30,
+    "px": 208.19
+   },
+   {
+    "value": 40,
+    "px": 146.36
+   },
+   {
+    "value": 50,
+    "px": 84.54
+   }
+  ],
+  "points": [
+   {
+    "label": "Mesh P",
+    "value": 24,
+    "px": [
+     169.54,
+     245.28
+    ]
+   },
+   {
+    "label": "Mesh Q",
+    "value": 39,
+    "px": [
+     316.32,
+     152.55
+    ]
+   },
+   {
+    "label": "Mesh R",
+    "value": 17,
+    "px": [
+     463.11,
+     288.56
+    ]
+   },
+   {
+    "label": "Mesh S",
+    "value": 32,
+    "px": [
+     609.9,
+     195.82
+    ]
+   }
+  ],
+  "plot_box": [
+   96.14,
+   83.7,
+   683.3,
+   393.66
+  ]
+ },
+ {
+  "id": "hidden-billboard-02",
+  "file": "hidden-billboard-02.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Number of clay tiles that dried flat",
+  "value_label": "Tiles",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 436.5
+   },
+   {
+    "value": 5,
+    "px": 375.83
+   },
+   {
+    "value": 10,
+    "px": 315.17
+   },
+   {
+    "value": 15,
+    "px": 254.5
+   },
+   {
+    "value": 20,
+    "px": 193.83
+   },
+   {
+    "value": 25,
+    "px": 133.17
+   },
+   {
+    "value": 30,
+    "px": 72.5
+   }
+  ],
+  "points": [
+   {
+    "label": "401",
+    "value": 16,
+    "px": [
+     122.33,
+     242.37
+    ]
+   },
+   {
+    "label": "402",
+    "value": 8,
+    "px": [
+     200,
+     339.43
+    ]
+   },
+   {
+    "label": "403",
+    "value": 20,
+    "px": [
+     277.67,
+     193.83
+    ]
+   },
+   {
+    "label": "404",
+    "value": 12,
+    "px": [
+     355.33,
+     290.9
+    ]
+   },
+   {
+    "label": "405",
+    "value": 24,
+    "px": [
+     433,
+     145.3
+    ]
+   },
+   {
+    "label": "406",
+    "value": 18,
+    "px": [
+     510.67,
+     218.1
+    ]
+   },
+   {
+    "label": "407",
+    "value": 10,
+    "px": [
+     588.33,
+     315.17
+    ]
+   },
+   {
+    "label": "408",
+    "value": 22,
+    "px": [
+     666,
+     169.57
+    ]
+   },
+   {
+    "label": "409",
+    "value": 14,
+    "px": [
+     743.67,
+     266.63
+    ]
+   }
+  ],
+  "plot_box": [
+   83.5,
+   71.5,
+   782.5,
+   436.5
+  ]
+ },
+ {
+  "id": "hidden-billboard-03",
+  "file": "hidden-billboard-03.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Charge retained after storage",
+  "value_label": "Charge retained",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 436.5
+   },
+   {
+    "value": 20,
+    "px": 363.7
+   },
+   {
+    "value": 40,
+    "px": 290.9
+   },
+   {
+    "value": 60,
+    "px": 218.1
+   },
+   {
+    "value": 80,
+    "px": 145.3
+   },
+   {
+    "value": 100,
+    "px": 72.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Day 1",
+    "value": 91,
+    "px": [
+     141.75,
+     105.26
+    ]
+   },
+   {
+    "label": "Day 2",
+    "value": 83,
+    "px": [
+     258.25,
+     134.38
+    ]
+   },
+   {
+    "label": "Day 3",
+    "value": 79,
+    "px": [
+     374.75,
+     148.94
+    ]
+   },
+   {
+    "label": "Day 4",
+    "value": 66,
+    "px": [
+     491.25,
+     196.26
+    ]
+   },
+   {
+    "label": "Day 5",
+    "value": 63,
+    "px": [
+     607.75,
+     207.18
+    ]
+   },
+   {
+    "label": "Day 6",
+    "value": 51,
+    "px": [
+     724.25,
+     250.86
+    ]
+   }
+  ],
+  "plot_box": [
+   83.5,
+   71.5,
+   782.5,
+   436.5
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-billboard-04",
+  "file": "hidden-billboard-04.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Mass changes in drying samples",
+  "value_label": "g",
+  "size": [
+   790,
+   528
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 197.24
+   },
+   {
+    "value": -4,
+    "px": 284.65
+   },
+   {
+    "value": -2,
+    "px": 372.07
+   },
+   {
+    "value": 0,
+    "px": 459.48
+   },
+   {
+    "value": 2,
+    "px": 546.89
+   },
+   {
+    "value": 4,
+    "px": 634.31
+   },
+   {
+    "value": 6,
+    "px": 721.72
+   }
+  ],
+  "points": [
+   {
+    "label": "Coarse slate chips",
+    "value": -3.5,
+    "px": [
+     306.51,
+     169.46
+    ]
+   },
+   {
+    "label": "Fine river sand",
+    "value": 2,
+    "px": [
+     546.89,
+     240.3
+    ]
+   },
+   {
+    "label": "Crushed shell mix",
+    "value": -1.5,
+    "px": [
+     393.92,
+     311.14
+    ]
+   },
+   {
+    "label": "Rinsed gravel",
+    "value": 4.5,
+    "px": [
+     656.16,
+     381.98
+    ]
+   }
+  ],
+  "plot_box": [
+   197.24,
+   133.16,
+   721.72,
+   417.4
+  ]
+ },
+ {
+  "id": "hidden-billboard-05",
+  "file": "hidden-billboard-05.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Annual visits to the model wetland",
+  "value_label": "Visits",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 185.5
+   },
+   {
+    "value": 1500,
+    "px": 334.5
+   },
+   {
+    "value": 3000,
+    "px": 483.5
+   },
+   {
+    "value": 4500,
+    "px": 632.5
+   },
+   {
+    "value": 6000,
+    "px": 781.5
+   }
+  ],
+  "points": [
+   {
+    "label": "2017",
+    "value": 2500,
+    "px": [
+     433.83,
+     96.29
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 3750,
+    "px": [
+     558,
+     141.86
+    ]
+   },
+   {
+    "label": "2019",
+    "value": 4600,
+    "px": [
+     642.43,
+     187.43
+    ]
+   },
+   {
+    "label": "2020",
+    "value": 3150,
+    "px": [
+     498.4,
+     233
+    ]
+   },
+   {
+    "label": "2021",
+    "value": 5250,
+    "px": [
+     707,
+     278.57
+    ]
+   },
+   {
+    "label": "2022",
+    "value": 5800,
+    "px": [
+     761.63,
+     324.14
+    ]
+   },
+   {
+    "label": "2023",
+    "value": 4800,
+    "px": [
+     662.3,
+     369.71
+    ]
+   }
+  ],
+  "plot_box": [
+   185.5,
+   72.5,
+   781.5,
+   392.5
+  ]
+ },
+ {
+  "id": "hidden-billboard-06",
+  "file": "hidden-billboard-06.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Fabric stretched by the same load",
+  "value_label": "mm",
+  "size": [
+   757,
+   460
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 187.68
+   },
+   {
+    "value": 8,
+    "px": 300.25
+   },
+   {
+    "value": 20,
+    "px": 469.12
+   },
+   {
+    "value": 26,
+    "px": 553.55
+   },
+   {
+    "value": 36,
+    "px": 694.28
+   }
+  ],
+  "points": [
+   {
+    "label": "Loose diagonal weave",
+    "value": 18,
+    "px": [
+     440.98,
+     125.36
+    ]
+   },
+   {
+    "label": "Dense basket weave",
+    "value": 11,
+    "px": [
+     342.47,
+     180.23
+    ]
+   },
+   {
+    "label": "Double layered gauze",
+    "value": 24,
+    "px": [
+     525.41,
+     235.09
+    ]
+   },
+   {
+    "label": "Tight rib knit",
+    "value": 32,
+    "px": [
+     637.99,
+     289.96
+    ]
+   },
+   {
+    "label": "Plain linen blend",
+    "value": 15,
+    "px": [
+     398.76,
+     344.83
+    ]
+   }
+  ],
+  "plot_box": [
+   187.68,
+   97.08,
+   694.28,
+   372.26
+  ]
+ },
+ {
+  "id": "hidden-billboard-07",
+  "file": "hidden-billboard-07.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Tile impressions by pattern",
+  "value_label": "Impressions",
+  "size": [
+   820,
+   583
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 185.5
+   },
+   {
+    "value": 5,
+    "px": 270.64
+   },
+   {
+    "value": 10,
+    "px": 355.79
+   },
+   {
+    "value": 15,
+    "px": 440.93
+   },
+   {
+    "value": 20,
+    "px": 526.07
+   },
+   {
+    "value": 25,
+    "px": 611.21
+   },
+   {
+    "value": 30,
+    "px": 696.36
+   },
+   {
+    "value": 35,
+    "px": 781.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Loop",
+    "value": 14,
+    "px": [
+     423.9,
+     89
+    ]
+   },
+   {
+    "label": "Wave",
+    "value": 23,
+    "px": [
+     577.16,
+     120
+    ]
+   },
+   {
+    "label": "Step",
+    "value": 18,
+    "px": [
+     492.01,
+     151
+    ]
+   },
+   {
+    "label": "Fan",
+    "value": 9,
+    "px": [
+     338.76,
+     182
+    ]
+   },
+   {
+    "label": "Mesh",
+    "value": 25,
+    "px": [
+     611.21,
+     213
+    ]
+   },
+   {
+    "label": "Ring",
+    "value": 20,
+    "px": [
+     526.07,
+     244
+    ]
+   },
+   {
+    "label": "Spiral",
+    "value": 32,
+    "px": [
+     730.41,
+     275
+    ]
+   },
+   {
+    "label": "Brick",
+    "value": 12,
+    "px": [
+     389.84,
+     306
+    ]
+   },
+   {
+    "label": "Arrow",
+    "value": 27,
+    "px": [
+     645.27,
+     337
+    ]
+   },
+   {
+    "label": "Fork",
+    "value": 16,
+    "px": [
+     457.96,
+     368
+    ]
+   },
+   {
+    "label": "Leaf",
+    "value": 22,
+    "px": [
+     560.13,
+     399
+    ]
+   },
+   {
+    "label": "Knot",
+    "value": 30,
+    "px": [
+     696.36,
+     430
+    ]
+   },
+   {
+    "label": "Shell",
+    "value": 11,
+    "px": [
+     372.81,
+     461
+    ]
+   },
+   {
+    "label": "Grain",
+    "value": 19,
+    "px": [
+     509.04,
+     492
+    ]
+   }
+  ],
+  "plot_box": [
+   185.5,
+   72.5,
+   781.5,
+   507.5
+  ]
+ },
+ {
+  "id": "hidden-billboard-08",
+  "file": "hidden-billboard-08.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Wheel revolutions during the test",
+  "value_label": "Revolutions",
+  "size": [
+   660,
+   390
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 348.74
+   },
+   {
+    "value": 1000,
+    "px": 292.5
+   },
+   {
+    "value": 2000,
+    "px": 236.26
+   },
+   {
+    "value": 3000,
+    "px": 180.02
+   },
+   {
+    "value": 4000,
+    "px": 123.78
+   },
+   {
+    "value": 5000,
+    "px": 67.54
+   }
+  ],
+  "points": [
+   {
+    "label": "11",
+    "value": 1500,
+    "px": [
+     119.41,
+     264.38
+    ]
+   },
+   {
+    "label": "12",
+    "value": 2200,
+    "px": [
+     195.3,
+     225.01
+    ]
+   },
+   {
+    "label": "13",
+    "value": 1950,
+    "px": [
+     271.19,
+     239.07
+    ]
+   },
+   {
+    "label": "14",
+    "value": 3350,
+    "px": [
+     347.08,
+     160.34
+    ]
+   },
+   {
+    "label": "15",
+    "value": 2900,
+    "px": [
+     422.97,
+     185.64
+    ]
+   },
+   {
+    "label": "16",
+    "value": 4300,
+    "px": [
+     498.86,
+     106.91
+    ]
+   },
+   {
+    "label": "17",
+    "value": 3700,
+    "px": [
+     574.75,
+     140.65
+    ]
+   }
+  ],
+  "plot_box": [
+   81.46,
+   66.78,
+   612.7,
+   348.74
+  ]
+ },
+ {
+  "id": "hidden-billboard-09",
+  "file": "hidden-billboard-09.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Liquid temperature relative to freezing",
+  "value_label": "Degrees C",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 436.5
+   },
+   {
+    "value": -4,
+    "px": 375.83
+   },
+   {
+    "value": -2,
+    "px": 315.17
+   },
+   {
+    "value": 0,
+    "px": 254.5
+   },
+   {
+    "value": 2,
+    "px": 193.83
+   },
+   {
+    "value": 4,
+    "px": 133.17
+   },
+   {
+    "value": 6,
+    "px": 72.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Dawn",
+    "value": -3.5,
+    "px": [
+     141.75,
+     360.67
+    ]
+   },
+   {
+    "label": "Early",
+    "value": -1.25,
+    "px": [
+     258.25,
+     292.42
+    ]
+   },
+   {
+    "label": "Midday",
+    "value": 1.75,
+    "px": [
+     374.75,
+     201.42
+    ]
+   },
+   {
+    "label": "Late",
+    "value": 4.25,
+    "px": [
+     491.25,
+     125.58
+    ]
+   },
+   {
+    "label": "Dusk",
+    "value": 2.5,
+    "px": [
+     607.75,
+     178.67
+    ]
+   },
+   {
+    "label": "Night",
+    "value": -2.25,
+    "px": [
+     724.25,
+     322.75
+    ]
+   }
+  ],
+  "plot_box": [
+   83.5,
+   71.5,
+   782.5,
+   436.5
+  ]
+ },
+ {
+  "id": "hidden-billboard-10",
+  "file": "hidden-billboard-10.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Rain reaching the collection pan",
+  "value_label": "Collected",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 436.5
+   },
+   {
+    "value": 25,
+    "px": 345.5
+   },
+   {
+    "value": 50,
+    "px": 254.5
+   },
+   {
+    "value": 75,
+    "px": 163.5
+   },
+   {
+    "value": 100,
+    "px": 72.5
+   }
+  ],
+  "points": [
+   {
+    "label": "Mar",
+    "value": 35,
+    "px": [
+     127.19,
+     309.1
+    ]
+   },
+   {
+    "label": "Apr",
+    "value": 44,
+    "px": [
+     214.56,
+     276.34
+    ]
+   },
+   {
+    "label": "May",
+    "value": 68,
+    "px": [
+     301.94,
+     188.98
+    ]
+   },
+   {
+    "label": "Jun",
+    "value": 55,
+    "px": [
+     389.31,
+     236.3
+    ]
+   },
+   {
+    "label": "Jul",
+    "value": 78,
+    "px": [
+     476.69,
+     152.58
+    ]
+   },
+   {
+    "label": "Aug",
+    "value": 86,
+    "px": [
+     564.06,
+     123.46
+    ]
+   },
+   {
+    "label": "Sep",
+    "value": 63,
+    "px": [
+     651.44,
+     207.18
+    ]
+   },
+   {
+    "label": "Oct",
+    "value": 48,
+    "px": [
+     738.81,
+     261.78
+    ]
+   }
+  ],
+  "plot_box": [
+   83.5,
+   71.5,
+   782.5,
+   436.5
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-victory-01",
+  "file": "hidden-victory-01.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Model ramps cleared by a rolling ball",
+  "value_label": "Runs",
+  "size": [
+   660,
+   390
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 321
+   },
+   {
+    "value": 5,
+    "px": 278.82
+   },
+   {
+    "value": 10,
+    "px": 236.64
+   },
+   {
+    "value": 15,
+    "px": 194.46
+   },
+   {
+    "value": 20,
+    "px": 152.28
+   },
+   {
+    "value": 25,
+    "px": 110.1
+   },
+   {
+    "value": 30,
+    "px": 67.92
+   }
+  ],
+  "points": [
+   {
+    "label": "Low",
+    "value": 26,
+    "px": [
+     172.28,
+     101.66
+    ]
+   },
+   {
+    "label": "Middle",
+    "value": 18,
+    "px": [
+     348.6,
+     169.15
+    ]
+   },
+   {
+    "label": "High",
+    "value": 9,
+    "px": [
+     524.92,
+     245.08
+    ]
+   }
+  ],
+  "plot_box": [
+   84.12,
+   67.92,
+   613.08,
+   321
+  ]
+ },
+ {
+  "id": "hidden-victory-02",
+  "file": "hidden-victory-02.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Sand bank height relative to its marker",
+  "value_label": "cm",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 400
+   },
+   {
+    "value": -4,
+    "px": 344.5
+   },
+   {
+    "value": -2,
+    "px": 289
+   },
+   {
+    "value": 0,
+    "px": 233.5
+   },
+   {
+    "value": 2,
+    "px": 178
+   },
+   {
+    "value": 4,
+    "px": 122.5
+   },
+   {
+    "value": 6,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 2.5,
+    "px": [
+     130.5,
+     164.13
+    ]
+   },
+   {
+    "label": "2",
+    "value": -1.5,
+    "px": [
+     217.5,
+     275.13
+    ]
+   },
+   {
+    "label": "3",
+    "value": 4.5,
+    "px": [
+     304.5,
+     108.63
+    ]
+   },
+   {
+    "label": "4",
+    "value": 1,
+    "px": [
+     391.5,
+     205.75
+    ]
+   },
+   {
+    "label": "5",
+    "value": -3.25,
+    "px": [
+     478.5,
+     323.69
+    ]
+   },
+   {
+    "label": "6",
+    "value": -2,
+    "px": [
+     565.5,
+     289
+    ]
+   },
+   {
+    "label": "7",
+    "value": 3.75,
+    "px": [
+     652.5,
+     129.44
+    ]
+   },
+   {
+    "label": "8",
+    "value": 0.5,
+    "px": [
+     739.5,
+     219.63
+    ]
+   }
+  ],
+  "plot_box": [
+   87,
+   67,
+   783,
+   400
+  ]
+ },
+ {
+  "id": "hidden-victory-03",
+  "file": "hidden-victory-03.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Folded cartons that held their shape",
+  "value_label": "Share",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 400
+   },
+   {
+    "value": 25,
+    "px": 316.75
+   },
+   {
+    "value": 50,
+    "px": 233.5
+   },
+   {
+    "value": 75,
+    "px": 150.25
+   },
+   {
+    "value": 100,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "Fold A",
+    "value": 42,
+    "px": [
+     156.6,
+     260.14
+    ]
+   },
+   {
+    "label": "Fold B",
+    "value": 75,
+    "px": [
+     295.8,
+     150.25
+    ]
+   },
+   {
+    "label": "Fold C",
+    "value": 60,
+    "px": [
+     435,
+     200.2
+    ]
+   },
+   {
+    "label": "Fold D",
+    "value": 90,
+    "px": [
+     574.2,
+     100.3
+    ]
+   },
+   {
+    "label": "Fold E",
+    "value": 57,
+    "px": [
+     713.4,
+     210.19
+    ]
+   }
+  ],
+  "plot_box": [
+   87,
+   67,
+   783,
+   400
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-victory-04",
+  "file": "hidden-victory-04.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Display cards printed for the lab",
+  "value_label": "Cards",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 400
+   },
+   {
+    "value": 1000,
+    "px": 316.75
+   },
+   {
+    "value": 2000,
+    "px": 233.5
+   },
+   {
+    "value": 3000,
+    "px": 150.25
+   },
+   {
+    "value": 4000,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "2006",
+    "value": 1100,
+    "px": [
+     136.71,
+     308.43
+    ]
+   },
+   {
+    "label": "2007",
+    "value": 1700,
+    "px": [
+     236.14,
+     258.47
+    ]
+   },
+   {
+    "label": "2008",
+    "value": 1450,
+    "px": [
+     335.57,
+     279.29
+    ]
+   },
+   {
+    "label": "2009",
+    "value": 2250,
+    "px": [
+     435,
+     212.69
+    ]
+   },
+   {
+    "label": "2010",
+    "value": 2850,
+    "px": [
+     534.43,
+     162.74
+    ]
+   },
+   {
+    "label": "2011",
+    "value": 2050,
+    "px": [
+     633.86,
+     229.34
+    ]
+   },
+   {
+    "label": "2012",
+    "value": 3250,
+    "px": [
+     733.29,
+     129.44
+    ]
+   }
+  ],
+  "plot_box": [
+   87,
+   67,
+   783,
+   400
+  ]
+ },
+ {
+  "id": "hidden-victory-05",
+  "file": "hidden-victory-05.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Distance rolled on different surfaces",
+  "value_label": "m",
+  "size": [
+   782,
+   485
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 210.23
+   },
+   {
+    "value": 1,
+    "px": 312.76
+   },
+   {
+    "value": 2,
+    "px": 415.29
+   },
+   {
+    "value": 3,
+    "px": 517.81
+   },
+   {
+    "value": 4,
+    "px": 620.34
+   },
+   {
+    "value": 5,
+    "px": 722.87
+   }
+  ],
+  "points": [
+   {
+    "label": "Brushed wooden board",
+    "value": 2.75,
+    "px": [
+     492.18,
+     129.27
+    ]
+   },
+   {
+    "label": "Flat cork panel",
+    "value": 1.5,
+    "px": [
+     364.02,
+     188.54
+    ]
+   },
+   {
+    "label": "Smooth stone slab",
+    "value": 4.25,
+    "px": [
+     645.97,
+     247.82
+    ]
+   },
+   {
+    "label": "Coarse woven mat",
+    "value": 0.75,
+    "px": [
+     287.13,
+     307.09
+    ]
+   },
+   {
+    "label": "Waxed card sheet",
+    "value": 3.5,
+    "px": [
+     569.08,
+     366.36
+    ]
+   }
+  ],
+  "plot_box": [
+   210.23,
+   99.63,
+   722.87,
+   396
+  ]
+ },
+ {
+  "id": "hidden-victory-06",
+  "file": "hidden-victory-06.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Net change in tray contents",
+  "value_label": "Pieces",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -20,
+    "px": 207
+   },
+   {
+    "value": -10,
+    "px": 351
+   },
+   {
+    "value": 0,
+    "px": 495
+   },
+   {
+    "value": 10,
+    "px": 639
+   },
+   {
+    "value": 20,
+    "px": 783
+   }
+  ],
+  "points": [
+   {
+    "label": "Bench A",
+    "value": -12,
+    "px": [
+     322.2,
+     94.75
+    ]
+   },
+   {
+    "label": "Bench B",
+    "value": 8,
+    "px": [
+     610.2,
+     150.25
+    ]
+   },
+   {
+    "label": "Bench C",
+    "value": 15,
+    "px": [
+     711,
+     205.75
+    ]
+   },
+   {
+    "label": "Bench D",
+    "value": -6,
+    "px": [
+     408.6,
+     261.25
+    ]
+   },
+   {
+    "label": "Bench E",
+    "value": 3,
+    "px": [
+     538.2,
+     316.75
+    ]
+   },
+   {
+    "label": "Bench F",
+    "value": -17,
+    "px": [
+     250.2,
+     372.25
+    ]
+   }
+  ],
+  "plot_box": [
+   207,
+   67,
+   783,
+   400
+  ]
+ },
+ {
+  "id": "hidden-victory-07",
+  "file": "hidden-victory-07.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Hot water left after a transfer",
+  "value_label": "Remaining",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 207
+   },
+   {
+    "value": 25,
+    "px": 351
+   },
+   {
+    "value": 50,
+    "px": 495
+   },
+   {
+    "value": 75,
+    "px": 639
+   },
+   {
+    "value": 100,
+    "px": 783
+   }
+  ],
+  "points": [
+   {
+    "label": "21",
+    "value": 63,
+    "px": [
+     569.88,
+     85.5
+    ]
+   },
+   {
+    "label": "22",
+    "value": 72,
+    "px": [
+     621.72,
+     122.5
+    ]
+   },
+   {
+    "label": "23",
+    "value": 80,
+    "px": [
+     667.8,
+     159.5
+    ]
+   },
+   {
+    "label": "24",
+    "value": 78,
+    "px": [
+     656.28,
+     196.5
+    ]
+   },
+   {
+    "label": "25",
+    "value": 57,
+    "px": [
+     535.32,
+     233.5
+    ]
+   },
+   {
+    "label": "26",
+    "value": 69,
+    "px": [
+     604.44,
+     270.5
+    ]
+   },
+   {
+    "label": "27",
+    "value": 88,
+    "px": [
+     713.88,
+     307.5
+    ]
+   },
+   {
+    "label": "28",
+    "value": 55,
+    "px": [
+     523.8,
+     344.5
+    ]
+   },
+   {
+    "label": "29",
+    "value": 84,
+    "px": [
+     690.84,
+     381.5
+    ]
+   }
+  ],
+  "plot_box": [
+   207,
+   67,
+   783,
+   400
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-victory-08",
+  "file": "hidden-victory-08.jpg",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Membrane deflection through twelve trials",
+  "value_label": "mm",
+  "size": [
+   741,
+   443
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 363
+   },
+   {
+    "value": 2,
+    "px": 293.07
+   },
+   {
+    "value": 4,
+    "px": 223.14
+   },
+   {
+    "value": 6,
+    "px": 153.21
+   },
+   {
+    "value": 8,
+    "px": 83.28
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 3,
+    "px": [
+     123.44,
+     258.11
+    ]
+   },
+   {
+    "label": "2",
+    "value": 1.5,
+    "px": [
+     172.16,
+     310.55
+    ]
+   },
+   {
+    "label": "3",
+    "value": 2,
+    "px": [
+     220.88,
+     293.07
+    ]
+   },
+   {
+    "label": "4",
+    "value": 4.5,
+    "px": [
+     269.6,
+     205.66
+    ]
+   },
+   {
+    "label": "5",
+    "value": 3.75,
+    "px": [
+     318.32,
+     231.88
+    ]
+   },
+   {
+    "label": "6",
+    "value": 5.25,
+    "px": [
+     367.04,
+     179.43
+    ]
+   },
+   {
+    "label": "7",
+    "value": 3.25,
+    "px": [
+     415.76,
+     249.36
+    ]
+   },
+   {
+    "label": "8",
+    "value": 2.75,
+    "px": [
+     464.48,
+     266.85
+    ]
+   },
+   {
+    "label": "9",
+    "value": 4,
+    "px": [
+     513.2,
+     223.14
+    ]
+   },
+   {
+    "label": "10",
+    "value": 5.75,
+    "px": [
+     561.92,
+     161.95
+    ]
+   },
+   {
+    "label": "11",
+    "value": 4.75,
+    "px": [
+     610.64,
+     196.92
+    ]
+   },
+   {
+    "label": "12",
+    "value": 6.25,
+    "px": [
+     659.36,
+     144.47
+    ]
+   }
+  ],
+  "plot_box": [
+   99.08,
+   83.28,
+   683.72,
+   363
+  ]
+ },
+ {
+  "id": "hidden-victory-09",
+  "file": "hidden-victory-09.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Yearly tally of classroom weather notes",
+  "value_label": "Notes",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 400
+   },
+   {
+    "value": 1500,
+    "px": 316.75
+   },
+   {
+    "value": 3000,
+    "px": 233.5
+   },
+   {
+    "value": 4500,
+    "px": 150.25
+   },
+   {
+    "value": 6000,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "2011",
+    "value": 3100,
+    "px": [
+     125.67,
+     227.95
+    ]
+   },
+   {
+    "label": "2012",
+    "value": 2450,
+    "px": [
+     203,
+     264.02
+    ]
+   },
+   {
+    "label": "2013",
+    "value": 2800,
+    "px": [
+     280.33,
+     244.6
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 3800,
+    "px": [
+     357.67,
+     189.1
+    ]
+   },
+   {
+    "label": "2015",
+    "value": 3600,
+    "px": [
+     435,
+     200.2
+    ]
+   },
+   {
+    "label": "2016",
+    "value": 4200,
+    "px": [
+     512.33,
+     166.9
+    ]
+   },
+   {
+    "label": "2017",
+    "value": 5000,
+    "px": [
+     589.67,
+     122.5
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 4650,
+    "px": [
+     667,
+     141.92
+    ]
+   },
+   {
+    "label": "2019",
+    "value": 4400,
+    "px": [
+     744.33,
+     155.8
+    ]
+   }
+  ],
+  "plot_box": [
+   87,
+   67,
+   783,
+   400
+  ]
+ },
+ {
+  "id": "hidden-victory-10",
+  "file": "hidden-victory-10.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Float height above the reference mark",
+  "value_label": "cm",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 400
+   },
+   {
+    "value": -4,
+    "px": 344.5
+   },
+   {
+    "value": -2,
+    "px": 289
+   },
+   {
+    "value": 0,
+    "px": 233.5
+   },
+   {
+    "value": 2,
+    "px": 178
+   },
+   {
+    "value": 4,
+    "px": 122.5
+   },
+   {
+    "value": 6,
+    "px": 67
+   }
+  ],
+  "points": [
+   {
+    "label": "Start",
+    "value": -3,
+    "px": [
+     156.6,
+     316.75
+    ]
+   },
+   {
+    "label": "Warm",
+    "value": 2,
+    "px": [
+     295.8,
+     178
+    ]
+   },
+   {
+    "label": "Stir",
+    "value": 5,
+    "px": [
+     435,
+     94.75
+    ]
+   },
+   {
+    "label": "Rest",
+    "value": 1,
+    "px": [
+     574.2,
+     205.75
+    ]
+   },
+   {
+    "label": "Finish",
+    "value": -2,
+    "px": [
+     713.4,
+     289
+    ]
+   }
+  ],
+  "plot_box": [
+   87,
+   67,
+   783,
+   400
+  ]
+ },
+ {
+  "id": "hidden-pygal-01",
+  "file": "hidden-pygal-01.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Air pockets found in each clay block",
+  "value_label": "Pockets",
+  "size": [
+   790,
+   528
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 442.14
+   },
+   {
+    "value": 5,
+    "px": 387.99
+   },
+   {
+    "value": 10,
+    "px": 333.83
+   },
+   {
+    "value": 15,
+    "px": 279.68
+   },
+   {
+    "value": 20,
+    "px": 225.53
+   },
+   {
+    "value": 25,
+    "px": 171.37
+   },
+   {
+    "value": 30,
+    "px": 117.22
+   }
+  ],
+  "points": [
+   {
+    "label": "Block J",
+    "value": 11,
+    "px": [
+     168.33,
+     323
+    ]
+   },
+   {
+    "label": "Block K",
+    "value": 19,
+    "px": [
+     292.48,
+     236.36
+    ]
+   },
+   {
+    "label": "Block L",
+    "value": 13,
+    "px": [
+     416.62,
+     301.34
+    ]
+   },
+   {
+    "label": "Block M",
+    "value": 26,
+    "px": [
+     540.77,
+     160.54
+    ]
+   },
+   {
+    "label": "Block N",
+    "value": 15,
+    "px": [
+     664.92,
+     279.68
+    ]
+   }
+  ],
+  "plot_box": [
+   93.84,
+   110.72,
+   739.41,
+   448.64
+  ]
+ },
+ {
+  "id": "hidden-pygal-02",
+  "file": "hidden-pygal-02.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Mass change after drying clay",
+  "value_label": "g",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 420.62
+   },
+   {
+    "value": -4,
+    "px": 346.77
+   },
+   {
+    "value": -2,
+    "px": 272.92
+   },
+   {
+    "value": 0,
+    "px": 199.08
+   },
+   {
+    "value": 2,
+    "px": 125.23
+   },
+   {
+    "value": 4,
+    "px": 51.38
+   }
+  ],
+  "points": [
+   {
+    "label": "Disk P",
+    "value": -4.5,
+    "px": [
+     140.89,
+     365.23
+    ]
+   },
+   {
+    "label": "Disk Q",
+    "value": -2,
+    "px": [
+     258.45,
+     272.92
+    ]
+   },
+   {
+    "label": "Disk R",
+    "value": 1.25,
+    "px": [
+     376.02,
+     152.92
+    ]
+   },
+   {
+    "label": "Disk S",
+    "value": -3.25,
+    "px": [
+     493.58,
+     319.08
+    ]
+   },
+   {
+    "label": "Disk T",
+    "value": 2.5,
+    "px": [
+     611.15,
+     106.77
+    ]
+   },
+   {
+    "label": "Disk U",
+    "value": -1.75,
+    "px": [
+     728.71,
+     263.69
+    ]
+   }
+  ],
+  "plot_box": [
+   68,
+   44,
+   801.6,
+   428
+  ]
+ },
+ {
+  "id": "hidden-pygal-03",
+  "file": "hidden-pygal-03.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Snow grains collected from the sample trays",
+  "value_label": "Grains",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 420.62
+   },
+   {
+    "value": 1000,
+    "px": 346.77
+   },
+   {
+    "value": 2000,
+    "px": 272.92
+   },
+   {
+    "value": 3000,
+    "px": 199.08
+   },
+   {
+    "value": 4000,
+    "px": 125.23
+   },
+   {
+    "value": 5000,
+    "px": 51.38
+   }
+  ],
+  "points": [
+   {
+    "label": "501",
+    "value": 1750,
+    "px": [
+     146.48,
+     291.38
+    ]
+   },
+   {
+    "label": "502",
+    "value": 2450,
+    "px": [
+     232.06,
+     239.69
+    ]
+   },
+   {
+    "label": "503",
+    "value": 3200,
+    "px": [
+     317.63,
+     184.31
+    ]
+   },
+   {
+    "label": "504",
+    "value": 2750,
+    "px": [
+     403.21,
+     217.54
+    ]
+   },
+   {
+    "label": "505",
+    "value": 4100,
+    "px": [
+     488.79,
+     117.85
+    ]
+   },
+   {
+    "label": "506",
+    "value": 3500,
+    "px": [
+     574.37,
+     162.15
+    ]
+   },
+   {
+    "label": "507",
+    "value": 2250,
+    "px": [
+     659.94,
+     254.46
+    ]
+   },
+   {
+    "label": "508",
+    "value": 3900,
+    "px": [
+     745.52,
+     132.62
+    ]
+   }
+  ],
+  "plot_box": [
+   90,
+   44,
+   802,
+   428
+  ]
+ },
+ {
+  "id": "hidden-pygal-04",
+  "file": "hidden-pygal-04.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Water collected by gutter shape",
+  "value_label": "mL",
+  "size": [
+   1524,
+   934
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 440.14
+   },
+   {
+    "value": 5,
+    "px": 602.66
+   },
+   {
+    "value": 10,
+    "px": 765.18
+   },
+   {
+    "value": 15,
+    "px": 927.7
+   },
+   {
+    "value": 20,
+    "px": 1090.21
+   },
+   {
+    "value": 25,
+    "px": 1252.73
+   },
+   {
+    "value": 30,
+    "px": 1415.25
+   }
+  ],
+  "points": [
+   {
+    "label": "Shallow folded channel",
+    "value": 18.5,
+    "px": [
+     1041.46,
+     223.89
+    ]
+   },
+   {
+    "label": "Rounded clay channel",
+    "value": 15,
+    "px": [
+     927.7,
+     350.9
+    ]
+   },
+   {
+    "label": "Wide corrugated trough",
+    "value": 27.5,
+    "px": [
+     1333.99,
+     477.92
+    ]
+   },
+   {
+    "label": "Narrow wooden trough",
+    "value": 21.25,
+    "px": [
+     1130.84,
+     604.94
+    ]
+   },
+   {
+    "label": "Wire mesh sleeve",
+    "value": 8.75,
+    "px": [
+     724.55,
+     731.95
+    ]
+   }
+  ],
+  "plot_box": [
+   420.64,
+   147.68,
+   1434.75,
+   808.16
+  ]
+ },
+ {
+  "id": "hidden-pygal-05",
+  "file": "hidden-pygal-05.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Lids sealed after a pressure test",
+  "value_label": "Share",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 103.69
+   },
+   {
+    "value": 20,
+    "px": 240.62
+   },
+   {
+    "value": 40,
+    "px": 377.54
+   },
+   {
+    "value": 60,
+    "px": 514.46
+   },
+   {
+    "value": 80,
+    "px": 651.38
+   },
+   {
+    "value": 100,
+    "px": 788.31
+   }
+  ],
+  "points": [
+   {
+    "label": "Tin",
+    "value": 85,
+    "px": [
+     685.62,
+     82.15
+    ]
+   },
+   {
+    "label": "Glass",
+    "value": 95,
+    "px": [
+     754.08,
+     143.69
+    ]
+   },
+   {
+    "label": "Wax",
+    "value": 70,
+    "px": [
+     582.92,
+     205.23
+    ]
+   },
+   {
+    "label": "Cork",
+    "value": 75,
+    "px": [
+     617.15,
+     266.77
+    ]
+   },
+   {
+    "label": "Fibre",
+    "value": 60,
+    "px": [
+     514.46,
+     328.31
+    ]
+   },
+   {
+    "label": "Clay",
+    "value": 50,
+    "px": [
+     446,
+     389.85
+    ]
+   }
+  ],
+  "plot_box": [
+   90,
+   44,
+   802,
+   428
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-pygal-06",
+  "file": "hidden-pygal-06.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Glass beads returned after each exercise",
+  "value_label": "Beads",
+  "size": [
+   820,
+   570
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 88.97
+   },
+   {
+    "value": 10,
+    "px": 263.58
+   },
+   {
+    "value": 20,
+    "px": 438.2
+   },
+   {
+    "value": 30,
+    "px": 612.82
+   },
+   {
+    "value": 40,
+    "px": 787.43
+   }
+  ],
+  "points": [
+   {
+    "label": "241",
+    "value": 18,
+    "px": [
+     403.28,
+     71.32
+    ]
+   },
+   {
+    "label": "242",
+    "value": 23,
+    "px": [
+     490.58,
+     107.27
+    ]
+   },
+   {
+    "label": "243",
+    "value": 11,
+    "px": [
+     281.05,
+     143.21
+    ]
+   },
+   {
+    "label": "244",
+    "value": 27,
+    "px": [
+     560.43,
+     179.16
+    ]
+   },
+   {
+    "label": "245",
+    "value": 20,
+    "px": [
+     438.2,
+     215.11
+    ]
+   },
+   {
+    "label": "246",
+    "value": 16,
+    "px": [
+     368.35,
+     251.05
+    ]
+   },
+   {
+    "label": "247",
+    "value": 31,
+    "px": [
+     630.28,
+     287
+    ]
+   },
+   {
+    "label": "248",
+    "value": 22,
+    "px": [
+     473.12,
+     322.95
+    ]
+   },
+   {
+    "label": "249",
+    "value": 14,
+    "px": [
+     333.43,
+     358.89
+    ]
+   },
+   {
+    "label": "250",
+    "value": 26,
+    "px": [
+     542.97,
+     394.84
+    ]
+   },
+   {
+    "label": "251",
+    "value": 34,
+    "px": [
+     682.66,
+     430.79
+    ]
+   },
+   {
+    "label": "252",
+    "value": 12,
+    "px": [
+     298.51,
+     466.73
+    ]
+   },
+   {
+    "label": "253",
+    "value": 29,
+    "px": [
+     595.35,
+     502.68
+    ]
+   }
+  ],
+  "plot_box": [
+   75,
+   44,
+   801.4,
+   530
+  ]
+ },
+ {
+  "id": "hidden-pygal-07",
+  "file": "hidden-pygal-07.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Solution acidity across the workshop",
+  "value_label": "pH",
+  "size": [
+   782,
+   485
+  ],
+  "ticks": [
+   {
+    "value": 5,
+    "px": 413.47
+   },
+   {
+    "value": 6,
+    "px": 331.53
+   },
+   {
+    "value": 7,
+    "px": 249.6
+   },
+   {
+    "value": 8,
+    "px": 167.66
+   },
+   {
+    "value": 9,
+    "px": 85.72
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 6.25,
+    "px": [
+     98.21,
+     311.05
+    ]
+   },
+   {
+    "label": "2",
+    "value": 6.75,
+    "px": [
+     176.83,
+     270.08
+    ]
+   },
+   {
+    "label": "3",
+    "value": 7,
+    "px": [
+     255.46,
+     249.6
+    ]
+   },
+   {
+    "label": "4",
+    "value": 7.5,
+    "px": [
+     334.08,
+     208.63
+    ]
+   },
+   {
+    "label": "5",
+    "value": 7.25,
+    "px": [
+     412.71,
+     229.11
+    ]
+   },
+   {
+    "label": "6",
+    "value": 6.5,
+    "px": [
+     491.33,
+     290.56
+    ]
+   },
+   {
+    "label": "7",
+    "value": 6,
+    "px": [
+     569.95,
+     331.53
+    ]
+   },
+   {
+    "label": "8",
+    "value": 6.75,
+    "px": [
+     648.58,
+     270.08
+    ]
+   },
+   {
+    "label": "9",
+    "value": 7.75,
+    "px": [
+     727.2,
+     188.14
+    ]
+   }
+  ],
+  "plot_box": [
+   85.63,
+   79.16,
+   739.78,
+   420.03
+  ]
+ },
+ {
+  "id": "hidden-pygal-08",
+  "file": "hidden-pygal-08.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Temperature change during the night",
+  "value_label": "Degrees C",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 420.62
+   },
+   {
+    "value": -4,
+    "px": 359.08
+   },
+   {
+    "value": -2,
+    "px": 297.54
+   },
+   {
+    "value": 0,
+    "px": 236
+   },
+   {
+    "value": 2,
+    "px": 174.46
+   },
+   {
+    "value": 4,
+    "px": 112.92
+   },
+   {
+    "value": 6,
+    "px": 51.38
+   }
+  ],
+  "points": [
+   {
+    "label": "19:00",
+    "value": 3.5,
+    "px": [
+     82.11,
+     128.31
+    ]
+   },
+   {
+    "label": "20:00",
+    "value": 1.5,
+    "px": [
+     199.67,
+     189.85
+    ]
+   },
+   {
+    "label": "21:00",
+    "value": 0.25,
+    "px": [
+     317.24,
+     228.31
+    ]
+   },
+   {
+    "label": "22:00",
+    "value": -1.75,
+    "px": [
+     434.8,
+     289.85
+    ]
+   },
+   {
+    "label": "23:00",
+    "value": -3.25,
+    "px": [
+     552.36,
+     336
+    ]
+   },
+   {
+    "label": "00:00",
+    "value": -2.75,
+    "px": [
+     669.93,
+     320.62
+    ]
+   },
+   {
+    "label": "01:00",
+    "value": -4.25,
+    "px": [
+     787.49,
+     366.77
+    ]
+   }
+  ],
+  "plot_box": [
+   68,
+   44,
+   801.6,
+   428
+  ]
+ },
+ {
+  "id": "hidden-pygal-09",
+  "file": "hidden-pygal-09.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Practice survey returns by year",
+  "value_label": "Returns",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 420.62
+   },
+   {
+    "value": 1000,
+    "px": 346.77
+   },
+   {
+    "value": 2000,
+    "px": 272.92
+   },
+   {
+    "value": 3000,
+    "px": 199.08
+   },
+   {
+    "value": 4000,
+    "px": 125.23
+   },
+   {
+    "value": 5000,
+    "px": 51.38
+   }
+  ],
+  "points": [
+   {
+    "label": "2003",
+    "value": 1100,
+    "px": [
+     103.69,
+     339.38
+    ]
+   },
+   {
+    "label": "2004",
+    "value": 1850,
+    "px": [
+     189.27,
+     284
+    ]
+   },
+   {
+    "label": "2005",
+    "value": 2500,
+    "px": [
+     274.85,
+     236
+    ]
+   },
+   {
+    "label": "2006",
+    "value": 3000,
+    "px": [
+     360.42,
+     199.08
+    ]
+   },
+   {
+    "label": "2007",
+    "value": 2550,
+    "px": [
+     446,
+     232.31
+    ]
+   },
+   {
+    "label": "2008",
+    "value": 3700,
+    "px": [
+     531.58,
+     147.38
+    ]
+   },
+   {
+    "label": "2009",
+    "value": 3150,
+    "px": [
+     617.15,
+     188
+    ]
+   },
+   {
+    "label": "2010",
+    "value": 4000,
+    "px": [
+     702.73,
+     125.23
+    ]
+   },
+   {
+    "label": "2011",
+    "value": 3750,
+    "px": [
+     788.31,
+     143.69
+    ]
+   }
+  ],
+  "plot_box": [
+   90,
+   44,
+   802,
+   428
+  ]
+ },
+ {
+  "id": "hidden-pygal-10",
+  "file": "hidden-pygal-10.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Light reaching the back of a model room",
+  "value_label": "Light received",
+  "size": [
+   820,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 420.62
+   },
+   {
+    "value": 20,
+    "px": 346.77
+   },
+   {
+    "value": 40,
+    "px": 272.92
+   },
+   {
+    "value": 60,
+    "px": 199.08
+   },
+   {
+    "value": 80,
+    "px": 125.23
+   },
+   {
+    "value": 100,
+    "px": 51.38
+   }
+  ],
+  "points": [
+   {
+    "label": "Near",
+    "value": 90,
+    "px": [
+     95.83,
+     88.31
+    ]
+   },
+   {
+    "label": "Centre",
+    "value": 61,
+    "px": [
+     441.6,
+     195.38
+    ]
+   },
+   {
+    "label": "Far",
+    "value": 38,
+    "px": [
+     787.37,
+     280.31
+    ]
+   }
+  ],
+  "plot_box": [
+   82,
+   44,
+   801.2,
+   428
+  ],
+  "percentDivisor": 100
+ },
+ {
+  "id": "hidden-billboard-r01",
+  "file": "hidden-billboard-r01.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "grouped bars with two series"
+ },
+ {
+  "id": "hidden-pygal-r02",
+  "file": "hidden-pygal-r02.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "stacked bars with two series"
+ },
+ {
+  "id": "hidden-d3-r03",
+  "file": "hidden-d3-r03.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "logarithmic value axis"
+ },
+ {
+  "id": "hidden-billboard-r04",
+  "file": "hidden-billboard-r04.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "two independent value axes"
+ },
+ {
+  "id": "hidden-pygal-r05",
+  "file": "hidden-pygal-r05.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "pie chart"
+ },
+ {
+  "id": "hidden-d3-r06",
+  "file": "hidden-d3-r06.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "unconnected scatter points"
+ },
+ {
+  "id": "hidden-victory-r07",
+  "file": "hidden-victory-r07.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "numeric value-axis labels hidden"
+ },
+ {
+  "id": "hidden-billboard-r08",
+  "file": "hidden-billboard-r08.png",
+  "tool": "billboard",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "bottom crop removes part of the category labels"
+ },
+ {
+  "id": "hidden-d3-r09",
+  "file": "hidden-d3-r09.png",
+  "tool": "d3",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "left crop removes part of the category labels"
+ },
+ {
+  "id": "hidden-victory-r10",
+  "file": "hidden-victory-r10.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "top crop cuts the value axis and a line peak"
+ },
+ {
+  "id": "hidden-pygal-r11",
+  "file": "hidden-pygal-r11.png",
+  "tool": "pygal",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "raster downsampling makes the tick labels illegible"
+ },
+ {
+  "id": "hidden-victory-r12",
+  "file": "hidden-victory-r12.png",
+  "tool": "victory",
+  "split": "hidden",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "two overlaid line series"
+ }
+]

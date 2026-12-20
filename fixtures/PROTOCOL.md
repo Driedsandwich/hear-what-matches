@@ -19,8 +19,13 @@ If 3 is missed, the promise of the product changes and that is decided before an
 | Version | Hidden set | Wrong pairs accepted | Out of scope refused | Correct rows confirmed | Verdict |
 |---|---|---|---|---|---|
 | 1 (175fb58, 2026-12-21 04:29 JST) | LibreOffice Calc, gnuplot, Observable Plot, Recharts; 40 supported + 12 not | 0 / 3,931 on the 28 accepted charts | 9 / 12 | 156 / 278 (56%) | missed lines 2 and 3 |
+| 2 (93e8d9a, 2026-12-21 05:04 JST) | D3, Billboard.js, Victory, pygal; 40 supported + 12 not | 0 / 6,860 on the 30 accepted charts | 12 / 12 | 203 / 283 (72%) | met all three lines |
 
 The first hidden set is spent and has moved to `fixtures/external`.
+
+Seven percent-axis charts in the second hidden set were flagged as such before the run, so that the harness also tried mixed 90 / 0.9 tables on them. Their values were not changed.
+
+The second hidden set is the reported result. The core is frozen at 93e8d9a. If the core changes in a way that can change a verdict, the number above no longer describes it and a new hidden set is needed.
 
 ## Clarified for version 2 (before it was written)
 
