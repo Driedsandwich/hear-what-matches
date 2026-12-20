@@ -13,3 +13,19 @@ The checker goes into the product as designed when, on the hidden set:
 3. correct rows confirmed: at least 60% of all rows in supported charts, with refused charts counted as misses.
 
 If 3 is missed, the promise of the product changes and that is decided before any screen is built on it.
+
+## Results
+
+| Version | Hidden set | Wrong pairs accepted | Out of scope refused | Correct rows confirmed | Verdict |
+|---|---|---|---|---|---|
+| 1 (175fb58, 2026-12-21 04:29 JST) | LibreOffice Calc, gnuplot, Observable Plot, Recharts; 40 supported + 12 not | 0 / 3,931 on the 28 accepted charts | 9 / 12 | 156 / 278 (56%) | missed lines 2 and 3 |
+
+The first hidden set is spent and has moved to `fixtures/external`.
+
+## Clarified for version 2 (before it was written)
+
+- A percent axis may be claimed as 90 or as 0.9. One table must use one convention for all its rows.
+- Value ticks that are unevenly spaced but sit on a straight line are readable, so such a chart is in scope. Two of the three charts that version 1 did not refuse were of this kind or had uneven categories; the score above is not changed by this.
+- Categories that are unevenly spaced are in scope and must be reported as such, because equal steps in sound would change the slope.
+- A mark that touches the edge of the picture or of a cropped axis is unreadable.
+- Version 2 is a second attempt. It gets a new hidden set from tools not used before, the same three lines, and the number of attempts is stated wherever the result is quoted.

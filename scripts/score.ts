@@ -7,7 +7,7 @@ import { createChartOcr } from '../src/ocr/index.js';
 import { loadRaster } from './images.js';
 
 export type Split = 'odd' | 'even' | 'all';
-export type ExternalSplit = 'dev' | 'held-out';
+export type ExternalSplit = 'dev' | 'held-out' | 'hidden';
 
 interface TruthPoint extends ClaimRow {
   px?: [number, number];
@@ -128,8 +128,7 @@ export async function scoreFixtures(split: Split = 'all') {
   };
 }
 
-export async function scoreExternal(split: ExternalSplit) {
-  const dir = new URL('../fixtures/external/', import.meta.url);
+export async function scoreExternal(split: ExternalSplit, dir = new URL('../fixtures/external/', import.meta.url)) {
   const fixtures: ExternalFixture[] = JSON.parse(await readFile(new URL('truth.json', dir), 'utf8'));
   const selected = fixtures.filter(fixture => fixture.split === split);
   if (!selected.length) throw new Error(`Empty external split: ${split}`);

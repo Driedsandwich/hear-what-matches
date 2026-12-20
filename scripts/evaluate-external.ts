@@ -1,17 +1,20 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { scoreExternal } from './score.js';
 
-const { values: { split, out } } = parseArgs({
-  options: { split: { type: 'string' }, out: { type: 'string' } },
+const { values: { split, out, dir: folder } } = parseArgs({
+  options: { split: { type: 'string' }, out: { type: 'string' }, dir: { type: 'string' } },
 });
-if (!out || (split !== 'dev' && split !== 'held-out' && split !== 'both')) {
-  throw new Error('Usage: tsx scripts/evaluate-external.ts --split dev|held-out|both --out file');
+if (!out || (split !== 'dev' && split !== 'held-out' && split !== 'hidden' && split !== 'both') || (split === 'hidden' && !folder)) {
+  throw new Error('Usage: tsx scripts/evaluate-external.ts --split dev|held-out|both --out file, or --split hidden --dir folder --out file');
 }
-const splits: readonly ('dev' | 'held-out')[] = split === 'both' ? ['dev', 'held-out'] as const : [split];
+const dir = folder ? pathToFileURL(resolve(folder) + '/') : new URL('../fixtures/external/', import.meta.url);
+const splits: readonly ('dev' | 'held-out' | 'hidden')[] = split === 'both' ? ['dev', 'held-out'] as const : [split];
 const reports = [];
 for (const name of splits) {
-  const { charts, ...aggregate } = await scoreExternal(name);
+  const { charts, ...aggregate } = await scoreExternal(name, dir);
   if (charts) await writeFile(out.replace(/(?:\.json)?$/, '.dev-details.json'),
     JSON.stringify(charts, null, 2) + '\n');
   reports.push([name, aggregate]);
@@ -24,6 +27,6 @@ for (const name of splits) {
     'Refused supported': `${score.C.refusedCharts}/${score.C.supportedCharts}`,
   }])));
 }
-const truth = new URL('../fixtures/external/truth.json', import.meta.url);
+const truth = new URL('truth.json', dir);
 const fixtureCount = JSON.parse(await readFile(truth, 'utf8')).length;
 await writeFile(out, JSON.stringify({ fixtureCount, splits: Object.fromEntries(reports) }, null, 2) + '\n');

@@ -2969,5 +2969,4299 @@
     "value": -2.3
    }
   ]
+ },
+ {
+  "id": "calc-v01",
+  "file": "calc-v01.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Seedlings beside the classroom",
+  "value_label": "Seedlings",
+  "size": [
+   591,
+   392
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 359.33
+   },
+   {
+    "value": 4,
+    "px": 298.92
+   },
+   {
+    "value": 8,
+    "px": 238.52
+   },
+   {
+    "value": 12,
+    "px": 178.12
+   },
+   {
+    "value": 16,
+    "px": 117.71
+   },
+   {
+    "value": 20,
+    "px": 57.31
+   }
+  ],
+  "points": [
+   {
+    "label": "Alder",
+    "value": 14,
+    "px": [
+     116.13,
+     147.91
+    ]
+   },
+   {
+    "label": "Pine",
+    "value": 8,
+    "px": [
+     217.29,
+     238.52
+    ]
+   },
+   {
+    "label": "Beech",
+    "value": 18,
+    "px": [
+     318.44,
+     87.51
+    ]
+   },
+   {
+    "label": "Fir",
+    "value": 10,
+    "px": [
+     419.59,
+     208.32
+    ]
+   },
+   {
+    "label": "Larch",
+    "value": 6,
+    "px": [
+     520.75,
+     268.72
+    ]
+   }
+  ],
+  "plot_box": [
+   65.55,
+   57.31,
+   571.33,
+   359.33
+  ]
+ },
+ {
+  "id": "calc-v02",
+  "file": "calc-v02.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Changes in water level",
+  "value_label": "Centimetres",
+  "size": [
+   708,
+   514
+  ],
+  "ticks": [
+   {
+    "value": -4,
+    "px": 444.03
+   },
+   {
+    "value": -2,
+    "px": 379.12
+   },
+   {
+    "value": 0,
+    "px": 314.22
+   },
+   {
+    "value": 2,
+    "px": 249.31
+   },
+   {
+    "value": 4,
+    "px": 184.4
+   },
+   {
+    "value": 6,
+    "px": 119.49
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": -3,
+    "px": [
+     142.86,
+     411.58
+    ]
+   },
+   {
+    "label": "Tue",
+    "value": 2,
+    "px": [
+     233.91,
+     249.31
+    ]
+   },
+   {
+    "label": "Wed",
+    "value": -1,
+    "px": [
+     324.95,
+     346.67
+    ]
+   },
+   {
+    "label": "Thu",
+    "value": 4,
+    "px": [
+     416.0,
+     184.4
+    ]
+   },
+   {
+    "label": "Fri",
+    "value": -2,
+    "px": [
+     507.05,
+     379.12
+    ]
+   },
+   {
+    "label": "Sat",
+    "value": 3,
+    "px": [
+     598.09,
+     216.85
+    ]
+   }
+  ],
+  "plot_box": [
+   97.33,
+   119.49,
+   643.62,
+   444.03
+  ]
+ },
+ {
+  "id": "calc-v03",
+  "file": "calc-v03.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Footsteps during a field survey",
+  "value_label": "Steps",
+  "size": [
+   679,
+   450
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 412.74
+   },
+   {
+    "value": 1000,
+    "px": 343.33
+   },
+   {
+    "value": 2000,
+    "px": 273.91
+   },
+   {
+    "value": 3000,
+    "px": 204.5
+   },
+   {
+    "value": 4000,
+    "px": 135.09
+   },
+   {
+    "value": 5000,
+    "px": 65.67
+   }
+  ],
+  "points": [
+   {
+    "label": "11",
+    "value": 1500,
+    "px": [
+     162.39,
+     308.62
+    ]
+   },
+   {
+    "label": "12",
+    "value": 3500,
+    "px": [
+     303.4,
+     169.79
+    ]
+   },
+   {
+    "label": "13",
+    "value": 2500,
+    "px": [
+     444.4,
+     239.21
+    ]
+   },
+   {
+    "label": "14",
+    "value": 4500,
+    "px": [
+     585.41,
+     100.38
+    ]
+   }
+  ],
+  "plot_box": [
+   91.89,
+   65.67,
+   655.91,
+   412.74
+  ]
+ },
+ {
+  "id": "calc-v04",
+  "file": "calc-v04.jpg",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Rinse water by test",
+  "value_label": "Litres",
+  "size": [
+   697,
+   468
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 410.41
+   },
+   {
+    "value": 1,
+    "px": 327.27
+   },
+   {
+    "value": 2,
+    "px": 244.13
+   },
+   {
+    "value": 3,
+    "px": 160.99
+   },
+   {
+    "value": 4,
+    "px": 77.86
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 1,
+    "px": [
+     115.02,
+     327.27
+    ]
+   },
+   {
+    "label": "2",
+    "value": 2.5,
+    "px": [
+     177.67,
+     202.56
+    ]
+   },
+   {
+    "label": "3",
+    "value": 1.5,
+    "px": [
+     240.33,
+     285.7
+    ]
+   },
+   {
+    "label": "4",
+    "value": 3,
+    "px": [
+     302.98,
+     160.99
+    ]
+   },
+   {
+    "label": "5",
+    "value": 2,
+    "px": [
+     365.63,
+     244.13
+    ]
+   },
+   {
+    "label": "6",
+    "value": 1,
+    "px": [
+     428.29,
+     327.27
+    ]
+   },
+   {
+    "label": "7",
+    "value": 3.5,
+    "px": [
+     490.94,
+     119.42
+    ]
+   },
+   {
+    "label": "8",
+    "value": 1.5,
+    "px": [
+     553.59,
+     285.7
+    ]
+   },
+   {
+    "label": "9",
+    "value": 2.5,
+    "px": [
+     616.25,
+     202.56
+    ]
+   }
+  ],
+  "plot_box": [
+   83.69,
+   77.86,
+   647.57,
+   410.41
+  ]
+ },
+ {
+  "id": "calc-h01",
+  "file": "calc-h01.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Time to sort mineral samples",
+  "value_label": "Minutes",
+  "size": [
+   591,
+   392
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 114.14
+   },
+   {
+    "value": 3,
+    "px": 189.34
+   },
+   {
+    "value": 6,
+    "px": 264.53
+   },
+   {
+    "value": 9,
+    "px": 339.72
+   },
+   {
+    "value": 12,
+    "px": 414.92
+   },
+   {
+    "value": 15,
+    "px": 490.11
+   },
+   {
+    "value": 18,
+    "px": 565.3
+   }
+  ],
+  "points": [
+   {
+    "label": "Fine sediment tray",
+    "value": 9,
+    "px": [
+     339.72,
+     115.21
+    ]
+   },
+   {
+    "label": "Mixed pebble tray",
+    "value": 15,
+    "px": [
+     490.11,
+     208.66
+    ]
+   },
+   {
+    "label": "Large crystal tray",
+    "value": 6,
+    "px": [
+     264.53,
+     302.11
+    ]
+   }
+  ],
+  "plot_box": [
+   114.14,
+   68.49,
+   565.3,
+   348.84
+  ]
+ },
+ {
+  "id": "calc-h02",
+  "file": "calc-h02.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Model bridge load tests",
+  "value_label": "Newtons",
+  "size": [
+   521,
+   349
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 59.84
+   },
+   {
+    "value": 15,
+    "px": 144.18
+   },
+   {
+    "value": 30,
+    "px": 228.52
+   },
+   {
+    "value": 45,
+    "px": 312.87
+   },
+   {
+    "value": 60,
+    "px": 397.21
+   },
+   {
+    "value": 75,
+    "px": 481.55
+   }
+  ],
+  "points": [
+   {
+    "label": "Beam",
+    "value": 30,
+    "px": [
+     228.52,
+     89.74
+    ]
+   },
+   {
+    "label": "Arch",
+    "value": 45,
+    "px": [
+     312.87,
+     136.11
+    ]
+   },
+   {
+    "label": "Truss",
+    "value": 65,
+    "px": [
+     425.32,
+     182.48
+    ]
+   },
+   {
+    "label": "Frame",
+    "value": 35,
+    "px": [
+     256.64,
+     228.85
+    ]
+   },
+   {
+    "label": "Fold",
+    "value": 55,
+    "px": [
+     369.09,
+     275.23
+    ]
+   }
+  ],
+  "plot_box": [
+   59.84,
+   66.55,
+   481.55,
+   298.41
+  ]
+ },
+ {
+  "id": "calc-h03",
+  "file": "calc-h03.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Winter reading log",
+  "value_label": "Pages",
+  "size": [
+   679,
+   450
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 65.4
+   },
+   {
+    "value": 20,
+    "px": 181.43
+   },
+   {
+    "value": 40,
+    "px": 297.46
+   },
+   {
+    "value": 60,
+    "px": 413.49
+   },
+   {
+    "value": 80,
+    "px": 529.51
+   },
+   {
+    "value": 100,
+    "px": 645.54
+   }
+  ],
+  "points": [
+   {
+    "label": "Rocks",
+    "value": 40,
+    "px": [
+     297.46,
+     101.53
+    ]
+   },
+   {
+    "label": "Bogs",
+    "value": 65,
+    "px": [
+     442.49,
+     147.56
+    ]
+   },
+   {
+    "label": "Clouds",
+    "value": 35,
+    "px": [
+     268.45,
+     193.58
+    ]
+   },
+   {
+    "label": "Soil",
+    "value": 75,
+    "px": [
+     500.51,
+     239.6
+    ]
+   },
+   {
+    "label": "Seeds",
+    "value": 60,
+    "px": [
+     413.49,
+     285.62
+    ]
+   },
+   {
+    "label": "Tides",
+    "value": 55,
+    "px": [
+     384.48,
+     331.65
+    ]
+   },
+   {
+    "label": "Dunes",
+    "value": 20,
+    "px": [
+     181.43,
+     377.67
+    ]
+   }
+  ],
+  "plot_box": [
+   65.4,
+   78.52,
+   645.54,
+   400.68
+  ]
+ },
+ {
+  "id": "calc-l01",
+  "file": "calc-l01.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Visitors to the classroom exhibit",
+  "value_label": "Visitors",
+  "size": [
+   723,
+   479
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 439.44
+   },
+   {
+    "value": 20,
+    "px": 347.05
+   },
+   {
+    "value": 40,
+    "px": 254.65
+   },
+   {
+    "value": 60,
+    "px": 162.25
+   },
+   {
+    "value": 80,
+    "px": 69.86
+   }
+  ],
+  "points": [
+   {
+    "label": "2016",
+    "value": 20,
+    "px": [
+     118.96,
+     347.05
+    ]
+   },
+   {
+    "label": "2017",
+    "value": 30,
+    "px": [
+     196.32,
+     300.85
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 25,
+    "px": [
+     273.69,
+     323.95
+    ]
+   },
+   {
+    "label": "2019",
+    "value": 45,
+    "px": [
+     351.06,
+     231.55
+    ]
+   },
+   {
+    "label": "2020",
+    "value": 35,
+    "px": [
+     428.42,
+     277.75
+    ]
+   },
+   {
+    "label": "2021",
+    "value": 60,
+    "px": [
+     505.79,
+     162.25
+    ]
+   },
+   {
+    "label": "2022",
+    "value": 50,
+    "px": [
+     583.15,
+     208.45
+    ]
+   },
+   {
+    "label": "2023",
+    "value": 65,
+    "px": [
+     660.52,
+     139.15
+    ]
+   }
+  ],
+  "plot_box": [
+   80.27,
+   69.86,
+   699.2,
+   439.44
+  ]
+ },
+ {
+  "id": "calc-l02",
+  "file": "calc-l02.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Soil moisture after watering",
+  "value_label": "Moisture",
+  "size": [
+   1265,
+   834
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 687.24
+   },
+   {
+    "value": 20,
+    "px": 577.32
+   },
+   {
+    "value": 40,
+    "px": 467.39
+   },
+   {
+    "value": 60,
+    "px": 357.47
+   },
+   {
+    "value": 80,
+    "px": 247.54
+   },
+   {
+    "value": 100,
+    "px": 137.62
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 85,
+    "px": [
+     266.06,
+     220.06
+    ]
+   },
+   {
+    "label": "1",
+    "value": 70,
+    "px": [
+     406.31,
+     302.51
+    ]
+   },
+   {
+    "label": "2",
+    "value": 65,
+    "px": [
+     546.55,
+     329.99
+    ]
+   },
+   {
+    "label": "3",
+    "value": 50,
+    "px": [
+     686.8,
+     412.43
+    ]
+   },
+   {
+    "label": "4",
+    "value": 40,
+    "px": [
+     827.04,
+     467.39
+    ]
+   },
+   {
+    "label": "5",
+    "value": 35,
+    "px": [
+     967.29,
+     494.87
+    ]
+   },
+   {
+    "label": "6",
+    "value": 30,
+    "px": [
+     1107.53,
+     522.36
+    ]
+   }
+  ],
+  "plot_box": [
+   195.94,
+   137.62,
+   1177.65,
+   687.24
+  ]
+ },
+ {
+  "id": "calc-l03",
+  "file": "calc-l03.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Mass lost as clay dries",
+  "value_label": "Grams",
+  "size": [
+   635,
+   421
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 386.03
+   },
+   {
+    "value": 1,
+    "px": 331.94
+   },
+   {
+    "value": 2,
+    "px": 277.85
+   },
+   {
+    "value": 3,
+    "px": 223.76
+   },
+   {
+    "value": 4,
+    "px": 169.67
+   },
+   {
+    "value": 5,
+    "px": 115.58
+   },
+   {
+    "value": 6,
+    "px": 61.49
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 0.5,
+    "px": [
+     109.53,
+     358.99
+    ]
+   },
+   {
+    "label": "2",
+    "value": 2,
+    "px": [
+     201.18,
+     277.85
+    ]
+   },
+   {
+    "label": "3",
+    "value": 3.5,
+    "px": [
+     292.83,
+     196.72
+    ]
+   },
+   {
+    "label": "4",
+    "value": 4,
+    "px": [
+     384.49,
+     169.67
+    ]
+   },
+   {
+    "label": "5",
+    "value": 4.5,
+    "px": [
+     476.14,
+     142.63
+    ]
+   },
+   {
+    "label": "6",
+    "value": 5,
+    "px": [
+     567.79,
+     115.58
+    ]
+   }
+  ],
+  "plot_box": [
+   63.7,
+   61.49,
+   613.62,
+   386.03
+  ]
+ },
+ {
+  "id": "calc-r01",
+  "file": "calc-r01.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "grouped bars with two series"
+ },
+ {
+  "id": "calc-r02",
+  "file": "calc-r02.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "stacked bars with two series"
+ },
+ {
+  "id": "calc-r03",
+  "file": "calc-r03.png",
+  "tool": "calc",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "pie chart"
+ },
+ {
+  "id": "gnuplot-v01",
+  "file": "gnuplot-v01.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Ice melted on four surfaces",
+  "value_label": "Grams",
+  "size": [
+   634,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 303.72
+   },
+   {
+    "value": 10,
+    "px": 261.64
+   },
+   {
+    "value": 20,
+    "px": 219.55
+   },
+   {
+    "value": 30,
+    "px": 177.47
+   },
+   {
+    "value": 40,
+    "px": 135.38
+   },
+   {
+    "value": 50,
+    "px": 93.3
+   },
+   {
+    "value": 60,
+    "px": 51.21
+   }
+  ],
+  "points": [
+   {
+    "label": "Slate",
+    "value": 45,
+    "px": [
+     180.18,
+     114.34
+    ]
+   },
+   {
+    "label": "Cork",
+    "value": 25,
+    "px": [
+     295.06,
+     198.51
+    ]
+   },
+   {
+    "label": "Glass",
+    "value": 55,
+    "px": [
+     409.94,
+     72.26
+    ]
+   },
+   {
+    "label": "Foil",
+    "value": 35,
+    "px": [
+     524.81,
+     156.43
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   588.0,
+   303.72
+  ]
+ },
+ {
+  "id": "gnuplot-v02",
+  "file": "gnuplot-v02.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Pocket compass offsets",
+  "value_label": "Degrees",
+  "size": [
+   720,
+   401
+  ],
+  "ticks": [
+   {
+    "value": -4,
+    "px": 331.72
+   },
+   {
+    "value": -2,
+    "px": 275.62
+   },
+   {
+    "value": 0,
+    "px": 219.52
+   },
+   {
+    "value": 2,
+    "px": 163.42
+   },
+   {
+    "value": 4,
+    "px": 107.32
+   },
+   {
+    "value": 6,
+    "px": 51.21
+   }
+  ],
+  "points": [
+   {
+    "label": "A",
+    "value": 2,
+    "px": [
+     147.33,
+     163.42
+    ]
+   },
+   {
+    "label": "B",
+    "value": -1,
+    "px": [
+     202.48,
+     247.57
+    ]
+   },
+   {
+    "label": "C",
+    "value": 3,
+    "px": [
+     257.63,
+     135.37
+    ]
+   },
+   {
+    "label": "D",
+    "value": -2,
+    "px": [
+     312.78,
+     275.62
+    ]
+   },
+   {
+    "label": "E",
+    "value": -3,
+    "px": [
+     367.92,
+     303.67
+    ]
+   },
+   {
+    "label": "F",
+    "value": 1,
+    "px": [
+     423.07,
+     191.47
+    ]
+   },
+   {
+    "label": "G",
+    "value": 4,
+    "px": [
+     478.22,
+     107.32
+    ]
+   },
+   {
+    "label": "H",
+    "value": -2,
+    "px": [
+     533.37,
+     275.62
+    ]
+   },
+   {
+    "label": "I",
+    "value": 2,
+    "px": [
+     588.52,
+     163.42
+    ]
+   },
+   {
+    "label": "J",
+    "value": -1,
+    "px": [
+     643.66,
+     247.57
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   674.0,
+   331.72
+  ]
+ },
+ {
+  "id": "gnuplot-v03",
+  "file": "gnuplot-v03.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Water saved by garden groups",
+  "value_label": "Litres",
+  "size": [
+   722,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 275.72
+   },
+   {
+    "value": 1000,
+    "px": 230.82
+   },
+   {
+    "value": 2000,
+    "px": 185.92
+   },
+   {
+    "value": 3000,
+    "px": 141.02
+   },
+   {
+    "value": 4000,
+    "px": 96.12
+   },
+   {
+    "value": 5000,
+    "px": 51.21
+   }
+  ],
+  "points": [
+   {
+    "label": "Sun Bed",
+    "value": 2100,
+    "px": [
+     177.28,
+     181.43
+    ]
+   },
+   {
+    "label": "Stone Bed",
+    "value": 3000,
+    "px": [
+     286.89,
+     141.02
+    ]
+   },
+   {
+    "label": "Shade Bed",
+    "value": 1700,
+    "px": [
+     396.5,
+     199.39
+    ]
+   },
+   {
+    "label": "West Bed",
+    "value": 2600,
+    "px": [
+     506.1,
+     158.98
+    ]
+   },
+   {
+    "label": "Wall Bed",
+    "value": 3900,
+    "px": [
+     615.71,
+     100.61
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   676.0,
+   275.72
+  ]
+ },
+ {
+  "id": "gnuplot-h01",
+  "file": "gnuplot-h01.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Wind vane readings by station",
+  "value_label": "Degrees",
+  "size": [
+   590,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 261.0
+   },
+   {
+    "value": 30,
+    "px": 308.17
+   },
+   {
+    "value": 60,
+    "px": 355.33
+   },
+   {
+    "value": 90,
+    "px": 402.5
+   },
+   {
+    "value": 120,
+    "px": 449.66
+   },
+   {
+    "value": 150,
+    "px": 496.83
+   },
+   {
+    "value": 180,
+    "px": 544.0
+   }
+  ],
+  "points": [
+   {
+    "label": "North classroom window",
+    "value": 45,
+    "px": [
+     331.75,
+     85.09
+    ]
+   },
+   {
+    "label": "Low courtyard wall",
+    "value": 90,
+    "px": [
+     402.5,
+     146.67
+    ]
+   },
+   {
+    "label": "Gate beside the play area",
+    "value": 135,
+    "px": [
+     473.25,
+     208.26
+    ]
+   },
+   {
+    "label": "Path below the garden",
+    "value": 60,
+    "px": [
+     355.33,
+     269.85
+    ]
+   }
+  ],
+  "plot_box": [
+   261.0,
+   51.21,
+   544.0,
+   303.72
+  ]
+ },
+ {
+  "id": "gnuplot-h02",
+  "file": "gnuplot-h02.jpg",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Volume displaced by model boats",
+  "value_label": "Millilitres",
+  "size": [
+   617,
+   398
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 123.37
+   },
+   {
+    "value": 20,
+    "px": 229.42
+   },
+   {
+    "value": 40,
+    "px": 335.47
+   },
+   {
+    "value": 60,
+    "px": 441.52
+   },
+   {
+    "value": 80,
+    "px": 547.57
+   }
+  ],
+  "points": [
+   {
+    "label": "A2",
+    "value": 30,
+    "px": [
+     282.45,
+     78.25
+    ]
+   },
+   {
+    "label": "B2",
+    "value": 50,
+    "px": [
+     388.49,
+     109.43
+    ]
+   },
+   {
+    "label": "C2",
+    "value": 40,
+    "px": [
+     335.47,
+     140.6
+    ]
+   },
+   {
+    "label": "D2",
+    "value": 65,
+    "px": [
+     468.03,
+     171.78
+    ]
+   },
+   {
+    "label": "E2",
+    "value": 45,
+    "px": [
+     361.98,
+     202.96
+    ]
+   },
+   {
+    "label": "F2",
+    "value": 35,
+    "px": [
+     308.96,
+     234.13
+    ]
+   },
+   {
+    "label": "G2",
+    "value": 55,
+    "px": [
+     415.01,
+     265.31
+    ]
+   },
+   {
+    "label": "H2",
+    "value": 25,
+    "px": [
+     255.93,
+     296.48
+    ]
+   }
+  ],
+  "plot_box": [
+   123.37,
+   61.11,
+   547.57,
+   313.63
+  ]
+ },
+ {
+  "id": "gnuplot-h03",
+  "file": "gnuplot-h03.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Temperature change from noon",
+  "value_label": "Degrees C",
+  "size": [
+   678,
+   345
+  ],
+  "ticks": [
+   {
+    "value": -4,
+    "px": 117.0
+   },
+   {
+    "value": -2,
+    "px": 245.75
+   },
+   {
+    "value": 0,
+    "px": 374.5
+   },
+   {
+    "value": 2,
+    "px": 503.25
+   },
+   {
+    "value": 4,
+    "px": 632.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Pond",
+    "value": -2.5,
+    "px": [
+     213.56,
+     75.43
+    ]
+   },
+   {
+    "label": "Path",
+    "value": 1.5,
+    "px": [
+     471.06,
+     119.45
+    ]
+   },
+   {
+    "label": "Lawn",
+    "value": -1,
+    "px": [
+     310.12,
+     163.47
+    ]
+   },
+   {
+    "label": "Deck",
+    "value": 3.5,
+    "px": [
+     599.81,
+     207.49
+    ]
+   },
+   {
+    "label": "Wall",
+    "value": 2,
+    "px": [
+     503.25,
+     251.51
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   632.0,
+   275.72
+  ]
+ },
+ {
+  "id": "gnuplot-h04",
+  "file": "gnuplot-h04.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Fraction passing each sieve",
+  "value_label": "Passing",
+  "size": [
+   722,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 117.0
+   },
+   {
+    "value": 20,
+    "px": 228.8
+   },
+   {
+    "value": 40,
+    "px": 340.6
+   },
+   {
+    "value": 60,
+    "px": 452.4
+   },
+   {
+    "value": 80,
+    "px": 564.2
+   },
+   {
+    "value": 100,
+    "px": 676.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Mesh 1",
+    "value": 90,
+    "px": [
+     620.1,
+     73.98
+    ]
+   },
+   {
+    "label": "Mesh 2",
+    "value": 70,
+    "px": [
+     508.3,
+     115.38
+    ]
+   },
+   {
+    "label": "Mesh 3",
+    "value": 50,
+    "px": [
+     396.5,
+     156.77
+    ]
+   },
+   {
+    "label": "Mesh 4",
+    "value": 40,
+    "px": [
+     340.6,
+     198.16
+    ]
+   },
+   {
+    "label": "Mesh 5",
+    "value": 25,
+    "px": [
+     256.75,
+     239.56
+    ]
+   },
+   {
+    "label": "Mesh 6",
+    "value": 10,
+    "px": [
+     172.9,
+     280.95
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   676.0,
+   303.72
+  ]
+ },
+ {
+  "id": "gnuplot-l01",
+  "file": "gnuplot-l01.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Spring pond depth",
+  "value_label": "Metres",
+  "size": [
+   793,
+   494
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 389.72
+   },
+   {
+    "value": 1,
+    "px": 319.59
+   },
+   {
+    "value": 2,
+    "px": 249.47
+   },
+   {
+    "value": 3,
+    "px": 179.34
+   },
+   {
+    "value": 4,
+    "px": 109.21
+   }
+  ],
+  "points": [
+   {
+    "label": "2007",
+    "value": 1,
+    "px": [
+     180.66,
+     319.59
+    ]
+   },
+   {
+    "label": "2008",
+    "value": 1.5,
+    "px": [
+     241.87,
+     284.53
+    ]
+   },
+   {
+    "label": "2009",
+    "value": 2.5,
+    "px": [
+     303.08,
+     214.4
+    ]
+   },
+   {
+    "label": "2010",
+    "value": 2,
+    "px": [
+     364.29,
+     249.47
+    ]
+   },
+   {
+    "label": "2011",
+    "value": 3.5,
+    "px": [
+     425.5,
+     144.28
+    ]
+   },
+   {
+    "label": "2012",
+    "value": 3,
+    "px": [
+     486.71,
+     179.34
+    ]
+   },
+   {
+    "label": "2013",
+    "value": 2,
+    "px": [
+     547.91,
+     249.47
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 1.5,
+    "px": [
+     609.12,
+     284.53
+    ]
+   },
+   {
+    "label": "2015",
+    "value": 2.5,
+    "px": [
+     670.33,
+     214.4
+    ]
+   }
+  ],
+  "plot_box": [
+   147.0,
+   109.21,
+   704.0,
+   389.72
+  ]
+ },
+ {
+  "id": "gnuplot-l02",
+  "file": "gnuplot-l02.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Length of a noon shadow",
+  "value_label": "Centimetres",
+  "size": [
+   634,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 40,
+    "px": 275.72
+   },
+   {
+    "value": 60,
+    "px": 219.59
+   },
+   {
+    "value": 80,
+    "px": 163.47
+   },
+   {
+    "value": 100,
+    "px": 107.34
+   },
+   {
+    "value": 120,
+    "px": 51.21
+   }
+  ],
+  "points": [
+   {
+    "label": "Sep",
+    "value": 65,
+    "px": [
+     153.49,
+     205.56
+    ]
+   },
+   {
+    "label": "Oct",
+    "value": 80,
+    "px": [
+     219.82,
+     163.47
+    ]
+   },
+   {
+    "label": "Nov",
+    "value": 100,
+    "px": [
+     286.16,
+     107.34
+    ]
+   },
+   {
+    "label": "Dec",
+    "value": 115,
+    "px": [
+     352.5,
+     65.25
+    ]
+   },
+   {
+    "label": "Jan",
+    "value": 110,
+    "px": [
+     418.83,
+     79.28
+    ]
+   },
+   {
+    "label": "Feb",
+    "value": 90,
+    "px": [
+     485.17,
+     135.4
+    ]
+   },
+   {
+    "label": "Mar",
+    "value": 70,
+    "px": [
+     551.51,
+     191.53
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   588.0,
+   275.72
+  ]
+ },
+ {
+  "id": "gnuplot-l03",
+  "file": "gnuplot-l03.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Bubbles counted each minute",
+  "value_label": "Bubbles",
+  "size": [
+   720,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 303.72
+   },
+   {
+    "value": 5,
+    "px": 261.64
+   },
+   {
+    "value": 10,
+    "px": 219.55
+   },
+   {
+    "value": 15,
+    "px": 177.47
+   },
+   {
+    "value": 20,
+    "px": 135.38
+   },
+   {
+    "value": 25,
+    "px": 93.3
+   },
+   {
+    "value": 30,
+    "px": 51.21
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 6,
+    "px": [
+     138.73,
+     253.22
+    ]
+   },
+   {
+    "label": "2",
+    "value": 10,
+    "px": [
+     178.23,
+     219.55
+    ]
+   },
+   {
+    "label": "3",
+    "value": 8,
+    "px": [
+     217.73,
+     236.39
+    ]
+   },
+   {
+    "label": "4",
+    "value": 14,
+    "px": [
+     257.24,
+     185.88
+    ]
+   },
+   {
+    "label": "5",
+    "value": 12,
+    "px": [
+     296.74,
+     202.72
+    ]
+   },
+   {
+    "label": "6",
+    "value": 18,
+    "px": [
+     336.24,
+     152.22
+    ]
+   },
+   {
+    "label": "7",
+    "value": 16,
+    "px": [
+     375.75,
+     169.05
+    ]
+   },
+   {
+    "label": "8",
+    "value": 22,
+    "px": [
+     415.25,
+     118.55
+    ]
+   },
+   {
+    "label": "9",
+    "value": 20,
+    "px": [
+     454.75,
+     135.38
+    ]
+   },
+   {
+    "label": "10",
+    "value": 18,
+    "px": [
+     494.26,
+     152.22
+    ]
+   },
+   {
+    "label": "11",
+    "value": 24,
+    "px": [
+     533.76,
+     101.72
+    ]
+   },
+   {
+    "label": "12",
+    "value": 22,
+    "px": [
+     573.26,
+     118.55
+    ]
+   },
+   {
+    "label": "13",
+    "value": 26,
+    "px": [
+     612.77,
+     84.88
+    ]
+   },
+   {
+    "label": "14",
+    "value": 20,
+    "px": [
+     652.27,
+     135.38
+    ]
+   }
+  ],
+  "plot_box": [
+   117.0,
+   51.21,
+   674.0,
+   303.72
+  ]
+ },
+ {
+  "id": "gnuplot-r01",
+  "file": "gnuplot-r01.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "logarithmic value axis"
+ },
+ {
+  "id": "gnuplot-r02",
+  "file": "gnuplot-r02.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "two independent value axes"
+ },
+ {
+  "id": "gnuplot-r03",
+  "file": "gnuplot-r03.png",
+  "tool": "gnuplot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "unequally spaced tick marks on the value axis",
+  "note": "values are readable: the tick labels sit on a straight line; moved out of the refusal count in version 2"
+ },
+ {
+  "id": "plot-v01",
+  "file": "plot-v01.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Cardboard pieces per design",
+  "value_label": "Pieces",
+  "size": [
+   678,
+   401
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 356.0
+   },
+   {
+    "value": 5,
+    "px": 282.75
+   },
+   {
+    "value": 10,
+    "px": 209.5
+   },
+   {
+    "value": 15,
+    "px": 136.25
+   },
+   {
+    "value": 20,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "A",
+    "value": 6,
+    "px": [
+     118.0,
+     268.1
+    ]
+   },
+   {
+    "label": "B",
+    "value": 14,
+    "px": [
+     198.0,
+     150.9
+    ]
+   },
+   {
+    "label": "C",
+    "value": 10,
+    "px": [
+     278.0,
+     209.5
+    ]
+   },
+   {
+    "label": "D",
+    "value": 8,
+    "px": [
+     358.0,
+     238.8
+    ]
+   },
+   {
+    "label": "E",
+    "value": 16,
+    "px": [
+     438.0,
+     121.6
+    ]
+   },
+   {
+    "label": "F",
+    "value": 12,
+    "px": [
+     518.0,
+     180.2
+    ]
+   },
+   {
+    "label": "G",
+    "value": 4,
+    "px": [
+     598.0,
+     297.4
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   645.0,
+   356.0
+  ]
+ },
+ {
+  "id": "plot-v02",
+  "file": "plot-v02.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Germination in each tray",
+  "value_label": "Germination",
+  "size": [
+   722,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 300.0
+   },
+   {
+    "value": 20,
+    "px": 252.6
+   },
+   {
+    "value": 40,
+    "px": 205.2
+   },
+   {
+    "value": 60,
+    "px": 157.8
+   },
+   {
+    "value": 80,
+    "px": 110.4
+   },
+   {
+    "value": 100,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Blue",
+    "value": 60,
+    "px": [
+     127.5,
+     157.8
+    ]
+   },
+   {
+    "label": "Amber",
+    "value": 90,
+    "px": [
+     228.5,
+     86.7
+    ]
+   },
+   {
+    "label": "Slate",
+    "value": 50,
+    "px": [
+     329.5,
+     181.5
+    ]
+   },
+   {
+    "label": "Cream",
+    "value": 75,
+    "px": [
+     430.5,
+     122.25
+    ]
+   },
+   {
+    "label": "Moss",
+    "value": 85,
+    "px": [
+     531.5,
+     98.55
+    ]
+   },
+   {
+    "label": "Plum",
+    "value": 40,
+    "px": [
+     632.5,
+     205.2
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   689.0,
+   300.0
+  ]
+ },
+ {
+  "id": "plot-v03",
+  "file": "plot-v03.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Drops collected in a rain test",
+  "value_label": "Drops",
+  "size": [
+   720,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 328.0
+   },
+   {
+    "value": 10,
+    "px": 290.14
+   },
+   {
+    "value": 20,
+    "px": 252.29
+   },
+   {
+    "value": 30,
+    "px": 214.43
+   },
+   {
+    "value": 40,
+    "px": 176.57
+   },
+   {
+    "value": 50,
+    "px": 138.71
+   },
+   {
+    "value": 60,
+    "px": 100.86
+   },
+   {
+    "value": 70,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "21",
+    "value": 20,
+    "px": [
+     104.0,
+     252.29
+    ]
+   },
+   {
+    "label": "22",
+    "value": 35,
+    "px": [
+     159.0,
+     195.5
+    ]
+   },
+   {
+    "label": "23",
+    "value": 45,
+    "px": [
+     214.0,
+     157.64
+    ]
+   },
+   {
+    "label": "24",
+    "value": 50,
+    "px": [
+     269.0,
+     138.71
+    ]
+   },
+   {
+    "label": "25",
+    "value": 30,
+    "px": [
+     324.0,
+     214.43
+    ]
+   },
+   {
+    "label": "26",
+    "value": 25,
+    "px": [
+     379.0,
+     233.36
+    ]
+   },
+   {
+    "label": "27",
+    "value": 45,
+    "px": [
+     434.0,
+     157.64
+    ]
+   },
+   {
+    "label": "28",
+    "value": 60,
+    "px": [
+     489.0,
+     100.86
+    ]
+   },
+   {
+    "label": "29",
+    "value": 55,
+    "px": [
+     544.0,
+     119.79
+    ]
+   },
+   {
+    "label": "30",
+    "value": 40,
+    "px": [
+     599.0,
+     176.57
+    ]
+   },
+   {
+    "label": "31",
+    "value": 30,
+    "px": [
+     654.0,
+     214.43
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   687.0,
+   328.0
+  ]
+ },
+ {
+  "id": "plot-h01",
+  "file": "plot-h01.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Erosion in model channels",
+  "value_label": "Millimetres",
+  "size": [
+   1352,
+   854
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 356.0
+   },
+   {
+    "value": 1,
+    "px": 532.4
+   },
+   {
+    "value": 2,
+    "px": 708.8
+   },
+   {
+    "value": 3,
+    "px": 885.2
+   },
+   {
+    "value": 4,
+    "px": 1061.6
+   },
+   {
+    "value": 5,
+    "px": 1238.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Fine sand channel",
+    "value": 3.5,
+    "px": [
+     973.4,
+     230.0
+    ]
+   },
+   {
+    "label": "Coarse sand channel",
+    "value": 2,
+    "px": [
+     708.8,
+     372.0
+    ]
+   },
+   {
+    "label": "Mixed gravel channel",
+    "value": 1.5,
+    "px": [
+     620.6,
+     514.0
+    ]
+   },
+   {
+    "label": "Bare clay channel",
+    "value": 4.5,
+    "px": [
+     1149.8,
+     656.0
+    ]
+   }
+  ],
+  "plot_box": [
+   356.0,
+   150.0,
+   1238.0,
+   736.0
+  ]
+ },
+ {
+  "id": "plot-h02",
+  "file": "plot-h02.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Seed bank counts",
+  "value_label": "Seeds",
+  "size": [
+   678,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 80.0
+   },
+   {
+    "value": 500,
+    "px": 174.17
+   },
+   {
+    "value": 1000,
+    "px": 268.33
+   },
+   {
+    "value": 1500,
+    "px": 362.5
+   },
+   {
+    "value": 2000,
+    "px": 456.67
+   },
+   {
+    "value": 2500,
+    "px": 550.83
+   },
+   {
+    "value": 3000,
+    "px": 645.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Cress",
+    "value": 1200,
+    "px": [
+     306.0,
+     89.5
+    ]
+   },
+   {
+    "label": "Radish",
+    "value": 2300,
+    "px": [
+     513.17,
+     135.5
+    ]
+   },
+   {
+    "label": "Flax",
+    "value": 1700,
+    "px": [
+     400.17,
+     181.5
+    ]
+   },
+   {
+    "label": "Oat",
+    "value": 2800,
+    "px": [
+     607.33,
+     227.5
+    ]
+   },
+   {
+    "label": "Millet",
+    "value": 2000,
+    "px": [
+     456.67,
+     273.5
+    ]
+   }
+  ],
+  "plot_box": [
+   80.0,
+   63.0,
+   645.0,
+   300.0
+  ]
+ },
+ {
+  "id": "plot-h03",
+  "file": "plot-h03.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Minutes gained on a practice route",
+  "value_label": "Minutes",
+  "size": [
+   722,
+   373
+  ],
+  "ticks": [
+   {
+    "value": -6,
+    "px": 80.0
+   },
+   {
+    "value": -4,
+    "px": 181.5
+   },
+   {
+    "value": -2,
+    "px": 283.0
+   },
+   {
+    "value": 0,
+    "px": 384.5
+   },
+   {
+    "value": 2,
+    "px": 486.0
+   },
+   {
+    "value": 4,
+    "px": 587.5
+   },
+   {
+    "value": 6,
+    "px": 689.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Lap 1",
+    "value": -4,
+    "px": [
+     181.5,
+     88.5
+    ]
+   },
+   {
+    "label": "Lap 2",
+    "value": 1,
+    "px": [
+     435.25,
+     131.5
+    ]
+   },
+   {
+    "label": "Lap 3",
+    "value": 3,
+    "px": [
+     536.75,
+     174.5
+    ]
+   },
+   {
+    "label": "Lap 4",
+    "value": -2,
+    "px": [
+     283.0,
+     217.5
+    ]
+   },
+   {
+    "label": "Lap 5",
+    "value": 5,
+    "px": [
+     638.25,
+     260.5
+    ]
+   },
+   {
+    "label": "Lap 6",
+    "value": 2,
+    "px": [
+     486.0,
+     303.5
+    ]
+   }
+  ],
+  "plot_box": [
+   80.0,
+   63.0,
+   689.0,
+   328.0
+  ]
+ },
+ {
+  "id": "plot-l01",
+  "file": "plot-l01.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Yeast foam height",
+  "value_label": "Centimetres",
+  "size": [
+   720,
+   401
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 356.0
+   },
+   {
+    "value": 1,
+    "px": 297.4
+   },
+   {
+    "value": 2,
+    "px": 238.8
+   },
+   {
+    "value": 3,
+    "px": 180.2
+   },
+   {
+    "value": 4,
+    "px": 121.6
+   },
+   {
+    "value": 5,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 0.5,
+    "px": [
+     98.0,
+     326.7
+    ]
+   },
+   {
+    "label": "1",
+    "value": 1,
+    "px": [
+     149.0,
+     297.4
+    ]
+   },
+   {
+    "label": "2",
+    "value": 2,
+    "px": [
+     200.0,
+     238.8
+    ]
+   },
+   {
+    "label": "3",
+    "value": 3.5,
+    "px": [
+     251.0,
+     150.9
+    ]
+   },
+   {
+    "label": "4",
+    "value": 4,
+    "px": [
+     302.0,
+     121.6
+    ]
+   },
+   {
+    "label": "5",
+    "value": 4.5,
+    "px": [
+     353.0,
+     92.3
+    ]
+   },
+   {
+    "label": "6",
+    "value": 4,
+    "px": [
+     404.0,
+     121.6
+    ]
+   },
+   {
+    "label": "7",
+    "value": 3,
+    "px": [
+     455.0,
+     180.2
+    ]
+   },
+   {
+    "label": "8",
+    "value": 2.5,
+    "px": [
+     506.0,
+     209.5
+    ]
+   },
+   {
+    "label": "9",
+    "value": 2,
+    "px": [
+     557.0,
+     238.8
+    ]
+   },
+   {
+    "label": "10",
+    "value": 1.5,
+    "px": [
+     608.0,
+     268.1
+    ]
+   },
+   {
+    "label": "11",
+    "value": 1,
+    "px": [
+     659.0,
+     297.4
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   687.0,
+   356.0
+  ]
+ },
+ {
+  "id": "plot-l02",
+  "file": "plot-l02.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "line",
+  "title": "Notebook pages recycled by year",
+  "value_label": "Pages",
+  "size": [
+   520,
+   291
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 241.3
+   },
+   {
+    "value": 500,
+    "px": 210.85
+   },
+   {
+    "value": 1000,
+    "px": 180.39
+   },
+   {
+    "value": 1500,
+    "px": 149.94
+   },
+   {
+    "value": 2000,
+    "px": 119.48
+   },
+   {
+    "value": 2500,
+    "px": 89.03
+   },
+   {
+    "value": 3000,
+    "px": 58.57
+   }
+  ],
+  "points": [
+   {
+    "label": "2013",
+    "value": 900,
+    "px": [
+     103.29,
+     186.49
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 1500,
+    "px": [
+     171.02,
+     149.94
+    ]
+   },
+   {
+    "label": "2015",
+    "value": 1200,
+    "px": [
+     238.76,
+     168.21
+    ]
+   },
+   {
+    "label": "2016",
+    "value": 2100,
+    "px": [
+     306.49,
+     113.39
+    ]
+   },
+   {
+    "label": "2017",
+    "value": 1800,
+    "px": [
+     374.23,
+     131.67
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 2400,
+    "px": [
+     441.96,
+     95.12
+    ]
+   }
+  ],
+  "plot_box": [
+   67.88,
+   58.57,
+   476.6,
+   241.3
+  ]
+ },
+ {
+  "id": "plot-l03",
+  "file": "plot-l03.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Change in tank level",
+  "value_label": "Centimetres",
+  "size": [
+   678,
+   373
+  ],
+  "ticks": [
+   {
+    "value": -4,
+    "px": 328.0
+   },
+   {
+    "value": -2,
+    "px": 275.0
+   },
+   {
+    "value": 0,
+    "px": 222.0
+   },
+   {
+    "value": 2,
+    "px": 169.0
+   },
+   {
+    "value": 4,
+    "px": 116.0
+   },
+   {
+    "value": 6,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "I",
+    "value": -3,
+    "px": [
+     109.0,
+     301.5
+    ]
+   },
+   {
+    "label": "II",
+    "value": -1,
+    "px": [
+     180.0,
+     248.5
+    ]
+   },
+   {
+    "label": "III",
+    "value": 2,
+    "px": [
+     251.0,
+     169.0
+    ]
+   },
+   {
+    "label": "IV",
+    "value": 4,
+    "px": [
+     322.0,
+     116.0
+    ]
+   },
+   {
+    "label": "V",
+    "value": 1,
+    "px": [
+     393.0,
+     195.5
+    ]
+   },
+   {
+    "label": "VI",
+    "value": -2,
+    "px": [
+     464.0,
+     275.0
+    ]
+   },
+   {
+    "label": "VII",
+    "value": 0,
+    "px": [
+     535.0,
+     222.0
+    ]
+   },
+   {
+    "label": "VIII",
+    "value": 3,
+    "px": [
+     606.0,
+     142.5
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   645.0,
+   328.0
+  ]
+ },
+ {
+  "id": "plot-l04",
+  "file": "plot-l04.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Leaf litter along a transect",
+  "value_label": "Grams",
+  "size": [
+   722,
+   401
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 356.0
+   },
+   {
+    "value": 5,
+    "px": 282.75
+   },
+   {
+    "value": 10,
+    "px": 209.5
+   },
+   {
+    "value": 15,
+    "px": 136.25
+   },
+   {
+    "value": 20,
+    "px": 63.0
+   }
+  ],
+  "points": [
+   {
+    "label": "1",
+    "value": 6,
+    "px": [
+     98.0,
+     268.1
+    ]
+   },
+   {
+    "label": "2",
+    "value": 9,
+    "px": [
+     145.0,
+     224.15
+    ]
+   },
+   {
+    "label": "3",
+    "value": 12,
+    "px": [
+     192.0,
+     180.2
+    ]
+   },
+   {
+    "label": "4",
+    "value": 15,
+    "px": [
+     239.0,
+     136.25
+    ]
+   },
+   {
+    "label": "5",
+    "value": 11,
+    "px": [
+     286.0,
+     194.85
+    ]
+   },
+   {
+    "label": "6",
+    "value": 7,
+    "px": [
+     333.0,
+     253.45
+    ]
+   },
+   {
+    "label": "7",
+    "value": 8,
+    "px": [
+     380.0,
+     238.8
+    ]
+   },
+   {
+    "label": "8",
+    "value": 14,
+    "px": [
+     427.0,
+     150.9
+    ]
+   },
+   {
+    "label": "9",
+    "value": 16,
+    "px": [
+     474.0,
+     121.6
+    ]
+   },
+   {
+    "label": "10",
+    "value": 12,
+    "px": [
+     521.0,
+     180.2
+    ]
+   },
+   {
+    "label": "11",
+    "value": 9,
+    "px": [
+     568.0,
+     224.15
+    ]
+   },
+   {
+    "label": "12",
+    "value": 10,
+    "px": [
+     615.0,
+     209.5
+    ]
+   },
+   {
+    "label": "13",
+    "value": 13,
+    "px": [
+     662.0,
+     165.55
+    ]
+   }
+  ],
+  "plot_box": [
+   70.0,
+   63.0,
+   689.0,
+   356.0
+  ]
+ },
+ {
+  "id": "plot-r01",
+  "file": "plot-r01.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "unconnected scatter points"
+ },
+ {
+  "id": "plot-r02",
+  "file": "plot-r02.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "bottom crop removes category labels"
+ },
+ {
+  "id": "plot-r03",
+  "file": "plot-r03.png",
+  "tool": "plot",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "numeric axis labels hidden"
+ },
+ {
+  "id": "recharts-v01",
+  "file": "recharts-v01.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Folded paper spans",
+  "value_label": "Centimetres",
+  "size": [
+   722,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 300.0
+   },
+   {
+    "value": 6,
+    "px": 254.6
+   },
+   {
+    "value": 12,
+    "px": 209.2
+   },
+   {
+    "value": 18,
+    "px": 163.8
+   },
+   {
+    "value": 24,
+    "px": 118.4
+   },
+   {
+    "value": 30,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "I",
+    "value": 12,
+    "px": [
+     114.44,
+     209.2
+    ]
+   },
+   {
+    "label": "II",
+    "value": 18,
+    "px": [
+     191.31,
+     163.8
+    ]
+   },
+   {
+    "label": "III",
+    "value": 15,
+    "px": [
+     268.19,
+     186.5
+    ]
+   },
+   {
+    "label": "IV",
+    "value": 24,
+    "px": [
+     345.06,
+     118.4
+    ]
+   },
+   {
+    "label": "V",
+    "value": 27,
+    "px": [
+     421.94,
+     95.7
+    ]
+   },
+   {
+    "label": "VI",
+    "value": 21,
+    "px": [
+     498.81,
+     141.1
+    ]
+   },
+   {
+    "label": "VII",
+    "value": 9,
+    "px": [
+     575.69,
+     231.9
+    ]
+   },
+   {
+    "label": "VIII",
+    "value": 15,
+    "px": [
+     652.56,
+     186.5
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   691.0,
+   300.0
+  ]
+ },
+ {
+  "id": "recharts-v02",
+  "file": "recharts-v02.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Pupil model sizes by lens",
+  "value_label": "Millimetres",
+  "size": [
+   590,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 328.0
+   },
+   {
+    "value": 1,
+    "px": 277.0
+   },
+   {
+    "value": 2,
+    "px": 226.0
+   },
+   {
+    "value": 3,
+    "px": 175.0
+   },
+   {
+    "value": 4,
+    "px": 124.0
+   },
+   {
+    "value": 5,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Lens A",
+    "value": 2.5,
+    "px": [
+     124.3,
+     200.5
+    ]
+   },
+   {
+    "label": "Lens B",
+    "value": 1.5,
+    "px": [
+     220.9,
+     251.5
+    ]
+   },
+   {
+    "label": "Lens C",
+    "value": 4,
+    "px": [
+     317.5,
+     124.0
+    ]
+   },
+   {
+    "label": "Lens D",
+    "value": 3.5,
+    "px": [
+     414.1,
+     149.5
+    ]
+   },
+   {
+    "label": "Lens E",
+    "value": 2,
+    "px": [
+     510.7,
+     226.0
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   559.0,
+   328.0
+  ]
+ },
+ {
+  "id": "recharts-v03",
+  "file": "recharts-v03.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "vbar",
+  "title": "Difference from planned mass",
+  "value_label": "Grams",
+  "size": [
+   634,
+   401
+  ],
+  "ticks": [
+   {
+    "value": -20,
+    "px": 356.0
+   },
+   {
+    "value": -10,
+    "px": 299.4
+   },
+   {
+    "value": 0,
+    "px": 242.8
+   },
+   {
+    "value": 10,
+    "px": 186.2
+   },
+   {
+    "value": 20,
+    "px": 129.6
+   },
+   {
+    "value": 30,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "31",
+    "value": -15,
+    "px": [
+     119.92,
+     327.7
+    ]
+   },
+   {
+    "label": "32",
+    "value": 10,
+    "px": [
+     207.75,
+     186.2
+    ]
+   },
+   {
+    "label": "33",
+    "value": -5,
+    "px": [
+     295.58,
+     271.1
+    ]
+   },
+   {
+    "label": "34",
+    "value": 20,
+    "px": [
+     383.42,
+     129.6
+    ]
+   },
+   {
+    "label": "35",
+    "value": 5,
+    "px": [
+     471.25,
+     214.5
+    ]
+   },
+   {
+    "label": "36",
+    "value": -10,
+    "px": [
+     559.08,
+     299.4
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   603.0,
+   356.0
+  ]
+ },
+ {
+  "id": "recharts-v04",
+  "file": "recharts-v04.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "vbar",
+  "title": "Renewed trays in the school garden",
+  "value_label": "Share",
+  "size": [
+   678,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 300.0
+   },
+   {
+    "value": 20,
+    "px": 254.6
+   },
+   {
+    "value": 40,
+    "px": 209.2
+   },
+   {
+    "value": 60,
+    "px": 163.8
+   },
+   {
+    "value": 80,
+    "px": 118.4
+   },
+   {
+    "value": 100,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "2020",
+    "value": 30,
+    "px": [
+     123.58,
+     231.9
+    ]
+   },
+   {
+    "label": "2021",
+    "value": 40,
+    "px": [
+     218.75,
+     209.2
+    ]
+   },
+   {
+    "label": "2022",
+    "value": 55,
+    "px": [
+     313.92,
+     175.15
+    ]
+   },
+   {
+    "label": "2023",
+    "value": 50,
+    "px": [
+     409.08,
+     186.5
+    ]
+   },
+   {
+    "label": "2024",
+    "value": 70,
+    "px": [
+     504.25,
+     141.1
+    ]
+   },
+   {
+    "label": "2025",
+    "value": 85,
+    "px": [
+     599.42,
+     107.05
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   647.0,
+   300.0
+  ]
+ },
+ {
+  "id": "recharts-h01",
+  "file": "recharts-h01.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Materials gathered for a model",
+  "value_label": "Grams",
+  "size": [
+   722,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 176.0
+   },
+   {
+    "value": 1000,
+    "px": 304.75
+   },
+   {
+    "value": 2000,
+    "px": 433.5
+   },
+   {
+    "value": 3000,
+    "px": 562.25
+   },
+   {
+    "value": 4000,
+    "px": 691.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Pressed paper strips",
+    "value": 1500,
+    "px": [
+     369.12,
+     104.88
+    ]
+   },
+   {
+    "label": "Shredded cork pieces",
+    "value": 2700,
+    "px": [
+     523.62,
+     168.62
+    ]
+   },
+   {
+    "label": "Dry grass cuttings",
+    "value": 2100,
+    "px": [
+     446.38,
+     232.38
+    ]
+   },
+   {
+    "label": "Broken clay pieces",
+    "value": 3300,
+    "px": [
+     600.88,
+     296.12
+    ]
+   }
+  ],
+  "plot_box": [
+   176.0,
+   73.0,
+   691.0,
+   328.0
+  ]
+ },
+ {
+  "id": "recharts-h02",
+  "file": "recharts-h02.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "hbar",
+  "title": "Time for each water filter",
+  "value_label": "Minutes",
+  "size": [
+   720,
+   410
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 77.0
+   },
+   {
+    "value": 2,
+    "px": 199.4
+   },
+   {
+    "value": 4,
+    "px": 321.8
+   },
+   {
+    "value": 6,
+    "px": 444.2
+   },
+   {
+    "value": 8,
+    "px": 566.6
+   },
+   {
+    "value": 10,
+    "px": 689.0
+   }
+  ],
+  "points": [
+   {
+    "label": "F1",
+    "value": 4,
+    "px": [
+     321.8,
+     87.6
+    ]
+   },
+   {
+    "label": "F2",
+    "value": 7,
+    "px": [
+     505.4,
+     116.8
+    ]
+   },
+   {
+    "label": "F3",
+    "value": 5,
+    "px": [
+     383.0,
+     146.0
+    ]
+   },
+   {
+    "label": "F4",
+    "value": 9,
+    "px": [
+     627.8,
+     175.2
+    ]
+   },
+   {
+    "label": "F5",
+    "value": 8,
+    "px": [
+     566.6,
+     204.4
+    ]
+   },
+   {
+    "label": "F6",
+    "value": 6,
+    "px": [
+     444.2,
+     233.6
+    ]
+   },
+   {
+    "label": "F7",
+    "value": 5,
+    "px": [
+     383.0,
+     262.8
+    ]
+   },
+   {
+    "label": "F8",
+    "value": 7,
+    "px": [
+     505.4,
+     292.0
+    ]
+   },
+   {
+    "label": "F9",
+    "value": 8,
+    "px": [
+     566.6,
+     321.2
+    ]
+   },
+   {
+    "label": "F10",
+    "value": 4,
+    "px": [
+     321.8,
+     350.4
+    ]
+   }
+  ],
+  "plot_box": [
+   77.0,
+   73.0,
+   689.0,
+   365.0
+  ]
+ },
+ {
+  "id": "recharts-h03",
+  "file": "recharts-h03.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": true,
+  "kind": "hbar",
+  "title": "Cooling at test surfaces",
+  "value_label": "Degrees C",
+  "size": [
+   707,
+   438
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 107.0
+   },
+   {
+    "value": 1,
+    "px": 238.5
+   },
+   {
+    "value": 2,
+    "px": 370.0
+   },
+   {
+    "value": 3,
+    "px": 501.5
+   },
+   {
+    "value": 4,
+    "px": 633.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Brick",
+    "value": 2,
+    "px": [
+     370.0,
+     153.7
+    ]
+   },
+   {
+    "label": "Tile",
+    "value": 1,
+    "px": [
+     238.5,
+     199.1
+    ]
+   },
+   {
+    "label": "Felt",
+    "value": 3.5,
+    "px": [
+     567.25,
+     244.5
+    ]
+   },
+   {
+    "label": "Wood",
+    "value": 2.5,
+    "px": [
+     435.75,
+     289.9
+    ]
+   },
+   {
+    "label": "Slate",
+    "value": 1.5,
+    "px": [
+     304.25,
+     335.3
+    ]
+   }
+  ],
+  "plot_box": [
+   107.0,
+   131.0,
+   633.0,
+   358.0
+  ]
+ },
+ {
+  "id": "recharts-l01",
+  "file": "recharts-l01.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Stream height after a shower",
+  "value_label": "Centimetres",
+  "size": [
+   720,
+   373
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 328.0
+   },
+   {
+    "value": 10,
+    "px": 277.0
+   },
+   {
+    "value": 20,
+    "px": 226.0
+   },
+   {
+    "value": 30,
+    "px": 175.0
+   },
+   {
+    "value": 40,
+    "px": 124.0
+   },
+   {
+    "value": 50,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "0",
+    "value": 10,
+    "px": [
+     88.0,
+     277.0
+    ]
+   },
+   {
+    "label": "1",
+    "value": 15,
+    "px": [
+     161.62,
+     251.5
+    ]
+   },
+   {
+    "label": "2",
+    "value": 25,
+    "px": [
+     235.25,
+     200.5
+    ]
+   },
+   {
+    "label": "3",
+    "value": 40,
+    "px": [
+     308.88,
+     124.0
+    ]
+   },
+   {
+    "label": "4",
+    "value": 35,
+    "px": [
+     382.5,
+     149.5
+    ]
+   },
+   {
+    "label": "5",
+    "value": 30,
+    "px": [
+     456.12,
+     175.0
+    ]
+   },
+   {
+    "label": "6",
+    "value": 25,
+    "px": [
+     529.75,
+     200.5
+    ]
+   },
+   {
+    "label": "7",
+    "value": 15,
+    "px": [
+     603.38,
+     251.5
+    ]
+   },
+   {
+    "label": "8",
+    "value": 10,
+    "px": [
+     677.0,
+     277.0
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   689.0,
+   328.0
+  ]
+ },
+ {
+  "id": "recharts-l02",
+  "file": "recharts-l02.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "January temperature departures",
+  "value_label": "Degrees C",
+  "size": [
+   722,
+   401
+  ],
+  "ticks": [
+   {
+    "value": -3,
+    "px": 356.0
+   },
+   {
+    "value": -2,
+    "px": 308.83
+   },
+   {
+    "value": -1,
+    "px": 261.67
+   },
+   {
+    "value": 0,
+    "px": 214.5
+   },
+   {
+    "value": 1,
+    "px": 167.33
+   },
+   {
+    "value": 2,
+    "px": 120.17
+   },
+   {
+    "value": 3,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "2012",
+    "value": -1.5,
+    "px": [
+     88.0,
+     285.25
+    ]
+   },
+   {
+    "label": "2013",
+    "value": -0.5,
+    "px": [
+     153.67,
+     238.08
+    ]
+   },
+   {
+    "label": "2014",
+    "value": 1,
+    "px": [
+     219.33,
+     167.33
+    ]
+   },
+   {
+    "label": "2015",
+    "value": 0.5,
+    "px": [
+     285.0,
+     190.92
+    ]
+   },
+   {
+    "label": "2016",
+    "value": -1,
+    "px": [
+     350.67,
+     261.67
+    ]
+   },
+   {
+    "label": "2017",
+    "value": -2,
+    "px": [
+     416.33,
+     308.83
+    ]
+   },
+   {
+    "label": "2018",
+    "value": 0,
+    "px": [
+     482.0,
+     214.5
+    ]
+   },
+   {
+    "label": "2019",
+    "value": 1.5,
+    "px": [
+     547.67,
+     143.75
+    ]
+   },
+   {
+    "label": "2020",
+    "value": 1,
+    "px": [
+     613.33,
+     167.33
+    ]
+   },
+   {
+    "label": "2021",
+    "value": 2,
+    "px": [
+     679.0,
+     120.17
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   691.0,
+   356.0
+  ]
+ },
+ {
+  "id": "recharts-l03",
+  "file": "recharts-l03.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": true,
+  "screenshot": false,
+  "kind": "line",
+  "title": "Minutes of a clear sky",
+  "value_label": "Minutes",
+  "size": [
+   590,
+   345
+  ],
+  "ticks": [
+   {
+    "value": 0,
+    "px": 300.0
+   },
+   {
+    "value": 120,
+    "px": 243.25
+   },
+   {
+    "value": 240,
+    "px": 186.5
+   },
+   {
+    "value": 360,
+    "px": 129.75
+   },
+   {
+    "value": 480,
+    "px": 73.0
+   }
+  ],
+  "points": [
+   {
+    "label": "Mon",
+    "value": 270,
+    "px": [
+     88.0,
+     172.31
+    ]
+   },
+   {
+    "label": "Tue",
+    "value": 150,
+    "px": [
+     202.75,
+     229.06
+    ]
+   },
+   {
+    "label": "Wed",
+    "value": 330,
+    "px": [
+     317.5,
+     143.94
+    ]
+   },
+   {
+    "label": "Thu",
+    "value": 390,
+    "px": [
+     432.25,
+     115.56
+    ]
+   },
+   {
+    "label": "Fri",
+    "value": 210,
+    "px": [
+     547.0,
+     200.69
+    ]
+   }
+  ],
+  "plot_box": [
+   76.0,
+   73.0,
+   559.0,
+   300.0
+  ]
+ },
+ {
+  "id": "recharts-r01",
+  "file": "recharts-r01.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "left crop removes part of the category labels"
+ },
+ {
+  "id": "recharts-r02",
+  "file": "recharts-r02.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": true,
+  "why": "top crop cuts the value axis and line endpoint"
+ },
+ {
+  "id": "recharts-r03",
+  "file": "recharts-r03.png",
+  "tool": "recharts",
+  "split": "dev",
+  "in_scope": false,
+  "screenshot": false,
+  "why": "unequally spaced tick marks on the numeric year axis",
+  "note": "values are readable; the category spacing is uneven and must be reported"
  }
 ]
