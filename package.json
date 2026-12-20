@@ -17,6 +17,7 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
+    "onnxruntime-web": "1.26.0",
     "tesseract.js": "6.0.1",
     "tesseract.js-core": "file:./vendor/tesseract-core"
   },

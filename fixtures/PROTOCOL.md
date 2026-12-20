@@ -34,3 +34,11 @@ The second hidden set is the reported result. The core is frozen at 93e8d9a. If 
 - Categories that are unevenly spaced are in scope and must be reported as such, because equal steps in sound would change the slope.
 - A mark that touches the edge of the picture or of a cropped axis is unreadable.
 - Version 2 is a second attempt. It gets a new hidden set from tools not used before, the same three lines, and the number of attempts is stated wherever the result is quoted.
+
+## Both readers together
+
+The lines above score the pixel checker when it is given the true table. A visitor gets less, because the AI also has to read the chart correctly. With DePlot (4-bit, WebGPU) supplying the table, measured once on the second hidden set: 128 / 283 points confirmed (45%), 68 wrong rows from the AI, none of them accepted. Of the 40 supported charts, 10 were confirmed in full, 14 in part, and 16 not at all.
+
+On the charts the fixer had seen: 375 / 554 and 147 / 154 confirmed, 120 wrong rows, none accepted.
+
+The second hidden set is now spent for the AI side as well. A change to the AI, its input, the table parser or the OCR needs another hidden set before its result can be called hidden. Earlier rounds of the same kind of number, on other charts: 6 / 130 before the checker was rebuilt.
