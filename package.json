@@ -8,15 +8,18 @@
   },
   "exports": {
     ".": "./dist/core/index.js",
-    "./ocr": "./dist/ocr/index.js"
+    "./ocr": "./dist/ocr/index.js",
+    "./engine": "./dist/engine/index.js"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "tsx scripts/run-tests.ts",
     "evaluate": "tsx scripts/evaluate.ts",
-    "build": "tsc -p tsconfig.build.json"
+    "build": "tsc -p tsconfig.build.json && node scripts/build-engine-assets.mjs",
+    "bench:engine": "npm run build && node scripts/serve-engine.mjs"
   },
   "dependencies": {
+    "jpeg-js": "0.4.4",
     "onnxruntime-web": "1.26.0",
     "tesseract.js": "6.0.1",
     "tesseract.js-core": "file:./vendor/tesseract-core"
@@ -26,7 +29,6 @@
     "@types/node": "24.19.5",
     "@types/pngjs": "6.0.5",
     "@vitest/runner": "3.2.6",
-    "jpeg-js": "0.4.4",
     "pngjs": "7.0.0",
     "tsx": "4.23.16",
     "typescript": "5.9.3"
