@@ -9,12 +9,14 @@
   "exports": {
     ".": "./dist/core/index.js",
     "./ocr": "./dist/ocr/index.js",
-    "./engine": "./dist/engine/index.js"
+    "./engine": "./dist/engine/index.js",
+    "./present": "./dist/present/index.js"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "tsx scripts/run-tests.ts",
     "evaluate": "tsx scripts/evaluate.ts",
+    "build:samples": "tsx scripts/build-samples.ts",
     "build": "tsc -p tsconfig.build.json && node scripts/build-engine-assets.mjs",
     "bench:engine": "npm run build && node scripts/serve-engine.mjs"
   },

@@ -1,0 +1,887 @@
+[
+  {
+    "id": "v04",
+    "image": "fixtures/charts/v04.png",
+    "title": "Share of trips by mode",
+    "result": {
+      "status": "ok",
+      "axes": {
+        "status": "ok",
+        "plot": {
+          "x0": 111,
+          "x1": 937,
+          "y0": 54,
+          "y1": 572
+        },
+        "kind": "vbar",
+        "value": {
+          "a": -0.0005871233506007361,
+          "b": 0.3360342273760618,
+          "ticks": [
+            {
+              "pixel": 61.5,
+              "value": 0.3,
+              "text": "0.30"
+            },
+            {
+              "pixel": 146.5,
+              "value": 0.25,
+              "text": "0.25"
+            },
+            {
+              "pixel": 231.5,
+              "value": 0.2,
+              "text": "0.20"
+            },
+            {
+              "pixel": 316.5,
+              "value": 0.15,
+              "text": "0.15"
+            },
+            {
+              "pixel": 402.5,
+              "value": 0.1,
+              "text": "0.10"
+            },
+            {
+              "pixel": 487.5,
+              "value": 0.05,
+              "text": "0.05"
+            },
+            {
+              "pixel": 572,
+              "value": 0,
+              "text": "0.00"
+            }
+          ],
+          "uncertainty": 0.93187700326514,
+          "percent": false
+        },
+        "categories": [
+          {
+            "pixel": 199.5,
+            "label": "Walk"
+          },
+          {
+            "pixel": 361.5,
+            "label": "Cycle"
+          },
+          {
+            "pixel": 524.5,
+            "label": "Bus"
+          },
+          {
+            "pixel": 686.5,
+            "label": "Train"
+          },
+          {
+            "pixel": 849.5,
+            "label": "Car"
+          }
+        ],
+        "baseline": 571.5,
+        "unevenCategories": false
+      },
+      "rows": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Walk",
+            "value": 0.21
+          },
+          "status": "match",
+          "measuredLabel": "Walk",
+          "measuredValue": 0.2100962686722039,
+          "claimedPoint": {
+            "x": 199.5,
+            "y": 214.66396668963247
+          },
+          "measuredPoint": {
+            "x": 199.5,
+            "y": 214.5
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Cycle",
+            "value": 0.09
+          },
+          "status": "match",
+          "measuredLabel": "Cycle",
+          "measuredValue": 0.08973598179905301,
+          "claimedPoint": {
+            "x": 361.5,
+            "y": 419.0503190246533
+          },
+          "measuredPoint": {
+            "x": 361.5,
+            "y": 419.5
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Bus",
+            "value": 0.17
+          },
+          "status": "match",
+          "measuredLabel": "Bus",
+          "measuredValue": 0.17017188083135387,
+          "claimedPoint": {
+            "x": 524.5,
+            "y": 282.79275080130606
+          },
+          "measuredPoint": {
+            "x": 524.5,
+            "y": 282.5
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Train",
+            "value": 0.24
+          },
+          "status": "match",
+          "measuredLabel": "Train",
+          "measuredValue": 0.24003955955284145,
+          "claimedPoint": {
+            "x": 686.5,
+            "y": 163.56737860587728
+          },
+          "measuredPoint": {
+            "x": 686.5,
+            "y": 163.5
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Car",
+            "value": 0.29
+          },
+          "status": "match",
+          "measuredLabel": "Car",
+          "measuredValue": 0.289945044353904,
+          "claimedPoint": {
+            "x": 849.5,
+            "y": 78.40639846628528
+          },
+          "measuredPoint": {
+            "x": 849.5,
+            "y": 78.5
+          }
+        }
+      ],
+      "missing": []
+    }
+  },
+  {
+    "id": "h02",
+    "image": "fixtures/charts/h02.png",
+    "title": "Plastic found on the beach",
+    "result": {
+      "status": "ok",
+      "axes": {
+        "status": "ok",
+        "plot": {
+          "x0": 73,
+          "x1": 625,
+          "y0": 37,
+          "y1": 362
+        },
+        "kind": "hbar",
+        "value": {
+          "a": 0.789886714041691,
+          "b": -57.94189472983663,
+          "ticks": [
+            {
+              "pixel": 73,
+              "value": 0,
+              "text": "0"
+            },
+            {
+              "pixel": 137,
+              "value": 50,
+              "text": "50"
+            },
+            {
+              "pixel": 200,
+              "value": 100,
+              "text": "100"
+            },
+            {
+              "pixel": 263,
+              "value": 150,
+              "text": "150"
+            },
+            {
+              "pixel": 327,
+              "value": 200,
+              "text": "200"
+            },
+            {
+              "pixel": 390,
+              "value": 250,
+              "text": "250"
+            },
+            {
+              "pixel": 453,
+              "value": 300,
+              "text": "300"
+            },
+            {
+              "pixel": 516,
+              "value": 350,
+              "text": "350"
+            },
+            {
+              "pixel": 580,
+              "value": 400,
+              "text": "400"
+            }
+          ],
+          "uncertainty": 0.9062050201860756,
+          "percent": false
+        },
+        "categories": [
+          {
+            "pixel": 68,
+            "label": "Bottles"
+          },
+          {
+            "pixel": 121,
+            "label": "Bags"
+          },
+          {
+            "pixel": 173,
+            "label": "Caps"
+          },
+          {
+            "pixel": 226,
+            "label": "Straws"
+          },
+          {
+            "pixel": 279,
+            "label": "Nets"
+          },
+          {
+            "pixel": 331,
+            "label": "Cups"
+          }
+        ],
+        "baseline": 73.5,
+        "unevenCategories": false
+      },
+      "rows": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Cups",
+            "value": 177
+          },
+          "status": "match",
+          "measuredLabel": "Cups",
+          "measuredValue": 179.4190628396915,
+          "claimedPoint": {
+            "x": 297.4374559709789,
+            "y": 331
+          },
+          "measuredPoint": {
+            "x": 300.5,
+            "y": 331
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Nets",
+            "value": 95
+          },
+          "status": "match",
+          "measuredLabel": "Nets",
+          "measuredValue": 94.90118443723057,
+          "claimedPoint": {
+            "x": 193.62510093031418,
+            "y": 279
+          },
+          "measuredPoint": {
+            "x": 193.5,
+            "y": 279
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Straws",
+            "value": 150
+          },
+          "status": "match",
+          "measuredLabel": "Straws",
+          "measuredValue": 149.40336770610725,
+          "claimedPoint": {
+            "x": 263.25533906734535,
+            "y": 226
+          },
+          "measuredPoint": {
+            "x": 262.5,
+            "y": 226
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Caps",
+            "value": 415
+          },
+          "status": "match",
+          "measuredLabel": "Caps",
+          "measuredValue": 414.8053036241154,
+          "claimedPoint": {
+            "x": 598.7464864548593,
+            "y": 173
+          },
+          "measuredPoint": {
+            "x": 598.5,
+            "y": 173
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Bags",
+            "value": 209
+          },
+          "status": "match",
+          "measuredLabel": "Bags",
+          "measuredValue": 209.43475797327574,
+          "claimedPoint": {
+            "x": 337.9495945234334,
+            "y": 121
+          },
+          "measuredPoint": {
+            "x": 338.5,
+            "y": 121
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Bottles",
+            "value": 319
+          },
+          "status": "match",
+          "measuredLabel": "Bottles",
+          "measuredValue": 319.2290112250708,
+          "claimedPoint": {
+            "x": 477.21007079749575,
+            "y": 68
+          },
+          "measuredPoint": {
+            "x": 477.5,
+            "y": 68
+          }
+        }
+      ],
+      "missing": []
+    }
+  },
+  {
+    "id": "m04",
+    "image": "fixtures/charts/m04.png",
+    "title": "Reservoir level",
+    "result": {
+      "status": "ok",
+      "axes": {
+        "status": "ok",
+        "plot": {
+          "x0": 62,
+          "x1": 625,
+          "y0": 37,
+          "y1": 381
+        },
+        "kind": "line",
+        "value": {
+          "a": -0.13106092357585045,
+          "b": 94.95399984884193,
+          "ticks": [
+            {
+              "pixel": 38,
+              "value": 90,
+              "text": "90"
+            },
+            {
+              "pixel": 114,
+              "value": 80,
+              "text": "80"
+            },
+            {
+              "pixel": 190,
+              "value": 70,
+              "text": "70"
+            },
+            {
+              "pixel": 267,
+              "value": 60,
+              "text": "60"
+            },
+            {
+              "pixel": 343,
+              "value": 50,
+              "text": "50"
+            }
+          ],
+          "uncertainty": 0.8500000000000625,
+          "percent": false
+        },
+        "categories": [
+          {
+            "pixel": 87,
+            "label": "2016"
+          },
+          {
+            "pixel": 173,
+            "label": "2017"
+          },
+          {
+            "pixel": 258,
+            "label": "2018"
+          },
+          {
+            "pixel": 343,
+            "label": "2019"
+          },
+          {
+            "pixel": 429,
+            "label": "2020"
+          },
+          {
+            "pixel": 514,
+            "label": "2021"
+          },
+          {
+            "pixel": 599,
+            "label": "2022"
+          }
+        ],
+        "baseline": null,
+        "unevenCategories": false
+      },
+      "rows": [
+        {
+          "index": 0,
+          "row": {
+            "label": "2016",
+            "value": 87.9
+          },
+          "status": "match",
+          "measuredLabel": "2016",
+          "measuredValue": 88.00777089932186,
+          "claimedPoint": {
+            "x": 87,
+            "y": 53.822296199213646
+          },
+          "measuredPoint": {
+            "x": 87,
+            "y": 53
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2017",
+            "value": 81.1
+          },
+          "status": "match",
+          "measuredLabel": "2017",
+          "measuredValue": 81.06154194980178,
+          "claimedPoint": {
+            "x": 173,
+            "y": 105.7065635648756
+          },
+          "measuredPoint": {
+            "x": 173,
+            "y": 106
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "2018",
+            "value": 76
+          },
+          "status": "match",
+          "measuredLabel": "2018",
+          "measuredValue": 76.08122685391947,
+          "claimedPoint": {
+            "x": 258,
+            "y": 144.61976408912193
+          },
+          "measuredPoint": {
+            "x": 258,
+            "y": 144
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "2019",
+            "value": 69
+          },
+          "status": "match",
+          "measuredLabel": "2019",
+          "measuredValue": 69.00393698082354,
+          "claimedPoint": {
+            "x": 343,
+            "y": 198.03003931847974
+          },
+          "measuredPoint": {
+            "x": 343,
+            "y": 198
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "2020",
+            "value": 73.9
+          },
+          "status": "match",
+          "measuredLabel": "2020",
+          "measuredValue": 73.98425207670586,
+          "claimedPoint": {
+            "x": 429,
+            "y": 160.64284665792923
+          },
+          "measuredPoint": {
+            "x": 429,
+            "y": 160
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "2021",
+            "value": 51.9
+          },
+          "status": "match",
+          "measuredLabel": "2021",
+          "measuredValue": 51.96601691596298,
+          "claimedPoint": {
+            "x": 514,
+            "y": 328.50371166448235
+          },
+          "measuredPoint": {
+            "x": 514,
+            "y": 328
+          }
+        },
+        {
+          "index": 6,
+          "row": {
+            "label": "2022",
+            "value": 47
+          },
+          "status": "match",
+          "measuredLabel": "2022",
+          "measuredValue": 46.98570182008067,
+          "claimedPoint": {
+            "x": 599,
+            "y": 365.8909043250328
+          },
+          "measuredPoint": {
+            "x": 599,
+            "y": 366
+          }
+        }
+      ],
+      "missing": []
+    }
+  },
+  {
+    "id": "m05",
+    "image": "fixtures/charts/m05.png",
+    "title": "Profit and loss by quarter",
+    "result": {
+      "status": "ok",
+      "axes": {
+        "status": "ok",
+        "plot": {
+          "x0": 78,
+          "x1": 625,
+          "y0": 37,
+          "y1": 381
+        },
+        "kind": "line",
+        "value": {
+          "a": -0.011519383273830211,
+          "b": 2.7122681747812076,
+          "ticks": [
+            {
+              "pixel": 62,
+              "value": 2,
+              "text": "2.0"
+            },
+            {
+              "pixel": 105,
+              "value": 1.5,
+              "text": "1.5"
+            },
+            {
+              "pixel": 149,
+              "value": 1,
+              "text": "1.0"
+            },
+            {
+              "pixel": 192,
+              "value": 0.5,
+              "text": "0.5"
+            },
+            {
+              "pixel": 235,
+              "value": 0,
+              "text": "0.0"
+            },
+            {
+              "pixel": 279,
+              "value": -0.5,
+              "text": "-0.5"
+            },
+            {
+              "pixel": 322,
+              "value": -1,
+              "text": "-1.0"
+            },
+            {
+              "pixel": 366,
+              "value": -1.5,
+              "text": "-1.5"
+            }
+          ],
+          "uncertainty": 0.9025507405375606,
+          "percent": false
+        },
+        "categories": [
+          {
+            "pixel": 103,
+            "label": "Q1"
+          },
+          {
+            "pixel": 202,
+            "label": "Q2"
+          },
+          {
+            "pixel": 302,
+            "label": "Q3"
+          },
+          {
+            "pixel": 401,
+            "label": "Q4"
+          },
+          {
+            "pixel": 501,
+            "label": "Q5"
+          },
+          {
+            "pixel": 600,
+            "label": "Q6"
+          }
+        ],
+        "baseline": null,
+        "unevenCategories": false
+      },
+      "rows": [
+        {
+          "index": 0,
+          "row": {
+            "label": "Q1",
+            "value": 1.2
+          },
+          "status": "match",
+          "measuredLabel": "Q1",
+          "measuredValue": 1.20322896590945,
+          "claimedPoint": {
+            "x": 103,
+            "y": 131.2803071859572
+          },
+          "measuredPoint": {
+            "x": 103,
+            "y": 131
+          }
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "Q2",
+            "value": 0.4
+          },
+          "status": "match",
+          "measuredLabel": "Q2",
+          "measuredValue": 0.39687213674133526,
+          "claimedPoint": {
+            "x": 202,
+            "y": 200.72846955567746
+          },
+          "measuredPoint": {
+            "x": 202,
+            "y": 201
+          }
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "Q3",
+            "value": 1.2
+          },
+          "status": "differs",
+          "reason": "value-outside-tolerance",
+          "measuredLabel": "Q3",
+          "measuredValue": -0.8011437237370069,
+          "claimedPoint": {
+            "x": 302,
+            "y": 131.2803071859572
+          },
+          "measuredPoint": {
+            "x": 302,
+            "y": 305
+          }
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "Q4",
+            "value": -1.4
+          },
+          "status": "differs",
+          "reason": "value-outside-tolerance",
+          "measuredLabel": "Q4",
+          "measuredValue": -1.5038261034406495,
+          "claimedPoint": {
+            "x": 401,
+            "y": 356.98683488754796
+          },
+          "measuredPoint": {
+            "x": 401,
+            "y": 366
+          }
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "Q5",
+            "value": 0.3
+          },
+          "status": "match",
+          "measuredLabel": "Q5",
+          "measuredValue": 0.3047170705506934,
+          "claimedPoint": {
+            "x": 501,
+            "y": 209.4094898518925
+          },
+          "measuredPoint": {
+            "x": 501,
+            "y": 209
+          }
+        },
+        {
+          "index": 5,
+          "row": {
+            "label": "Q6",
+            "value": 2.1
+          },
+          "status": "match",
+          "measuredLabel": "Q6",
+          "measuredValue": 2.1017408612682065,
+          "claimedPoint": {
+            "x": 600,
+            "y": 53.15112452002194
+          },
+          "measuredPoint": {
+            "x": 600,
+            "y": 53
+          }
+        }
+      ],
+      "missing": []
+    }
+  },
+  {
+    "id": "x01",
+    "image": "fixtures/charts/x01.png",
+    "title": "Cost per unit (log scale)",
+    "result": {
+      "status": "refused",
+      "reason": "logarithmic-axis",
+      "axes": null,
+      "missing": [],
+      "rows": [
+        {
+          "index": 0,
+          "row": {
+            "label": "2000",
+            "value": 10
+          },
+          "status": "unreadable",
+          "reason": "logarithmic-axis",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        {
+          "index": 1,
+          "row": {
+            "label": "2005",
+            "value": 10.1
+          },
+          "status": "unreadable",
+          "reason": "logarithmic-axis",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        {
+          "index": 2,
+          "row": {
+            "label": "2010",
+            "value": 9.9
+          },
+          "status": "unreadable",
+          "reason": "logarithmic-axis",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        {
+          "index": 3,
+          "row": {
+            "label": "2015",
+            "value": 10.3
+          },
+          "status": "unreadable",
+          "reason": "logarithmic-axis",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        },
+        {
+          "index": 4,
+          "row": {
+            "label": "2020",
+            "value": 10.4
+          },
+          "status": "unreadable",
+          "reason": "logarithmic-axis",
+          "measuredLabel": null,
+          "measuredValue": null,
+          "claimedPoint": null,
+          "measuredPoint": null
+        }
+      ]
+    }
+  }
+]
