@@ -25,7 +25,6 @@ interface ReaderTable {
 interface Sample {
   id: string;
   image: string;
-  title: string | null;
   result: CheckResult;
 }
 
@@ -45,11 +44,13 @@ try {
     if (!chart || !table) throw new Error(`Missing chart or saved reading for ${id}`);
     const raster = await loadRaster(new URL(chart.file, chartDir));
     const words = await ocr.read(raster);
-    const result = prepareCheck(raster, words)({
-      title: table.title ?? undefined,
-      rows: table.rows.filter(row => typeof row.value === 'number'),
-    });
-    samples.push({ id, image: `fixtures/charts/${chart.file}`, title: table.title ?? null, result });
+    // Same order as the page: refuse from the image alone before using the AI's reading.
+    const check = prepareCheck(raster, words);
+    const preflight = check({ rows: [] });
+    const result = preflight.status === 'refused'
+      ? preflight : check({ rows: table.rows.filter(row => typeof row.value === 'number') });
+    // The AI's chart title is not checked, so the samples do not carry it.
+    samples.push({ id, image: `fixtures/charts/${chart.file}`, result });
   }
 } finally {
   await ocr.close();

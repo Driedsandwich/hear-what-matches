@@ -69,6 +69,15 @@ function describeTrend(rows: ChartRow[]): string | undefined {
   }
 }
 
+function describeNoneVerified(rows: ChartRow[]): string {
+  if (!rows.length) return 'No points could be read from the chart. Try a sharper image, or try another chart.';
+  const counts = new Map<string, number>();
+  for (const row of rows) counts.set(row.explanation, (counts.get(row.explanation) ?? 0) + 1);
+  const [common] = [...counts].sort((a, b) => b[1] - a[1])[0];
+  const points = rows.length === 1 ? 'the 1 point' : `the ${rows.length} points`;
+  return `None of ${points} could be checked against the chart. Most often: ${common} Try a sharper image, or try another chart.`;
+}
+
 export function presentChart(result: CheckResult, title?: string | null): ChartPresentation {
   const entries = chartRows(result);
   const format = valueFormatter(result.axes?.value);
@@ -84,6 +93,7 @@ export function presentChart(result: CheckResult, title?: string | null): ChartP
     return { status: result.status, title: heading, rows, summary: describeRefusal(result.reason) };
   }
   const checked = entries.filter((row): row is VerifiedRow => row.value !== null);
+  if (!checked.length) return { status: result.status, title: heading, rows, summary: describeNoneVerified(entries) };
   const sentences = [`Verified ${checked.length} of ${rows.length} ${rows.length === 1 ? 'point' : 'points'}.`];
   if (checked.length > 1) sentences.push(describeExtremes(checked, format, result.axes?.kind));
   const trend = result.axes?.kind === 'line' ? describeTrend(entries) : undefined;

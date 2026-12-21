@@ -1,6 +1,6 @@
 import { labelKey } from '../core/text.js';
 import type { Axes, CheckedRow, CheckResult } from '../core/types.js';
-import { describeRow, englishRefusals } from './messages.js';
+import { describeRow } from './messages.js';
 
 export type PresentationStatus = CheckedRow['status'] | 'missing';
 
@@ -25,19 +25,17 @@ function verifiedValue(row: CheckedRow, axes: Axes | null): number | null {
 
 /** The table and audio use the same order and the same checked values. */
 export function chartRows(result: CheckResult): ChartRow[] {
-  if (result.status === 'refused') {
-    const { refusals, unknown } = englishRefusals;
-    const explanation = (result.reason ? refusals[result.reason] : unknown).explanation;
-    return result.rows.map(({ row }) => ({
-      label: row.label || 'Unnamed item', status: 'unreadable', explanation, value: null,
-    }));
-  }
+  // A refused chart is refused before the AI reads it, so it has no rows to show.
+  if (result.status === 'refused') return [];
 
   const { axes } = result;
   const categories = [...(axes?.categories ?? [])].sort((a, b) => a.pixel - b.pixel);
   const categoryByPixel = new Map(categories.map((category, i) => [category.pixel, i]));
   const rows = result.rows.map((row, i): ChartRow => {
-    const label = row.row.label.trim() || `Unnamed item ${i + 1}`;
+    // Only a matched row's name was checked against the chart. Otherwise use the
+    // name read from the image itself, never the AI's unchecked name.
+    const shown = row.status === 'match' ? row.row.label : row.measuredLabel;
+    const label = shown?.trim() || `Item ${i + 1}`;
     const point = row.measuredPoint ?? row.claimedPoint;
     const key = labelKey(row.row.label);
     const byLabel = key ? categories.filter(category =>

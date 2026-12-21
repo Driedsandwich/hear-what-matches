@@ -2,7 +2,6 @@
   {
     "id": "v04",
     "image": "fixtures/charts/v04.png",
-    "title": "Share of trips by mode",
     "result": {
       "status": "ok",
       "axes": {
@@ -180,7 +179,6 @@
   {
     "id": "h02",
     "image": "fixtures/charts/h02.png",
-    "title": "Plastic found on the beach",
     "result": {
       "status": "ok",
       "axes": {
@@ -390,7 +388,6 @@
   {
     "id": "m04",
     "image": "fixtures/charts/m04.png",
-    "title": "Reservoir level",
     "result": {
       "status": "ok",
       "axes": {
@@ -602,7 +599,6 @@
   {
     "id": "m05",
     "image": "fixtures/charts/m05.png",
-    "title": "Profit and loss by quarter",
     "result": {
       "status": "ok",
       "axes": {
@@ -809,79 +805,12 @@
   {
     "id": "x01",
     "image": "fixtures/charts/x01.png",
-    "title": "Cost per unit (log scale)",
     "result": {
       "status": "refused",
       "reason": "logarithmic-axis",
       "axes": null,
       "missing": [],
-      "rows": [
-        {
-          "index": 0,
-          "row": {
-            "label": "2000",
-            "value": 10
-          },
-          "status": "unreadable",
-          "reason": "logarithmic-axis",
-          "measuredLabel": null,
-          "measuredValue": null,
-          "claimedPoint": null,
-          "measuredPoint": null
-        },
-        {
-          "index": 1,
-          "row": {
-            "label": "2005",
-            "value": 10.1
-          },
-          "status": "unreadable",
-          "reason": "logarithmic-axis",
-          "measuredLabel": null,
-          "measuredValue": null,
-          "claimedPoint": null,
-          "measuredPoint": null
-        },
-        {
-          "index": 2,
-          "row": {
-            "label": "2010",
-            "value": 9.9
-          },
-          "status": "unreadable",
-          "reason": "logarithmic-axis",
-          "measuredLabel": null,
-          "measuredValue": null,
-          "claimedPoint": null,
-          "measuredPoint": null
-        },
-        {
-          "index": 3,
-          "row": {
-            "label": "2015",
-            "value": 10.3
-          },
-          "status": "unreadable",
-          "reason": "logarithmic-axis",
-          "measuredLabel": null,
-          "measuredValue": null,
-          "claimedPoint": null,
-          "measuredPoint": null
-        },
-        {
-          "index": 4,
-          "row": {
-            "label": "2020",
-            "value": 10.4
-          },
-          "status": "unreadable",
-          "reason": "logarithmic-axis",
-          "measuredLabel": null,
-          "measuredValue": null,
-          "claimedPoint": null,
-          "measuredPoint": null
-        }
-      ]
+      "rows": []
     }
   }
 ]

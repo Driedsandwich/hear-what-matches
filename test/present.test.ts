@@ -85,7 +85,8 @@ test('a refused chart has one unpitched cue and no individual point audio', () =
     rows: [checked(axis, 0, 234), checked(axis, 1, 567)], missing: [],
   };
   const presentation = presentChart(result);
-  assert.deepEqual(presentation.rows.map(row => row.value), [null, null]);
+  // Even if a refused result carries rows, none of them is shown.
+  assert.deepEqual(presentation.rows, []);
   assert.equal(presentation.summary,
     'The value axis uses a logarithmic scale. Try a chart with a linear scale or ask for the data table.');
   const plan = planAudio(result);
@@ -219,7 +220,8 @@ test('sample JSON matches a fresh script run and covers the five example cases',
     await promisify(execFile)(process.execPath, ['--import', 'tsx', script, path], { timeout: 110_000 });
     const stored = await readFile(new URL('../assets/samples/charts.json', import.meta.url), 'utf8');
     assert.equal(await readFile(path, 'utf8'), stored);
-    const samples: { id: string; image: string; title: string; result: CheckResult }[] = JSON.parse(stored);
+    const samples: { id: string; image: string; result: CheckResult }[] = JSON.parse(stored);
+    for (const sample of samples) assert.ok(!('title' in sample));
     const cases = samples.map(({ result }) => {
       if (result.status === 'refused') return 'refused';
       const checked = result.rows.filter(row => row.status === 'match').length;
@@ -228,8 +230,8 @@ test('sample JSON matches a fresh script run and covers the five example cases',
     });
     assert.deepEqual(cases, ['vbar', 'hbar', 'line', 'partial', 'refused']);
     for (const sample of samples) {
-      const presentation = presentChart(sample.result, sample.title);
-      assert.equal(presentation.title, sample.title);
+      const presentation = presentChart(sample.result);
+      if (sample.result.status === 'refused') assert.deepEqual([sample.result.rows, presentation.rows], [[], []]);
       if (sample.result.status === 'ok') assert.equal(planAudio(sample.result).events.length, presentation.rows.length);
     }
   } finally {
@@ -241,4 +243,25 @@ test('says bar extremes with the value and the item', () => {
   const axis = axes('vbar', [0, 50, 100]);
   const result = ok(axis, [checked(axis, 0, 20), checked(axis, 1, 80), checked(axis, 2, 50)]);
   assert.equal(presentChart(result).summary, 'Verified 3 of 3 points. Highest verified value: 80 for B. Lowest: 20 for A.');
+});
+
+test('shows the name read from the image, not the AI name, for rows that were not verified', () => {
+  const axis = axes('vbar', [10, 50, 90]);
+  const differs = { ...checked(axis, 1, 70, 'differs'), row: { label: 'AI-only name', value: 70 } };
+  const unnamed = { ...checked(axis, 2, 40, 'unreadable'), row: { label: 'Another AI name', value: 40 }, measuredLabel: null };
+  const presentation = presentChart(ok(axis, [checked(axis, 0, 20), differs, unnamed]));
+  assert.deepEqual(presentation.rows.map(row => row.label), ['A', 'B', 'Item 3']);
+  assert.ok(!JSON.stringify(presentation).includes('AI'));
+});
+
+test('a chart with no verified point says why and plays one cue', () => {
+  const axis = axes('hbar', [10, 50, 90]);
+  const result = ok(axis, [0, 1, 2].map(i => checked(axis, i, 30 + i, 'differs')));
+  const presentation = presentChart(result);
+  assert.match(presentation.summary, /^None of the 3 points could be checked against the chart\. Most often: .+ Try a sharper image, or try another chart\.$/);
+  assert.ok(presentation.rows.every(row => row.value === null));
+  const plan = planAudio(result);
+  assert.equal(plan.status, 'none-verified');
+  assert.deepEqual(plan.events.map(event => event.kind), ['unverified']);
+  assert.equal(audioForPoint(plan, 0), undefined);
 });

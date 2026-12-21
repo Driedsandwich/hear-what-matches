@@ -31,7 +31,7 @@ export interface UnverifiedEvent extends EventTime {
 export type AudioEvent = ToneEvent | UnverifiedEvent;
 export type AudioPlan =
   | { status: 'ok'; events: AudioEvent[] }
-  | { status: 'refused'; events: [UnverifiedEvent] };
+  | { status: 'refused' | 'none-verified'; events: [UnverifiedEvent] };
 
 function cue(at: number, pan: number): UnverifiedEvent {
   return { kind: 'unverified', at, pan, duration: audioSettings.cue.duration };
@@ -40,6 +40,8 @@ function cue(at: number, pan: number): UnverifiedEvent {
 export function planAudio(result: CheckResult): AudioPlan {
   if (result.status === 'refused') return { status: 'refused', events: [cue(0, 0)] };
   const rows = chartRows(result);
+  // With nothing verified there is no shape to hear: one cue, like a refused chart.
+  if (!rows.some(row => row.value !== null)) return { status: 'none-verified', events: [cue(0, 0)] };
   const axes = result.axes;
   const ticks = (axes?.value.ticks ?? []).map(tick => tick.value).filter(Number.isFinite);
   const low = Math.min(...ticks);
