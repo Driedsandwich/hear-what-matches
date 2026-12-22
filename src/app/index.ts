@@ -4,7 +4,7 @@ import { button, element, icon } from './dom.js';
 import { originalImage, renderResult } from './result.js';
 import type { ImageView } from './result.js';
 import { progressNotice, stages, toChartView, transition } from './model.js';
-import type { AppState, Notice, Sample } from './model.js';
+import type { AppState, Notice, Sample, Stage } from './model.js';
 
 export const APP_NAME = 'Hear What Matches';
 
@@ -15,6 +15,8 @@ interface AppOptions {
 
 const defaultSample = 'm05';
 const modelBytes = int4Weights.encoder.bytes + int4Weights.decoder.bytes;
+const modelSize = `The model is about ${Math.round(modelBytes / 1_000_000)} MB. This browser can reuse the download for future charts.`;
+const stageOrder = Object.keys(stages) as Stage[];
 const fileTypes = 'image/png,image/jpeg,.png,.jpg,.jpeg';
 const mb = (bytes: number) => (bytes / 1_000_000).toFixed(1);
 
@@ -69,16 +71,17 @@ export async function createApp(
   fileHelp.id = 'file-help';
   drop.append(fileLabel, fileHelp);
   upload.append(uploadTitle, drop,
-    element('p', 'privacy', 'Your image stays in this browser.'),
+    element('p', 'privacy', 'Your image stays in this browser. Free to use.'),
     element('p', 'method', 'We compare what the AI reads with a separate measurement from the image pixels.'));
 
-  main.append(progressSlot, listenSlot, originalSlot, summarySlot, upload, tableSlot);
+  main.append(progressSlot, listenSlot, summarySlot, originalSlot, upload, tableSlot);
   const announcements = element('div', 'sr-only');
   announcements.setAttribute('role', 'status');
   root.replaceChildren(header, main, announcements);
 
   let state: AppState = { kind: 'empty' };
   let samples: Sample[] = [];
+  let lastSample: Sample | undefined;
   let sampleLoadError = false;
   let image: ImageView | undefined;
   let imageUrl: string | undefined;
@@ -88,14 +91,20 @@ export async function createApp(
   let allowModel: (() => void) | undefined;
   let stopSound: (() => void) | undefined;
   let audio: AudioContext | undefined;
-  let readRows: HTMLElement | undefined;
-  let download: HTMLElement | undefined;
-  let downloadBar: HTMLProgressElement | undefined;
+  const pointSound = { enabled: true };
+  let reading: {
+    heading: HTMLElement;
+    steps: HTMLLIElement[];
+    rows: HTMLElement;
+    download: HTMLElement;
+    downloadText: HTMLElement;
+    downloadBar: HTMLProgressElement;
+  } | undefined;
 
-  function activateImage(src?: string, title?: string) {
+  function activateImage(next?: ImageView) {
     if (imageUrl) URL.revokeObjectURL(imageUrl);
-    imageUrl = src?.startsWith('blob:') ? src : undefined;
-    image = src && title ? { src, title } : undefined;
+    imageUrl = next?.src.startsWith('blob:') ? next.src : undefined;
+    image = next;
   }
 
   function focus(element?: HTMLElement) {
@@ -105,14 +114,30 @@ export async function createApp(
     }
   }
 
+  function updateStage(stage: Stage) {
+    if (!reading) return;
+    reading.heading.textContent = stages[stage];
+    const current = stageOrder.indexOf(stage);
+    for (const [i, item] of reading.steps.entries()) {
+      item.classList.toggle('current', i === current);
+      item.classList.toggle('complete', i < current);
+      if (i === current) item.setAttribute('aria-current', 'step');
+      else item.removeAttribute('aria-current');
+      const check = item.querySelector('svg');
+      if (i < current && !check) item.prepend(icon('check'));
+      else if (i >= current) check?.remove();
+    }
+  }
+
   function updateProgress() {
-    if (state.kind !== 'reading' || !readRows || !download || !downloadBar) return;
-    readRows.textContent = `${state.rows} ${state.rows === 1 ? 'row' : 'rows'} read`;
+    if (state.kind !== 'reading' || !reading) return;
+    const { rows, download, downloadText, downloadBar } = reading;
+    rows.textContent = `${state.rows} ${state.rows === 1 ? 'row' : 'rows'} read`;
     const received = [...state.files.values()].reduce((sum, bytes) => sum + bytes, 0);
     download.hidden = state.stage !== 'model' || state.files.size === 0;
     if (!download.hidden) {
       downloadBar.value = received;
-      download.firstChild!.textContent = `${mb(received)} MB received · ${mb(modelBytes)} MB model`;
+      downloadText.textContent = `${mb(received)} MB received · ${mb(modelBytes)} MB model`;
     }
   }
 
@@ -120,14 +145,14 @@ export async function createApp(
     root.dataset.appState = state.kind;
     stopSound?.();
     stopSound = undefined;
-    readRows = download = downloadBar = undefined;
+    reading = undefined;
     for (const slot of [progressSlot, listenSlot, originalSlot, summarySlot, tableSlot]) {
       slot.replaceChildren();
       slot.hidden = true;
     }
 
     if ('chart' in state) {
-      const result = renderResult(state.chart, image, () => audio ??= new AudioContext());
+      const result = renderResult(state.chart, image, () => audio ??= new AudioContext(), pointSound);
       stopSound = result.stop;
       const blocks = [
         [progressSlot, result.progress], [listenSlot, result.pitch], [originalSlot, result.original],
@@ -138,10 +163,11 @@ export async function createApp(
         slot.hidden = false;
       }
       if (moveFocus) {
-        const target = state.kind === 'ok' ? result.pitch : result.progress;
-        focus(target.querySelector('h2') ?? undefined);
+        const heading = result.resultHeading;
+        heading.setAttribute('aria-label', `${heading.textContent}. ${result.outcome}`);
+        focus(heading);
       }
-      return;
+      return result.outcome;
     }
 
     const panel = element('section', 'card activity');
@@ -160,38 +186,41 @@ export async function createApp(
       cancel.addEventListener('click', cancelReading);
       if (state.kind === 'confirm') {
         heading.textContent = 'Download the AI model?';
-        panel.append(element('p', '', `The model is about ${Math.round(modelBytes / 1_000_000)} MB. This browser can reuse the download for future charts.`));
+        heading.id = 'model-consent-title';
+        panel.setAttribute('aria-labelledby', heading.id);
+        const size = element('p', '', modelSize);
+        size.id = 'model-consent-size';
+        panel.append(size);
         const start = button('Download and continue', 'button primary');
         start.dataset.testid = 'start';
+        start.setAttribute('aria-describedby', size.id);
         start.addEventListener('click', () => allowModel?.());
         actions.append(start, cancel);
       } else {
-        heading.textContent = stages[state.stage];
+        // Stage changes are announced through status. Keep the focused heading's name stable.
+        heading.setAttribute('aria-label', 'Reading the chart');
         const track = element('ol', 'stages');
-        const stageKeys = Object.keys(stages) as (keyof typeof stages)[];
-        for (const [i, stage] of stageKeys.entries()) {
-          const current = stage === state.stage;
-          const complete = i < stageKeys.indexOf(state.stage);
-          const item = element('li', current ? 'current' : complete ? 'complete' : '', stages[stage]);
-          if (current) item.setAttribute('aria-current', 'step');
-          if (complete) item.prepend(icon('check'));
-          track.append(item);
-        }
+        const steps = stageOrder.map(stage => element('li', '', stages[stage]));
+        track.append(...steps);
         track.setAttribute('aria-label', 'Reading stages');
-        readRows = element('p', 'read-rows');
-        download = element('div', 'download');
-        downloadBar = element('progress');
+        const rows = element('p', 'read-rows');
+        const download = element('div', 'download');
+        const downloadText = element('p');
+        const downloadBar = element('progress');
         downloadBar.setAttribute('aria-hidden', 'true');
         downloadBar.max = modelBytes;
-        download.append(element('p'), downloadBar);
+        download.append(downloadText, downloadBar);
         actions.append(cancel);
-        panel.append(track, readRows, download);
+        panel.append(track, rows, download);
+        reading = { heading, steps, rows, download, downloadText, downloadBar };
+        updateStage(state.stage);
         updateProgress();
       }
       panel.append(actions);
     } else if (state.kind === 'error') {
       heading.textContent = 'The chart could not be loaded';
       panel.append(element('p', '', state.message));
+      if (moveFocus) heading.setAttribute('aria-label', `${heading.textContent}. ${state.message}`);
     } else if (state.kind === 'empty' && state.stopped) {
       heading.textContent = 'Reading stopped';
       panel.append(element('p', '', 'Try this image again, choose a sample, or add another graph.'));
@@ -207,23 +236,31 @@ export async function createApp(
       panel.append(retry);
     }
     if (moveFocus) focus(heading);
+    if (state.kind === 'error') return state.message;
   }
 
   function dispatch(notice: Notice, moveFocus = false) {
     const previous = state;
     state = transition(state, notice);
     if (state === previous) return;
-    if (notice.type !== 'begin' && state.kind === 'reading' && previous.kind === 'reading' && state.stage === previous.stage) {
+    if (notice.type !== 'begin' && state.kind === 'reading' && previous.kind === 'reading') {
+      if (state.stage !== previous.stage) {
+        updateStage(state.stage);
+        announcements.textContent = stages[state.stage];
+      }
       updateProgress();
       return;
     }
-    // Keep the cancel button focused when a stage change replaces its panel.
-    const keepCancel = previous.kind === 'reading' && listenSlot.contains(document.activeElement)
-      && document.activeElement instanceof HTMLButtonElement;
-    render(moveFocus);
-    if (keepCancel && state.kind === 'reading' && !moveFocus) listenSlot.querySelector('button')?.focus();
-    if (state.kind === 'reading' && !moveFocus) announcements.textContent = stages[state.stage];
-    else if (state.kind !== 'reading') announcements.textContent = '';
+    announcements.textContent = '';
+    const outcome = render(moveFocus);
+    if (notice.type === 'allow' && state.kind === 'reading') announcements.textContent = stages[state.stage];
+    return outcome;
+  }
+
+  function finishReading(notice: Extract<Notice, { type: 'result' | 'error' }>) {
+    const inside = listenSlot.contains(document.activeElement);
+    const outcome = dispatch(notice, inside);
+    if (!inside && outcome) announcements.textContent = outcome;
   }
 
   function interrupt() {
@@ -233,6 +270,13 @@ export async function createApp(
   }
 
   function cancelReading() {
+    if (state.kind === 'confirm' && lastSample) {
+      const inside = listenSlot.contains(document.activeElement);
+      openSample(lastSample);
+      if (inside) sampleSelect.focus();
+      announcements.textContent = `Download cancelled. Showing ${lastSample.title}.`;
+      return;
+    }
     interrupt();
     dispatch({ type: 'cancel' }, true);
   }
@@ -251,7 +295,9 @@ export async function createApp(
         dispatch({ type: 'allow' }, true);
         resolve();
       };
-      dispatch({ type: 'ask' }, true);
+      const inside = listenSlot.contains(document.activeElement);
+      dispatch({ type: 'ask' }, inside);
+      if (!inside) announcements.textContent = `Download the AI model? ${modelSize}`;
     });
   }
 
@@ -270,12 +316,12 @@ export async function createApp(
         if (!await supported(input)) {
           if (signal.aborted) return;
           blob = undefined;
-          dispatch({ type: 'error', message: 'Choose a PNG or JPG image and try again.' }, true);
+          finishReading({ type: 'error', message: 'Choose a PNG or JPG image and try again.' });
           return;
         }
         if (signal.aborted) return;
         const previewImage = { src: URL.createObjectURL(input), title: 'Your chart image' };
-        activateImage(previewImage.src, previewImage.title);
+        activateImage(previewImage);
         const preview = originalImage(previewImage);
         originalSlot.replaceChildren(preview.figure);
         originalSlot.hidden = false;
@@ -288,31 +334,33 @@ export async function createApp(
           },
         });
         if (signal.aborted) return;
-        dispatch({ type: 'result', chart: toChartView(result.check) }, true);
+        finishReading({ type: 'result', chart: toChartView(result.check) });
       } catch {
         if (signal.aborted) return;
         const stage = state.kind === 'reading' ? state.stage : undefined;
         const message = stage === 'model'
           ? 'The AI model could not be loaded. Check your connection and try again.'
           : 'Reading failed. Try again or choose a different image.';
-        dispatch({ type: 'error', message }, true);
+        finishReading({ type: 'error', message });
       } finally {
         if (attempt === controller) attempt = undefined;
       }
     });
   }
 
-  function openSample(sample: Sample) {
+  function openSample(sample: Sample, announce = false) {
     interrupt();
     blob = undefined;
+    lastSample = sample;
     sampleSelect.value = sample.id;
-    activateImage(new URL(sample.image, import.meta.url).href, sample.title);
-    dispatch({ type: 'result', chart: sample });
+    activateImage({ src: new URL(sample.image, import.meta.url).href, title: sample.title, valueAxisTitle: sample.valueAxisTitle });
+    const outcome = dispatch({ type: 'result', chart: sample });
+    if (announce && outcome) announcements.textContent = `${sample.title}. ${outcome}`;
   }
 
   sampleSelect.addEventListener('change', () => {
     const sample = samples.find(({ id }) => id === sampleSelect.value);
-    if (sample) openSample(sample);
+    if (sample) openSample(sample, true);
   });
   file.addEventListener('change', () => {
     const selected = file.files?.[0];

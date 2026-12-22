@@ -18,7 +18,7 @@ export function pitchPlot(plan: AudioPlan, rows: readonly PresentedRow[]) {
   const events = plan.events;
   if (events.some(event => event.kind === 'unverified')) {
     plot.classList.add('has-cues');
-    plot.append(element('span', 'cue-label', 'Cue'), lane);
+    plot.append(element('span', 'cue-label', 'Unverified'), lane);
   }
   const showLabels = rows.length <= 8 && rows.every(({ label }) => /^[\p{L}\p{N}%.-]{1,4}$/u.test(label));
   const end = events.at(-1)?.at ?? 0;

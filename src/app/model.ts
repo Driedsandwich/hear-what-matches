@@ -13,6 +13,7 @@ export interface Sample extends ChartView {
   id: string;
   title: string;
   image: string;
+  valueAxisTitle?: string;
 }
 
 // Raw claims and checker diagnostics stay on this side of the view boundary.

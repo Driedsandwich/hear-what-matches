@@ -210,8 +210,8 @@ select {
 }
 .pitch-plot {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  grid-template-rows: 2.95rem 2.95rem 1.65rem 1.15rem;
+  grid-template-columns: fit-content(43%) minmax(0, 1fr);
+  grid-template-rows: 2.95rem 2.95rem minmax(1.65rem, max-content) 1.15rem;
   align-items: center;
   gap: .1rem .65rem;
   padding: .35rem .95rem 0 0;
@@ -222,7 +222,7 @@ select {
 .high, .low, .cue-label { grid-column: 1; }
 .high { grid-row: 1; align-self: start; line-height: 1; }
 .low { grid-row: 2; align-self: end; line-height: 1; }
-.cue-label { grid-row: 3; }
+.cue-label { grid-row: 3; overflow-wrap: anywhere; }
 .pitch-area, .cue-lane, .pitch-ticks {
   position: relative;
   grid-column: 2;
@@ -296,7 +296,7 @@ select {
 .point-data { font-size: 1.1rem; overflow-wrap: anywhere; }
 .point-status { margin-inline-start: auto; }
 .verification { display: inline-flex; align-items: start; gap: .27rem; font-weight: 750; }
-.verification .icon { margin-block-start: .09em; inline-size: 1rem; block-size: 1rem; }
+.verification .icon { margin-block-start: calc((1lh - 1rem) / 2); inline-size: 1rem; block-size: 1rem; }
 .reason { color: var(--muted); font-size: .94rem; }
 .point-nav {
   display: grid;
@@ -306,13 +306,25 @@ select {
   margin-block-start: .58rem;
 }
 .range-help { grid-column: 1 / -1; overflow-wrap: anywhere; color: var(--muted); text-align: center; font-size: .9rem; }
+.tone-toggle {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: start;
+  justify-self: center;
+  gap: .35rem;
+  margin-block-start: .3rem;
+  cursor: pointer;
+  font-size: .9rem;
+}
+.tone-toggle input { flex: none; margin: .22em 0 0; accent-color: var(--accent); }
 .point-range { min-inline-size: 0; inline-size: 100%; block-size: 1.65rem; margin: 0; accent-color: var(--accent); cursor: pointer; }
 .step { min-inline-size: 2.75rem; padding-inline: .4rem; }
 .no-pitch, .sound-error { margin-block: .5rem; color: var(--muted); }
 
 .original { padding-block-end: .75rem; }
 .original-head { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .4rem 1rem; }
-.chart-title { margin-block-start: .25rem; color: var(--muted); }
+.chart-title, .image-axis { margin-block-start: .25rem; color: var(--muted); }
+.image-axis { text-align: center; font-size: .9rem; }
 .image-legend { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; font-weight: 650; }
 .legend-ring, .image-mark {
   border: .13rem solid var(--verified);
@@ -342,6 +354,8 @@ select {
 .image-unavailable { padding-block: 1rem; color: var(--muted); }
 
 .table-card { overflow-wrap: anywhere; }
+.axis-note { color: var(--muted); }
+.table-card .axis-note { margin-block-start: .45rem; }
 table { inline-size: 100%; border-collapse: collapse; text-align: start; }
 .item-column { inline-size: 23%; }
 .value-column { inline-size: 24%; }
@@ -374,9 +388,6 @@ td .reason { margin-block-start: .15rem; }
   .sample-picker { inline-size: min(100%, 20rem); }
   .workspace, .app:is([data-app-state="empty"], [data-app-state="reading"], [data-app-state="confirm"], [data-app-state="error"]) .workspace {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: 'progress' 'listen' 'original' 'summary' 'upload' 'table';
-  }
-  .app:is([data-app-state="refused"], [data-app-state="none-verified"]) .workspace {
     grid-template-areas: 'progress' 'listen' 'summary' 'original' 'upload' 'table';
   }
   .progress { padding: 0 0 .8rem; border: 0; }
@@ -388,7 +399,7 @@ td .reason { margin-block-start: .15rem; }
   .listen-head { flex-direction: column-reverse; align-items: start; margin-block-end: .65rem; }
   .listen-head .primary { margin-block-end: .12rem; }
   .pitch-plot:not(.has-cues) { grid-template-rows: 2.3rem 2.3rem 1.1rem; }
-  .pitch-plot { grid-template-rows: 2.3rem 2.3rem 1.48rem 1.1rem; gap: .1rem .25rem; padding-inline-end: .55rem; }
+  .pitch-plot { grid-template-rows: 2.3rem 2.3rem minmax(1.48rem, max-content) 1.1rem; gap: .1rem .25rem; padding-inline-end: .55rem; }
   .original-slot, .table-slot { margin-block-start: .75rem; }
   .summary { margin-block-start: .35rem; }
   .picture img { max-block-size: 20rem; }

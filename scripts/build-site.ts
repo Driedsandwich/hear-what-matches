@@ -8,13 +8,13 @@ import type { CheckResult } from '../src/core/types.js';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const site = join(root, 'dist-site');
 const pieces = 'assets/reader/pieces.json';
-const titles = {
-  m05: 'Profit and loss by quarter',
-  v04: 'Share of trips by mode',
-  h02: 'Plastic found on the beach',
-  m04: 'Reservoir level',
-  x01: 'Cost per unit (log scale)',
-} as const;
+const sampleLabels: Record<string, { title: string; valueAxisTitle?: string }> = {
+  m05: { title: 'Profit and loss by quarter', valueAxisTitle: 'Million' },
+  v04: { title: 'Share of trips by mode', valueAxisTitle: 'Share of trips' },
+  h02: { title: 'Plastic found on the beach', valueAxisTitle: 'Pieces' },
+  m04: { title: 'Reservoir level', valueAxisTitle: 'Percent full' },
+  x01: { title: 'Cost per unit (log scale)' },
+};
 
 async function copy(source: string, destination = source) {
   const path = join(site, destination);
@@ -33,13 +33,13 @@ async function main() {
   await rm(site, { recursive: true, force: true });
   await mkdir(join(site, 'app'), { recursive: true });
   const samples = JSON.parse(await readFile(join(root, 'assets/samples/charts.json'), 'utf8')) as
-    { id: keyof typeof titles; image: string; result: CheckResult }[];
+    { id: string; image: string; result: CheckResult }[];
   const manifest = await Promise.all(samples.map(async ({ id, image, result }) => {
-    const title = titles[id];
-    if (!title) throw new Error(`A sample title is required for ${id}`);
+    if (!Object.hasOwn(sampleLabels, id)) throw new Error(`A sample title is required for ${id}`);
+    const labels = sampleLabels[id];
     const target = `assets/samples/${id}.png`;
     await copy(image, target);
-    return { id, title, image: `../${target}`, ...toChartView(result, title) };
+    return { id, ...labels, image: `../${target}`, ...toChartView(result, labels.title) };
   }));
 
   const ocrLicenses = await readdir(join(root, 'vendor/tesseract-core/licenses'));
