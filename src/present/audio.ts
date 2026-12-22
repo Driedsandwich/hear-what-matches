@@ -8,6 +8,8 @@ export const audioSettings = {
   stepDuration: 0.32,
   minStepDuration: 0.18,
   startDelay: 0.01,
+  /** Below 1, so every point is audible in either ear alone. */
+  maxPan: 0.6,
   tone: { duration: 0.15, waveform: 'sine', gain: 0.17 },
   cue: { duration: 0.09, gain: 0.12, smoothing: 0 }, // Zero gives white noise.
   envelope: { attack: 0.008, release: 0.025 },
@@ -60,7 +62,7 @@ export function planAudio(result: CheckResult): AudioPlan {
   let at = 0;
   const events = rows.map(({ value }, i): AudioEvent => {
     if (i > 0) at += secondsPerPixel * gaps[i - 1] || stepDuration;
-    const pan = rows.length === 1 ? 0 : -1 + 2 * i / (rows.length - 1);
+    const pan = rows.length === 1 ? 0 : audioSettings.maxPan * (2 * i / (rows.length - 1) - 1);
     if (value === null || span <= 0 || !Number.isFinite(span)) return cue(at, pan);
     const relativeValue = Math.max(0, Math.min(1, (value - low) / span));
     const frequencyHz = minFrequencyHz * (maxFrequencyHz / minFrequencyHz) ** relativeValue;

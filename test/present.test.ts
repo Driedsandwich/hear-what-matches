@@ -139,7 +139,8 @@ test('plays in visual order and preserves unequal category intervals', () => {
   const result = ok({ ...axis, unevenCategories: true }, rows);
   const [a, b, c] = planAudio(result).events;
   assert.deepEqual(presentChart(result).rows.map(row => row.label), ['A', 'B', 'C']);
-  assert.deepEqual([a.pan, b.pan, c.pan], [-1, 0, 1]);
+  assert.deepEqual([a.pan, b.pan, c.pan], [-audioSettings.maxPan, 0, audioSettings.maxPan]);
+  assert.ok(audioSettings.maxPan > 0 && audioSettings.maxPan < 1); // At 1, one ear alone hears nothing.
   assert.ok(frequency(a) < frequency(b) && frequency(b) < frequency(c));
   assert.ok(Math.abs(b.at - a.at - audioSettings.minStepDuration) < 1e-12);
   assert.ok(Math.abs((c.at - b.at) / (b.at - a.at) - 5) < 1e-12);
