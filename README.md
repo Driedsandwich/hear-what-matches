@@ -32,7 +32,7 @@ The pass line was fixed before measuring. The final test had 52 images from four
 | Final test | Result |
 |---|---|
 | Points verified and voiced, with the real AI | 128 of 283 (45%) |
-| Wrong AI points that passed the check | 0 of 68 |
+| Wrong AI readings that passed the check | 0 of 68 |
 | Charts that must be refused, refused | 12 of 12 |
 
 More than half of the points in this test stayed unverified. No blind or low-vision person has tested the tool yet.
