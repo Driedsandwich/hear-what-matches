@@ -46,7 +46,7 @@ function describeExtremes(rows: VerifiedRow[], format: Intl.NumberFormat, kind?:
     if (names.length > 2) return `${names[0]} and ${names.length - 1} other items`;
     return names.join(' and ');
   };
-  return `Highest verified value: ${format.format(high)} ${place} ${labels(high)}. Lowest: ${format.format(low)} ${place} ${labels(low)}.`;
+  return `Highest verified value: ${format.format(high)} ${place} ${labels(high)}. Lowest verified value: ${format.format(low)} ${place} ${labels(low)}.`;
 }
 
 function describeTrend(rows: ChartRow[]): string | undefined {
@@ -95,7 +95,12 @@ export function presentChart(result: CheckResult, title?: string | null): ChartP
   const checked = entries.filter((row): row is VerifiedRow => row.value !== null);
   if (!checked.length) return { status: result.status, title: heading, rows, summary: describeNoneVerified(entries) };
   const sentences = [`Verified ${checked.length} of ${rows.length} ${rows.length === 1 ? 'point' : 'points'}.`];
-  if (checked.length > 1) sentences.push(describeExtremes(checked, format, result.axes?.kind));
+  if (checked.length > 1) {
+    sentences.push(describeExtremes(checked, format, result.axes?.kind));
+    // The extremes cover verified points only; a listener cannot see that the real peak may be elsewhere.
+    const open = rows.length - checked.length;
+    if (open) sentences.push(`The ${open === 1 ? 'unverified point' : `${open} unverified points`} may be higher or lower.`);
+  }
   const trend = result.axes?.kind === 'line' ? describeTrend(entries) : undefined;
   if (trend) sentences.push(trend);
   return { status: result.status, title: heading, rows, summary: sentences.join(' ') };

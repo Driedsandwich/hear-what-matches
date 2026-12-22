@@ -62,7 +62,7 @@ test('keeps all unverified values out of the table, summary and pitch plan', () 
     ['Could not verify', 'Not read by the AI', 'Could not verify', 'Could not verify']);
   assert.ok(presentation.rows.every(row => row.explanation.length > 0));
   assert.equal(presentation.summary,
-    'Verified 3 of 7 points. Highest verified value: 60 at G. Lowest: 10 at A. Verified values rose from the point at F to the point at G.');
+    'Verified 3 of 7 points. Highest verified value: 60 at G. Lowest verified value: 10 at A. The 4 unverified points may be higher or lower. Verified values rose from the point at F to the point at G.');
   const plan = planAudio(result);
   assert.deepEqual(plan, planAudio(input(-654321)));
   assert.deepEqual(plan.events.map(event => event.kind),
@@ -75,7 +75,7 @@ test('keeps all unverified values out of the table, summary and pitch plan', () 
 test('does not infer a line trend across an axis item with no visible mark', () => {
   const axis = axes('line', [10, 35, 60]);
   const result = ok(axis, [checked(axis, 0, 20), checked(axis, 2, 60)]);
-  assert.equal(presentChart(result).summary, 'Verified 2 of 2 points. Highest verified value: 60 at C. Lowest: 20 at A.');
+  assert.equal(presentChart(result).summary, 'Verified 2 of 2 points. Highest verified value: 60 at C. Lowest verified value: 20 at A.');
 });
 
 test('a refused chart has one unpitched cue and no individual point audio', () => {
@@ -242,7 +242,7 @@ test('sample JSON matches a fresh script run and covers the five example cases',
 test('says bar extremes with the value and the item', () => {
   const axis = axes('vbar', [0, 50, 100]);
   const result = ok(axis, [checked(axis, 0, 20), checked(axis, 1, 80), checked(axis, 2, 50)]);
-  assert.equal(presentChart(result).summary, 'Verified 3 of 3 points. Highest verified value: 80 for B. Lowest: 20 for A.');
+  assert.equal(presentChart(result).summary, 'Verified 3 of 3 points. Highest verified value: 80 for B. Lowest verified value: 20 for A.');
 });
 
 test('shows the name read from the image, not the AI name, for rows that were not verified', () => {

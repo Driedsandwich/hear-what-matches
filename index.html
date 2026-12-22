@@ -11,9 +11,10 @@
       import { createApp } from './app/index.js';
       import { createChartEngine } from './app/engine.js';
       const modelsBaseUrl = './models/int4/';
+      const modelPartBytes = 40 * 1024 * 1024; // The weights are split by scripts/split-weights.mjs.
       const assetsBaseUrl = new URL('./', document.baseURI);
       await createApp(document.querySelector('#app'), {
-        engine: createChartEngine({ assetsBaseUrl, modelsBaseUrl }),
+        engine: createChartEngine({ assetsBaseUrl, modelsBaseUrl, modelPartBytes }),
       });
     </script>
   </body>
