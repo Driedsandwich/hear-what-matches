@@ -17,6 +17,9 @@ const defaultSample = 'm05';
 const modelBytes = int4Weights.encoder.bytes + int4Weights.decoder.bytes;
 const modelSize = `The model is about ${Math.round(modelBytes / 1_000_000)} MB. This browser can reuse the download for future charts.`;
 const stageOrder = Object.keys(stages) as Stage[];
+// A phone with 4 GB of memory closed the tab while the model loaded. Only Chromium reports this value.
+const lowMemory = ((navigator as { deviceMemory?: number }).deviceMemory ?? 8) <= 4;
+const memoryNote = 'This device may not have enough memory for the AI model, and the page may close. The sample charts work without it.';
 const fileTypes = 'image/png,image/jpeg,.png,.jpg,.jpeg';
 const mb = (bytes: number) => (bytes / 1_000_000).toFixed(1);
 
@@ -191,9 +194,16 @@ export async function createApp(
         const size = element('p', '', modelSize);
         size.id = 'model-consent-size';
         panel.append(size);
+        const described = [size.id];
+        if (lowMemory) {
+          const note = element('p', '', memoryNote);
+          note.id = 'model-consent-memory';
+          described.push(note.id);
+          panel.append(note);
+        }
         const start = button('Download and continue', 'button primary');
         start.dataset.testid = 'start';
-        start.setAttribute('aria-describedby', size.id);
+        start.setAttribute('aria-describedby', described.join(' '));
         start.addEventListener('click', () => allowModel?.());
         actions.append(start, cancel);
       } else {
@@ -297,7 +307,7 @@ export async function createApp(
       };
       const inside = listenSlot.contains(document.activeElement);
       dispatch({ type: 'ask' }, inside);
-      if (!inside) announcements.textContent = `Download the AI model? ${modelSize}`;
+      if (!inside) announcements.textContent = `Download the AI model? ${modelSize}${lowMemory ? ` ${memoryNote}` : ''}`;
     });
   }
 

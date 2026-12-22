@@ -83,7 +83,7 @@ const clearLog = page => page.evaluate(() => { window.updates.length = 0; });
 const audio = page => page.evaluate(() => window.audioLog);
 const pass = (number, detail) => console.log(`PASS ${number}  ${detail}`);
 
-async function open(path = '/', width = 1440) {
+async function open(path = '/', width = 1440, deviceMemory = 8) {
   const page = await browser.newPage({ viewport: { width, height: 1000 }, deviceScaleFactor: 1 });
   await page.route('**/*', route => route.request().url().startsWith(origin)
     ? route.continue() : route.abort());
@@ -91,6 +91,7 @@ async function open(path = '/', width = 1440) {
   page.on('console', entry => {
     if (missing.test(entry.text())) errors.push(entry.text());
   });
+  await page.addInitScript(value => Object.defineProperty(navigator, 'deviceMemory', { value }), deviceMemory);
   await page.addInitScript(() => {
     window.audioLog = { created: 0, starts: [], interrupted: 0 };
     const NativeAudioContext = AudioContext;
@@ -349,7 +350,15 @@ try {
   assert.match(await fixture.locator(`#${size}`).textContent(), /about 329 MB/);
   assert.ok((await ax(fixture)).some(node => node.role.value === 'button' &&
     node.name?.value === 'Download and continue' && /about 329 MB/.test(node.description?.value)));
-  pass(9, 'Consent is named Download the AI model? and the continue button includes the 329 MB explanation in AX.');
+  assert.equal(await fixture.locator('#model-consent-memory').count(), 0);
+  const small = await open('/audit.html', 375, 4);
+  await read(small);
+  await small.evaluate(() => { window.audit.stage('preflight'); window.audit.ask(); });
+  const described = (await small.getByTestId('start').getAttribute('aria-describedby')).split(' ');
+  assert.equal(described.length, 2);
+  assert.match(await small.locator(`#${described[1]}`).textContent(), /may not have enough memory/);
+  await small.close();
+  pass(9, 'Consent is named Download the AI model? and the continue button includes the 329 MB explanation in AX. A 4 GB device also gets a memory warning.');
 
   await start.press('Enter');
   await fixture.keyboard.press('Tab');
