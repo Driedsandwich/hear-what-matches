@@ -37,6 +37,17 @@ The pass line was fixed before measuring. The final test had 52 images from four
 
 More than half of the points in this test stayed unverified. No blind or low-vision person has tested the tool yet.
 
+## Limits
+
+- One series, one linear axis. Pie charts, stacked bars, several lines, and logarithmic axes are declined.
+- Reading a new chart needs a computer-class amount of memory. On an Android phone with 4 GB, the samples and the declined charts worked, but the browser closed the tab while the AI model was loading. The page warns such devices before the download.
+- The first new chart downloads about 329 MB of model weights. After that, a chart took 4 to 8 seconds in Chrome with WebGPU on an Apple-silicon Mac, and about 67 seconds without WebGPU.
+- The page does not read the title or the unit of an axis from your own image.
+
+## How it was built
+
+This project was made during ForgeHacks in December 2026 by one student working with AI agents. One coordinating agent (Claude) set requirements and tests. Other agents (OpenAI Codex) built the parts separately: the model conversion, the pixel measurement, the test charts, the page, and the MCP server. The agent that wrote the measurement never saw the final test charts, and every delivery was run again before it was merged. The commit history starts after the hackathon opened. Commit messages are in Japanese.
+
 ## Run it
 
 Node.js 22 or later.

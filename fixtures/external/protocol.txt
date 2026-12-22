@@ -1,3 +1,5 @@
+Working note in Japanese. The English protocol and results are in fixtures/PROTOCOL.md.
+
 # 外部見本の分割と採点
 
 描画前に分割を固定。各道具で縦棒・横棒・折れ線・対象外をそれぞれ連番 01〜04 にし、奇数を dev、偶数を held-out にする。各道具の各組は対象内6枚と対象外2枚。計64枚。タイトル・数値・表示条件は生成台本で指定する。生成台本は採点結果を入力に取らない。

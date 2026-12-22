@@ -22,7 +22,7 @@ const types = {
 };
 
 export async function serve({ models, pieces, port = 8098, isolation = true, onRequest } = {}) {
-  const modelDir = resolve(models ?? `${process.env.HOME}/codexq/out/x2052-weights2-1221.files/models/int4`);
+  const modelDir = resolve(models ?? 'models/int4');
   const vocabulary = resolve(root, 'assets/reader/pieces.json');
   if (!pieces) await access(vocabulary).catch(() => copyFile(resolve(dirname(modelDir), 'pieces.json'), vocabulary));
   const files = new Map([

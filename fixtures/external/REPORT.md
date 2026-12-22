@@ -1,3 +1,5 @@
+Working note in Japanese. The English protocol and results are in fixtures/PROTOCOL.md.
+
 # 外部描画ツールでの検算
 
 | 組 | 描画ツール | A 誤合格 前→後 | B 対象外を拒否 前→後 | C 正解行が合格 前→後 | 対象内の図を拒否 前→後 | 拒否理由別の枚数 前→後 |
