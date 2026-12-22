@@ -266,3 +266,11 @@ test('a chart with no verified point says why and plays one cue', () => {
   assert.deepEqual(plan.events.map(event => event.kind), ['unverified']);
   assert.equal(audioForPoint(plan, 0), undefined);
 });
+
+test('a stroke that OCR read beside a name is not shown', () => {
+  const axis = axes('vbar', [10, 30, 50]);
+  const names = ['| Lentils', 'Rice_', '|'];
+  const rows = names.map((name, i) => ({ ...checked(axis, i, 40, 'differs'), measuredLabel: name }));
+  const chart = presentChart({ status: 'ok', reason: null, axes: axis, rows, missing: [], ocrText: '' } as unknown as CheckResult);
+  assert.deepEqual(chart.rows.map(row => row.label), ['Lentils', 'Rice', 'Item 3']);
+});

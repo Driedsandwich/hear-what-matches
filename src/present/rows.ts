@@ -13,6 +13,11 @@ export interface ChartRow {
   category?: number;
 }
 
+/** OCR sometimes reads an axis line as a stroke beside the name. Drop it from the shown name. */
+function readName(text: string | null | undefined): string {
+  return (text ?? '').replace(/^[\s|¦_~]+|[\s|¦_~]+$/gu, '');
+}
+
 function verifiedValue(row: CheckedRow, axes: Axes | null): number | null {
   const value = row.row.value;
   if (row.status !== 'match' || !Number.isFinite(value)) return null;
@@ -34,8 +39,8 @@ export function chartRows(result: CheckResult): ChartRow[] {
   const rows = result.rows.map((row, i): ChartRow => {
     // Only a matched row's name was checked against the chart. Otherwise use the
     // name read from the image itself, never the AI's unchecked name.
-    const shown = row.status === 'match' ? row.row.label : row.measuredLabel;
-    const label = shown?.trim() || `Item ${i + 1}`;
+    const shown = row.status === 'match' ? row.row.label.trim() : readName(row.measuredLabel);
+    const label = shown || `Item ${i + 1}`;
     const point = row.measuredPoint ?? row.claimedPoint;
     const key = labelKey(row.row.label);
     const byLabel = key ? categories.filter(category =>
@@ -59,7 +64,7 @@ export function chartRows(result: CheckResult): ChartRow[] {
   });
   for (const { category } of result.missing) {
     entries.push({
-      label: category.label ?? 'Unnamed chart item',
+      label: readName(category.label) || 'Unnamed chart item',
       status: 'missing',
       explanation: 'The checker found this item in the chart.',
       value: null,
