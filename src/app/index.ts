@@ -291,7 +291,8 @@ export async function createApp(
     dispatch({ type: 'cancel' }, true);
   }
 
-  function askForModel(signal: AbortSignal): Promise<void> {
+  function askForModel(signal: AbortSignal, stored: boolean): Promise<void> {
+    if (stored && !lowMemory) return Promise.resolve();
     return new Promise((resolve, reject) => {
       signal.throwIfAborted();
       const onAbort = () => {

@@ -3,7 +3,7 @@ import { createChartOcr } from '../ocr/index.js';
 import { openReader } from './browser-reader.js';
 import { createEngine } from './engine.js';
 import type { ChartEngine } from './engine.js';
-import { int4Weights, loadWeight } from './weights.js';
+import { int4Weights, loadWeight, weightsStored } from './weights.js';
 
 export type { Backend, ChartEngine, EngineEvent, EngineResult, ReadOptions } from './engine.js';
 
@@ -62,6 +62,7 @@ export function createChartEngine(options: EngineOptions = {}): ChartEngine {
       workerBlobURL: false,
       cacheMethod: 'none',
     }),
+    stored: () => weightsStored(Object.values(int4Weights).map(weight => new URL(weight.file, models).href)),
     async weights(notify, signal) {
       const load = (weight: typeof int4Weights.encoder | typeof int4Weights.decoder) =>
         loadWeight(new URL(weight.file, models).href, weight, signal, (received, attempt) =>

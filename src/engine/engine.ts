@@ -23,8 +23,8 @@ export type EngineResult =
 export interface ReadOptions {
   signal?: AbortSignal;
   onEvent?: (event: EngineEvent) => void;
-  /** Invoked after preflight succeeds, before a model is loaded. */
-  beforeModel?: (signal: AbortSignal) => Promise<void>;
+  /** Invoked after preflight succeeds, before a model is loaded. stored is true when no download is needed. */
+  beforeModel?: (signal: AbortSignal, stored: boolean) => Promise<void>;
 }
 
 export interface ChartEngine {
@@ -50,6 +50,7 @@ type Notify = (event: EngineEvent) => void;
 export interface Dependencies {
   raster(image: Blob): Promise<Raster>;
   ocr(): Promise<Ocr>;
+  stored(): Promise<boolean>;
   weights(notify: Notify, signal: AbortSignal): Promise<ModelBuffers>;
   reader(backend: Backend, weights: ModelBuffers, signal: AbortSignal): Promise<Reader>;
 }
@@ -105,7 +106,10 @@ export function createEngine(deps: Dependencies, initialBackend: Backend): Chart
     for (;;) {
       const backend = preferred;
       if (!loaded && !weights) {
-        if (beforeModel) await abortable(beforeModel(signal), signal);
+        if (beforeModel) {
+          const stored = await abortable(deps.stored(), signal);
+          await abortable(beforeModel(signal, stored), signal);
+        }
         notify({ type: 'stage', stage: 'model' });
         weights = await abortable(deps.weights(notify, signal), signal);
         signal.throwIfAborted();

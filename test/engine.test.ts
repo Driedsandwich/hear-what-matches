@@ -3,7 +3,7 @@ import { test } from '@vitest/runner';
 import type { Raster, Word } from '../src/core/index.js';
 import { createEngine } from '../src/engine/engine.js';
 import type { Backend, Dependencies, EngineEvent, Reader } from '../src/engine/engine.js';
-import { loadWeight } from '../src/engine/weights.js';
+import { loadWeight, weightsStored } from '../src/engine/weights.js';
 
 const blob = new Blob();
 const lines = ['TITLE | Sample', 'Name | Value', 'Alpha | 35', 'Beta | 70', 'Gamma | 58'];
@@ -60,6 +60,7 @@ function fakes(overrides: Partial<Dependencies> = {}) {
         async close() { calls.ocrClosed++; },
       };
     },
+    stored: async () => false,
     async weights() { calls.weights++; return { encoder: new Uint8Array(0), decoder: new Uint8Array(0) }; },
     reader: getReader,
     ...overrides,
@@ -302,6 +303,22 @@ test('engine weight cache retries same-size corruption once and verifies cached 
   assert.deepEqual(progress, [0, 3]);
   assert.equal(requests, 1);
   assert.equal(storage.deleted, 1);
+});
+
+test('engine tells the model gate whether a download is needed', async () => {
+  const seen: boolean[] = [];
+  for (const stored of [true, false]) {
+    const engine = createEngine(fakes({ stored: async () => stored }).deps, 'webgpu');
+    await engine.read(blob, { beforeModel: async (_signal, known) => { seen.push(known); } });
+    await engine.close();
+  }
+  assert.deepEqual(seen, [true, false]);
+
+  assert.equal(await weightsStored([url, url], fakeStorage('abc')), true);
+  assert.equal(await weightsStored([url], fakeStorage()), false);
+  const half = { open: async () => ({ ...await fakeStorage().open(), match: async (key: RequestInfo | URL) => key === url ? new Response('abc') : undefined }) };
+  assert.equal(await weightsStored([url, `${url}2`], half), false);
+  assert.equal(await weightsStored([url], { open: async () => { throw new Error('blocked'); } }), false);
 });
 
 test('engine retries an invalid download only once, and proceeds if Cache Storage is full', async () => {

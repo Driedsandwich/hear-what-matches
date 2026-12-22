@@ -96,6 +96,19 @@ async function fetchParts(
   }));
 }
 
+/** True when every weight is already in this browser's storage. */
+export async function weightsStored(
+  urls: string[], storage: WeightStorage | undefined = globalThis.caches,
+): Promise<boolean> {
+  try {
+    const cache = await storage?.open(weightCacheName);
+    if (!cache) return false;
+    return (await Promise.all(urls.map(url => cache.match(url)))).every(Boolean);
+  } catch {
+    return false;
+  }
+}
+
 export async function loadWeight(
   url: string, weight: Weight, signal: AbortSignal, progress: (received: number, attempt: number) => void,
   storage: WeightStorage | undefined = globalThis.caches, fetchAsset = globalThis.fetch,
