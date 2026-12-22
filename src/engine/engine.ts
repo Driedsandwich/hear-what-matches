@@ -23,6 +23,8 @@ export type EngineResult =
 export interface ReadOptions {
   signal?: AbortSignal;
   onEvent?: (event: EngineEvent) => void;
+  /** Invoked after preflight succeeds, before a model is loaded. */
+  beforeModel?: (signal: AbortSignal) => Promise<void>;
 }
 
 export interface ChartEngine {
@@ -68,7 +70,7 @@ export function createEngine(deps: Dependencies, initialBackend: Backend): Chart
   let active: { controller: AbortController; result: Promise<EngineResult> } | undefined;
   let closing: Promise<void> | undefined;
 
-  async function run(image: Blob, signal: AbortSignal, onEvent?: Notify): Promise<EngineResult> {
+  async function run(image: Blob, signal: AbortSignal, { onEvent, beforeModel }: ReadOptions): Promise<EngineResult> {
     let callbackFailed = false;
     const notify: Notify = event => {
       signal.throwIfAborted();
@@ -103,6 +105,7 @@ export function createEngine(deps: Dependencies, initialBackend: Backend): Chart
     for (;;) {
       const backend = preferred;
       if (!loaded && !weights) {
+        if (beforeModel) await abortable(beforeModel(signal), signal);
         notify({ type: 'stage', stage: 'model' });
         weights = await abortable(deps.weights(notify, signal), signal);
         signal.throwIfAborted();
@@ -144,12 +147,13 @@ export function createEngine(deps: Dependencies, initialBackend: Backend): Chart
   }
 
   return {
-    read(image, { signal, onEvent } = {}) {
+    read(image, options = {}) {
       if (closing) return Promise.reject(new Error('The chart engine is closed'));
       if (active) return Promise.reject(new Error('The chart engine is already reading'));
       const controller = new AbortController();
+      const { signal } = options;
       const combined = signal ? AbortSignal.any([signal, controller.signal]) : controller.signal;
-      const result = Promise.resolve().then(() => run(image, combined, onEvent))
+      const result = Promise.resolve().then(() => run(image, combined, options))
         .finally(() => { active = undefined; });
       active = { controller, result };
       return result;

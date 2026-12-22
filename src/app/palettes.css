@@ -1,0 +1,39 @@
+:root[data-palette="a"] {
+  --bg: #f5f5f6;
+  --surface: #ffffff;
+  --ink: #1b1923;
+  --muted: #514e60;
+  --line: #d4d3da;
+  --accent: #4b3387;
+  --on-accent: #ffffff;
+  --verified: #4b3387;
+  --unverified: #843d27;
+  --track: #777386;
+  --focus: #4b3387;
+}
+:root[data-palette="b"] {
+  --bg: #f5f5f6;
+  --surface: #ffffff;
+  --ink: #1b1923;
+  --muted: #514e60;
+  --line: #d4d3da;
+  --accent: #255c51;
+  --on-accent: #ffffff;
+  --verified: #255c51;
+  --unverified: #843d27;
+  --track: #777386;
+  --focus: #255c51;
+}
+:root[data-palette="c"] {
+  --bg: #f5f5f6;
+  --surface: #ffffff;
+  --ink: #1b1923;
+  --muted: #514e60;
+  --line: #d4d3da;
+  --accent: #264b82;
+  --on-accent: #ffffff;
+  --verified: #264b82;
+  --unverified: #843d27;
+  --track: #777386;
+  --focus: #264b82;
+}

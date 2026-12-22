@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-palette="a">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./app/app.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import { createApp } from './app/index.js';
+      import { createChartEngine } from './app/engine.js';
+      const modelsBaseUrl = './models/int4/';
+      const assetsBaseUrl = new URL('./', document.baseURI);
+      await createApp(document.querySelector('#app'), {
+        engine: createChartEngine({ assetsBaseUrl, modelsBaseUrl }),
+      });
+    </script>
+  </body>
+</html>

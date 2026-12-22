@@ -73,7 +73,9 @@ test('engine refuses an image before loading any model even with an OCR worker o
   deps.ocr = async () => ({ ...await ocr(), read: async () => [] });
   const engine = createEngine(deps, 'webgpu');
   try {
-    const result = await engine.read(blob);
+    const result = await engine.read(blob, {
+      beforeModel: async () => assert.fail('A preflight refusal must skip the model gate'),
+    });
     assert.equal(result.status, 'refused');
     assert.equal(result.check.reason, 'no-readable-text');
     assert.equal(result.backend, null);
@@ -81,6 +83,56 @@ test('engine refuses an image before loading any model even with an OCR worker o
     assert.equal(calls.weights, 0);
     assert.deepEqual(calls.readers, []);
   } finally {
+    await engine.close();
+  }
+});
+
+test('engine pauses after preflight until the caller allows model loading', async () => {
+  const { deps, calls } = fakes();
+  const engine = createEngine(deps, 'wasm');
+  const gate = deferred<void>();
+  const reached = deferred<void>();
+  const events: EngineEvent[] = [];
+  try {
+    const read = engine.read(blob, {
+      beforeModel() {
+        reached.resolve();
+        return gate.promise;
+      },
+      onEvent: event => events.push(event),
+    });
+    await reached.promise;
+    assert.deepEqual(events, [{ type: 'stage', stage: 'ocr' }, { type: 'stage', stage: 'preflight' }]);
+    assert.equal(calls.weights, 0);
+    gate.resolve();
+    assert.equal((await read).status, 'ok');
+    assert.equal(calls.weights, 1);
+    await engine.read(blob, { beforeModel: async () => assert.fail('The loaded reader needs no gate') });
+    assert.equal(calls.weights, 1);
+  } finally {
+    await engine.close();
+  }
+});
+
+test('engine cancels at the model gate without fetching weights', async () => {
+  const { deps, calls } = fakes();
+  const engine = createEngine(deps, 'wasm');
+  const reached = deferred<void>();
+  const gate = deferred<void>();
+  try {
+    const read = engine.read(blob, {
+      beforeModel() {
+        reached.resolve();
+        return gate.promise;
+      },
+    });
+    await reached.promise;
+    engine.cancel();
+    await assert.rejects(read, { name: 'AbortError' });
+    assert.equal(calls.weights, 0);
+    assert.equal((await engine.read(blob)).status, 'ok');
+  } finally {
+    gate.resolve();
     await engine.close();
   }
 });

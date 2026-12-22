@@ -22,7 +22,8 @@
     "evaluate": "tsx scripts/evaluate.ts",
     "build:samples": "tsx scripts/build-samples.ts",
     "build": "tsc -p tsconfig.build.json && node scripts/build-engine-assets.mjs",
-    "bench:engine": "npm run build && node scripts/serve-engine.mjs"
+    "bench:engine": "npm run build && node scripts/serve-engine.mjs",
+    "build:site": "tsx scripts/build-site.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.3",
@@ -38,6 +39,7 @@
     "@types/node": "24.19.5",
     "@types/pngjs": "6.0.5",
     "@vitest/runner": "3.2.6",
+    "esbuild": "0.28.2",
     "tsx": "4.23.16",
     "typescript": "5.9.3"
   },
