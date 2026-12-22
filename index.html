@@ -3,10 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hear What Matches</title>
+    <meta name="description" content="Turn a picture of a chart into sound, a table, and a short description. Only points that an AI reading and a pixel measurement agree on are voiced.">
+    <link rel="icon" type="image/svg+xml" href="./icon.svg">
     <link rel="stylesheet" href="./app/app.css">
   </head>
   <body>
     <div id="app"></div>
+    <noscript>Hear What Matches needs JavaScript. It reads the chart inside your browser.</noscript>
     <script type="module">
       import { createApp } from './app/index.js';
       import { createChartEngine } from './app/engine.js';

@@ -46,6 +46,7 @@ async function main() {
   await Promise.all([
     writeFile(join(site, 'app/samples.json'), JSON.stringify(manifest)),
     copy('index.html'),
+    copy('icon.svg'),
     copy('src/app/fonts/OFL.txt', 'app/fonts/OFL.txt'),
     copy('assets/reader/prompt.raw', 'assets/prompt.raw'),
     copy(pieces, 'assets/pieces.json'),
