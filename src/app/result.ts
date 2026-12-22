@@ -231,7 +231,7 @@ export function renderResult(
   let playbackRequest = 0;
   function setPlaying(value: boolean) {
     playing = value;
-    const label = value ? 'Stop playback' : 'Play the graph';
+    const label = value ? 'Stop playback' : rows.length ? 'Play the graph' : 'Play the cue';
     // Keep the same button and keyboard focus between the two actions.
     play.replaceChildren(icon(value ? 'stop' : 'play'), label);
   }
@@ -317,7 +317,7 @@ export function renderResult(
   const uploaded = presentation.title === null;
   return {
     progress, pitch, original: original?.figure, stop, resultHeading, outcome,
-    summary: summary(presentation.summary, rows.length > 0, uploaded && !rows.length),
+    summary: summary(presentation.summary, rows.length > 0, uploaded && !rows.length && audio.status !== 'refused'),
     table: rows.length ? renderTable(rows, image?.valueAxisTitle, uploaded) : undefined,
   };
 }

@@ -95,6 +95,9 @@ select {
 .workspace > * { min-inline-size: 0; }
 .progress-slot { grid-area: progress; }
 .listen-slot { grid-area: listen; }
+/* A card without points is short. Fill the row beside the summary. */
+.listen-slot:has(.no-pitch) { align-self: stretch; }
+.listen-slot:has(.no-pitch) > .listen { block-size: 100%; }
 .original-slot { grid-area: original; margin-block-start: 1.05rem; }
 .summary-slot { grid-area: summary; }
 .upload { grid-area: upload; }

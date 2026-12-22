@@ -401,7 +401,9 @@ try {
     await outcome('ok', '4 of 6 points verified.', () => fixture.evaluate(() => window.audit.done('m05')), inside);
     await outcome('none-verified', '0 of 6 points verified.', () => fixture.evaluate(() => window.audit.done('m05', true)), inside);
     await outcome('refused', refused, () => fixture.evaluate(() => window.audit.done('x01')), inside);
-    assert.equal(await fixture.getByText(axisNote, { exact: true }).count(), 1);
+    // A declined chart shows no values, so the axis note would only distract.
+    assert.equal(await fixture.getByText(axisNote, { exact: true }).count(), 0);
+    assert.equal(await fixture.getByTestId('play').textContent(), 'Play the cue');
     await outcome('error', modelError, async () => {
       // Establish the stage before counting completion announcements.
       await fixture.evaluate(() => window.audit.stage('model'));
