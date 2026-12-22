@@ -12,6 +12,8 @@ export interface EngineOptions {
   assetsBaseUrl?: string | URL;
   /** Directory containing encoder.onnx and decoder.onnx. Can be on a CORS origin. */
   modelsBaseUrl?: string | URL;
+  /** Set when each weight is split into numbered parts of this size (encoder.onnx.000, …). */
+  modelPartBytes?: number;
   /** auto tries WebGPU first and can switch to WASM. */
   backend?: 'auto' | 'wasm';
   /** Number of WASM threads when cross-origin isolated. Defaults to at most four. */
@@ -63,7 +65,8 @@ export function createChartEngine(options: EngineOptions = {}): ChartEngine {
     async weights(notify, signal) {
       const load = (weight: typeof int4Weights.encoder | typeof int4Weights.decoder) =>
         loadWeight(new URL(weight.file, models).href, weight, signal, (received, attempt) =>
-          notify({ type: 'download', file: weight.file, received, total: weight.bytes, attempt }));
+          notify({ type: 'download', file: weight.file, received, total: weight.bytes, attempt }),
+        undefined, undefined, options.modelPartBytes);
       const encoder = await load(int4Weights.encoder);
       const decoder = await load(int4Weights.decoder);
       return { encoder, decoder };

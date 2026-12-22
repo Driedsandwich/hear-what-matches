@@ -64,9 +64,42 @@ async function verifiedBytes(
   }
 }
 
+/** Joins file.000, file.001, … into one response, for static hosts with a file size limit. */
+async function fetchParts(
+  url: string, weight: Weight, partBytes: number, signal: AbortSignal, fetchAsset: typeof fetch,
+): Promise<Response> {
+  const count = Math.ceil(weight.bytes / partBytes);
+  const get = async (index: number) => {
+    const response = await fetchAsset(`${url}.${String(index).padStart(3, '0')}`,
+      { mode: 'cors', credentials: 'omit', cache: 'no-store', signal });
+    if (!response.ok || !response.body) throw new Error(`${weight.file} part ${index}: HTTP ${response.status}`);
+    return response.body.getReader();
+  };
+  let reader = await get(0);
+  let index = 0;
+  return new Response(new ReadableStream<Uint8Array>({
+    async pull(controller) {
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (!done) {
+          controller.enqueue(value);
+          return;
+        }
+        if (++index === count) {
+          controller.close();
+          return;
+        }
+        reader = await get(index);
+      }
+    },
+    cancel: reason => reader.cancel(reason),
+  }));
+}
+
 export async function loadWeight(
   url: string, weight: Weight, signal: AbortSignal, progress: (received: number, attempt: number) => void,
   storage: WeightStorage | undefined = globalThis.caches, fetchAsset = globalThis.fetch,
+  partBytes?: number,
 ): Promise<Uint8Array<ArrayBuffer>> {
   const cache = await storage?.open(weightCacheName).catch(() => undefined);
   const cached = await cache?.match(url).catch(() => undefined);
@@ -84,7 +117,8 @@ export async function loadWeight(
   for (let attempt = 1; attempt <= attempts; attempt++) {
     signal.throwIfAborted();
     progress(0, attempt);
-    const response = await fetchAsset(url, { mode: 'cors', credentials: 'omit', cache: 'no-store', signal });
+    const response = partBytes ? await fetchParts(url, weight, partBytes, signal, fetchAsset)
+      : await fetchAsset(url, { mode: 'cors', credentials: 'omit', cache: 'no-store', signal });
     if (!response.ok) throw new Error(`${weight.file}: HTTP ${response.status}`);
     let bytes: Uint8Array<ArrayBuffer>;
     try {

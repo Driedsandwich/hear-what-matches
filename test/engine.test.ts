@@ -275,3 +275,27 @@ test('engine retries an invalid download only once, and proceeds if Cache Storag
   }), /incorrect SHA-256/);
   assert.equal(requests, 1);
 });
+
+test('engine joins numbered weight parts in order, checks the whole file, and caches it once', async () => {
+  const storage = fakeStorage();
+  const asked: string[] = [];
+  const parts: Record<string, string> = { [`${url}.000`]: 'ab', [`${url}.001`]: 'c' };
+  const fetchParts: typeof fetch = async address => {
+    asked.push(String(address));
+    const body = parts[String(address)];
+    return body === undefined ? new Response(null, { status: 404 }) : new Response(body);
+  };
+  const load = (fetchAsset = fetchParts) =>
+    loadWeight(url, weight, signal, () => {}, storage, fetchAsset, 2);
+  assert.equal(decoder.decode(await load()), 'abc');
+  assert.equal(decoder.decode(await load()), 'abc');
+  assert.deepEqual(asked, [`${url}.000`, `${url}.001`]);
+
+  const missing = loadWeight(url, weight, signal, () => {}, fakeStorage(),
+    async address => String(address).endsWith('.000') ? new Response('ab') : new Response(null, { status: 404 }), 2);
+  await assert.rejects(missing, /part 1: HTTP 404/);
+
+  const swapped = loadWeight(url, weight, signal, () => {}, fakeStorage(),
+    async address => new Response(String(address).endsWith('.000') ? 'ca' : 'b'), 2);
+  await assert.rejects(swapped, /incorrect SHA-256/);
+});
