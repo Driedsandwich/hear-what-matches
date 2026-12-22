@@ -124,6 +124,10 @@ select {
 .stamp .icon { inline-size: 1.05rem; block-size: 1.05rem; }
 .verified { color: var(--verified); }
 .unverified { color: var(--unverified); }
+/* Status colors are chosen for marks (3:1). Words next to them use the text color. */
+:not(.stamp, .pitch-mark):is(.verified, .unverified) { color: var(--ink); }
+:not(.stamp, .pitch-mark).verified .icon { color: var(--verified); }
+:not(.stamp, .pitch-mark).unverified .icon { color: var(--unverified); }
 .summary p { margin-block-start: .6rem; }
 .table-link {
   display: inline-flex;
