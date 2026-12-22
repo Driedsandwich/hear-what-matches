@@ -226,6 +226,8 @@ export function renderResult(
   soundError.setAttribute('role', 'alert');
   pitch.append(soundError);
 
+  const longestReason = rows.filter(row => row.value === null).map(row => row.explanation)
+    .reduce((longest, text) => text.length > longest.length ? text : longest, '');
   let index = 0;
   let playing = false;
   let playbackRequest = 0;
@@ -245,18 +247,24 @@ export function renderResult(
       : `${count}, ${row.label}, could not verify, ${row.explanation}`;
     range.value = String(index + 1);
     range.setAttribute('aria-valuetext', message);
-    pointCount.textContent = count;
-    pointData.textContent = row.value === null ? row.label : `${row.label} · ${row.value}`;
-    pointStatus.replaceChildren(verification(row));
-    reason.textContent = row.value === null ? row.explanation : '';
-    reason.hidden = row.value !== null;
     prev.setAttribute('aria-disabled', String(index === 0));
     next.setAttribute('aria-disabled', String(index === rows.length - 1));
     showPoint(index);
     return message;
   }
 
+  /** Shows a point on screen. During playback the slider keeps the point the user chose. */
   function showPoint(position: number) {
+    const row = rows[position];
+    if (row) {
+      pointCount.textContent = `Point ${position + 1} of ${rows.length}`;
+      pointData.textContent = row.value === null ? row.label : `${row.label} · ${row.value}`;
+      pointStatus.replaceChildren(verification(row));
+      // An invisible longest reason keeps the card's height, so playback does not move the page.
+      reason.textContent = row.value === null ? row.explanation : longestReason;
+      reason.classList.toggle('reserved', row.value !== null);
+      reason.hidden = !longestReason;
+    }
     plot.select(position);
     original?.select(position);
   }

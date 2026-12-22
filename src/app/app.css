@@ -289,6 +289,7 @@ select {
   border-radius: .55rem;
   background: var(--bg);
 }
+.point-details .reserved { visibility: hidden; }
 .point-top {
   display: flex;
   flex-wrap: wrap;
