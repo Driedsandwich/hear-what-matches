@@ -5,7 +5,7 @@ Turn a picture of a chart into sound, a table, and a short description, and hear
 It is made for blind and low-vision students who are handed a chart as an image. An AI model proposes what the chart says. Separate code measures the picture. A point gets a name, a value, and a tone only when both agree. Every other point is announced as unverified, with the reason, and the AI's number is not shown.
 
 - **Try it:** https://driedsandwich.github.io/hear-what-matches/ (the built-in samples need no download and no sign-in)
-- **Video:** {{VIDEO_URL}}
+- **Video:** https://youtu.be/4ssbiCFV-c0 (2 minutes, with captions and a synthetic voice)
 
 ![The app with a sample chart. Four of six points passed the check. Quarter three is selected and shows no verified value.](docs/app.png)
 
