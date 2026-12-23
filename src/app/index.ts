@@ -33,7 +33,7 @@ export async function createApp(
   root: HTMLElement, { engine, initialSample = defaultSample }: AppOptions,
 ): Promise<void> {
   const palette = new URLSearchParams(location.search).get('palette');
-  document.documentElement.dataset.palette = palette === 'b' || palette === 'c' ? palette : 'a';
+  document.documentElement.dataset.palette = palette === 'a' || palette === 'c' ? palette : 'b';
   document.title = APP_NAME;
   root.classList.add('app');
 
